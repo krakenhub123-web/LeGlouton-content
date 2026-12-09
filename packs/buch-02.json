@@ -1,0 +1,9406 @@
+{
+ "id": "buch-02",
+ "title": "Le Petit Prince · Kapitel 5–10",
+ "description": "Alle neuen Wörter der Kapitel 5 bis 10 – Baobabs, die Blume und der König.",
+ "lessons": [
+  {
+   "id": "l-0043",
+   "title": "Kapitel 5 · Teil 1",
+   "type": "words",
+   "order": 430,
+   "chapter": "Kapitel 5"
+  },
+  {
+   "id": "l-0044",
+   "title": "Kapitel 5 · Teil 2",
+   "type": "words",
+   "order": 440,
+   "chapter": "Kapitel 5"
+  },
+  {
+   "id": "l-0045",
+   "title": "Kapitel 5 · Teil 3",
+   "type": "words",
+   "order": 450,
+   "chapter": "Kapitel 5"
+  },
+  {
+   "id": "l-0046",
+   "title": "Kapitel 5 · Teil 4",
+   "type": "words",
+   "order": 460,
+   "chapter": "Kapitel 5"
+  },
+  {
+   "id": "l-0047",
+   "title": "Kapitel 5 · Teil 5",
+   "type": "words",
+   "order": 470,
+   "chapter": "Kapitel 5"
+  },
+  {
+   "id": "l-0048",
+   "title": "Kapitel 5 · Teil 6",
+   "type": "words",
+   "order": 480,
+   "chapter": "Kapitel 5"
+  },
+  {
+   "id": "l-0049",
+   "title": "Kapitel 5 · Teil 7",
+   "type": "words",
+   "order": 490,
+   "chapter": "Kapitel 5"
+  },
+  {
+   "id": "l-0050",
+   "title": "Kapitel 5 · Teil 8",
+   "type": "words",
+   "order": 500,
+   "chapter": "Kapitel 5"
+  },
+  {
+   "id": "l-0051",
+   "title": "Kapitel 6",
+   "type": "words",
+   "order": 510,
+   "chapter": "Kapitel 6"
+  },
+  {
+   "id": "l-0052",
+   "title": "Kapitel 7 · Teil 1",
+   "type": "words",
+   "order": 520,
+   "chapter": "Kapitel 7"
+  },
+  {
+   "id": "l-0053",
+   "title": "Kapitel 7 · Teil 2",
+   "type": "words",
+   "order": 530,
+   "chapter": "Kapitel 7"
+  },
+  {
+   "id": "l-0054",
+   "title": "Kapitel 7 · Teil 3",
+   "type": "words",
+   "order": 540,
+   "chapter": "Kapitel 7"
+  },
+  {
+   "id": "l-0055",
+   "title": "Kapitel 7 · Teil 4",
+   "type": "words",
+   "order": 550,
+   "chapter": "Kapitel 7"
+  },
+  {
+   "id": "l-0056",
+   "title": "Kapitel 7 · Teil 5",
+   "type": "words",
+   "order": 560,
+   "chapter": "Kapitel 7"
+  },
+  {
+   "id": "l-0057",
+   "title": "Kapitel 7 · Teil 6",
+   "type": "words",
+   "order": 570,
+   "chapter": "Kapitel 7"
+  },
+  {
+   "id": "l-0058",
+   "title": "Kapitel 7 · Teil 7",
+   "type": "words",
+   "order": 580,
+   "chapter": "Kapitel 7"
+  },
+  {
+   "id": "l-0059",
+   "title": "Kapitel 8 · Teil 1",
+   "type": "words",
+   "order": 590,
+   "chapter": "Kapitel 8"
+  },
+  {
+   "id": "l-0060",
+   "title": "Kapitel 8 · Teil 2",
+   "type": "words",
+   "order": 600,
+   "chapter": "Kapitel 8"
+  },
+  {
+   "id": "l-0061",
+   "title": "Kapitel 8 · Teil 3",
+   "type": "words",
+   "order": 610,
+   "chapter": "Kapitel 8"
+  },
+  {
+   "id": "l-0062",
+   "title": "Kapitel 8 · Teil 4",
+   "type": "words",
+   "order": 620,
+   "chapter": "Kapitel 8"
+  },
+  {
+   "id": "l-0063",
+   "title": "Kapitel 8 · Teil 5",
+   "type": "words",
+   "order": 630,
+   "chapter": "Kapitel 8"
+  },
+  {
+   "id": "l-0064",
+   "title": "Kapitel 8 · Teil 6",
+   "type": "words",
+   "order": 640,
+   "chapter": "Kapitel 8"
+  },
+  {
+   "id": "l-0065",
+   "title": "Kapitel 8 · Teil 7",
+   "type": "words",
+   "order": 650,
+   "chapter": "Kapitel 8"
+  },
+  {
+   "id": "l-0066",
+   "title": "Kapitel 8 · Teil 8",
+   "type": "words",
+   "order": 660,
+   "chapter": "Kapitel 8"
+  },
+  {
+   "id": "l-0067",
+   "title": "Kapitel 9 · Teil 1",
+   "type": "words",
+   "order": 670,
+   "chapter": "Kapitel 9"
+  },
+  {
+   "id": "l-0068",
+   "title": "Kapitel 9 · Teil 2",
+   "type": "words",
+   "order": 680,
+   "chapter": "Kapitel 9"
+  },
+  {
+   "id": "l-0069",
+   "title": "Kapitel 9 · Teil 3",
+   "type": "words",
+   "order": 690,
+   "chapter": "Kapitel 9"
+  },
+  {
+   "id": "l-0070",
+   "title": "Kapitel 9 · Teil 4",
+   "type": "words",
+   "order": 700,
+   "chapter": "Kapitel 9"
+  },
+  {
+   "id": "l-0071",
+   "title": "Kapitel 10 · Teil 1",
+   "type": "words",
+   "order": 710,
+   "chapter": "Kapitel 10"
+  },
+  {
+   "id": "l-0072",
+   "title": "Kapitel 10 · Teil 2",
+   "type": "words",
+   "order": 720,
+   "chapter": "Kapitel 10"
+  },
+  {
+   "id": "l-0073",
+   "title": "Kapitel 10 · Teil 3",
+   "type": "words",
+   "order": 730,
+   "chapter": "Kapitel 10"
+  },
+  {
+   "id": "l-0074",
+   "title": "Kapitel 10 · Teil 4",
+   "type": "words",
+   "order": 740,
+   "chapter": "Kapitel 10"
+  },
+  {
+   "id": "l-0075",
+   "title": "Kapitel 10 · Teil 5",
+   "type": "words",
+   "order": 750,
+   "chapter": "Kapitel 10"
+  },
+  {
+   "id": "l-0076",
+   "title": "Kapitel 10 · Teil 6",
+   "type": "words",
+   "order": 760,
+   "chapter": "Kapitel 10"
+  },
+  {
+   "id": "l-0077",
+   "title": "Kapitel 10 · Teil 7",
+   "type": "words",
+   "order": 770,
+   "chapter": "Kapitel 10"
+  },
+  {
+   "id": "l-0078",
+   "title": "Kapitel 10 · Teil 8",
+   "type": "words",
+   "order": 780,
+   "chapter": "Kapitel 10"
+  },
+  {
+   "id": "l-0079",
+   "title": "Kapitel 10 · Teil 9",
+   "type": "words",
+   "order": 790,
+   "chapter": "Kapitel 10"
+  }
+ ],
+ "words": [
+  {
+   "id": "w-0509",
+   "fr": "même",
+   "de": "selbst; sogar (le même = derselbe)",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "comme moi-même",
+     "de": "wie ich selbst"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "même",
+    "mêmes"
+   ],
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0510",
+   "fr": "ton, ta, tes",
+   "de": "dein, deine",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "fr": "sur ta si petite planète",
+     "de": "deine kleine Planet"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "ton",
+    "ta",
+    "tes"
+   ],
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0511",
+   "fr": "ton",
+   "de": "der Ton; der Tonfall",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "tons",
+   "examples": [
+    {
+     "fr": "Je n'aime guère prendre le ton d'un moraliste.",
+     "de": "Ich schlage nicht gern den Ton eines Moralpredigers an."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "ton"
+   ],
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0512",
+   "fr": "soleil",
+   "de": "die Sonne",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "soleils",
+   "examples": [
+    {
+     "fr": "vers le soleil",
+     "de": "zur Sonne hin"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "soleil"
+   ],
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0513",
+   "fr": "baobab",
+   "de": "der Affenbrotbaum (Baobab)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "baobabs",
+   "examples": [
+    {
+     "fr": "Faites attention aux baobabs",
+     "de": "Gebt acht auf die Affenbrotbäume!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "baobabs",
+    "baobab"
+   ],
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0514",
+   "fr": "trois",
+   "de": "drei",
+   "pos": "num",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il avait négligé trois arbustes",
+     "de": "Er hatte drei Sträucher vernachlässigt."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "trois"
+   ],
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0515",
+   "fr": "manger",
+   "de": "essen; fressen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Par conséquent ils mangent aussi les baobabs",
+     "de": "Also fressen sie auch die Affenbrotbäume?"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "mangent",
+    "mange",
+    "mangé"
+   ],
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0516",
+   "fr": "bon",
+   "de": "gut",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "de bonnes graines de bonnes herbes",
+     "de": "gute Samen von guten Kräutern"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "bonne",
+    "bonnes",
+    "bon"
+   ],
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0517",
+   "fr": "matin",
+   "de": "der Morgen",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "matins",
+   "examples": [
+    {
+     "fr": "sa toilette du matin",
+     "de": "die Morgentoilette"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "matin"
+   ],
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0518",
+   "fr": "d'abord",
+   "de": "zuerst (d'abord)",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Alors elle s'étire, et pousse d'abord timidement vers le soleil",
+     "de": "Zuerst streckt er sich."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "abord"
+   ],
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0519",
+   "fr": "voyage",
+   "de": "die Reise",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "voyages",
+   "examples": [
+    {
+     "fr": "sur le départ, sur le voyage",
+     "de": "über die Abreise, über die Reise"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "voyage"
+   ],
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0520",
+   "fr": "agir",
+   "de": "handeln (il s'agit de = es geht um)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "comme s'il s'agissait là d'une évidence",
+     "de": "als ob es sich um etwas Selbstverständliches handelte"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "agit",
+    "agissait",
+    "agisse"
+   ],
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0521",
+   "fr": "graine",
+   "de": "der Samen; das Korn",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "graines",
+   "examples": [
+    {
+     "fr": "Mais les graines sont invisibles.",
+     "de": "Aber die Samen sind unsichtbar."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "graines",
+    "graine"
+   ],
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0522",
+   "fr": "travail",
+   "de": "die Arbeit",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "travaux",
+   "examples": [
+    {
+     "fr": "C'est un travail très ennuyeux, mais très facile.",
+     "de": "Das ist eine sehr langweilige, aber sehr leichte Arbeit."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "travail",
+    "travaux"
+   ],
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0523",
+   "fr": "arbuste",
+   "de": "der Strauch",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "arbustes",
+   "examples": [
+    {
+     "fr": "Il avait négligé trois arbustes",
+     "de": "Er hatte drei Sträucher vernachlässigt."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "arbustes",
+    "arbuste"
+   ],
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0524",
+   "fr": "invisible",
+   "de": "unsichtbar",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Mais les graines sont invisibles.",
+     "de": "Aber die Samen sind unsichtbar."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "invisible",
+    "invisibles"
+   ],
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0525",
+   "fr": "secret",
+   "de": "das Geheimnis (secret = geheim)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "secrets",
+   "examples": [
+    {
+     "fr": "Elles dorment dans le secret de la terre",
+     "de": "Sie schlafen im Verborgenen der Erde."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "secret"
+   ],
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0526",
+   "fr": "voyager",
+   "de": "reisen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "S'ils voyagent un jour",
+     "de": "Wenn sie eines Tages reisen …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "voyagent",
+    "voyagé",
+    "voyager",
+    "voyagez"
+   ],
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0527",
+   "fr": "simple",
+   "de": "einfach",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "La réponse est bien simple",
+     "de": "Die Antwort ist ganz einfach."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "simple",
+    "simples"
+   ],
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0528",
+   "fr": "chaque",
+   "de": "jeder, jede, jedes",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Chaque jour j'apprenais quelque chose sur la planète",
+     "de": "Jeden Tag erfuhr ich etwas über den Planeten."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "chaque"
+   ],
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0529",
+   "fr": "départ",
+   "de": "die Abreise; der Aufbruch",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "départs",
+   "examples": [
+    {
+     "fr": "sur le départ, sur le voyage",
+     "de": "über die Abreise, über die Reise"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "départ"
+   ],
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0530",
+   "fr": "avant",
+   "de": "vor (zeitlich; avant de = bevor)",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Les baobabs, avant de grandir, ça commence par être petit.",
+     "de": "Bevor die Affenbrotbäume groß werden, sind sie zuerst klein."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "avant"
+   ],
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0531",
+   "fr": "effort",
+   "de": "die Anstrengung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "efforts",
+   "examples": [
+    {
+     "fr": "un grand effort d'intelligence",
+     "de": "eine große Denkanstrengung"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "effort"
+   ],
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0532",
+   "fr": "brindille",
+   "de": "das Zweiglein; der Trieb",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "brindilles",
+   "examples": [
+    {
+     "fr": "une ravissante petite brindille inoffensive",
+     "de": "ein reizendes kleines Zweiglein"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "brindille",
+    "brindilles"
+   ],
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0533",
+   "fr": "dès",
+   "de": "ab; schon (dès que = sobald)",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "fr": "dès qu'on a su la reconnaître",
+     "de": "sobald man sie erkennen konnte"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "dès"
+   ],
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0534",
+   "fr": "depuis",
+   "de": "seit",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "fr": "depuis longtemps",
+     "de": "seit langem"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "depuis"
+   ],
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0535",
+   "fr": "travailler",
+   "de": "arbeiten; bearbeiten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "que j'ai tant travaillé ce dessin-là",
+     "de": "dass ich so an dieser Zeichnung gearbeitet habe"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "travaillé",
+    "travaillaient",
+    "travailler"
+   ],
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0536",
+   "fr": "entrer",
+   "de": "eintreten; hineingehen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "pour bien faire entrer ça dans la tête des enfants",
+     "de": "um es den Kindern gut in den Kopf zu bringen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "entre",
+    "entrer",
+    "entraient"
+   ],
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0537",
+   "fr": "réflexion",
+   "de": "die Überlegung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "réflexions",
+   "examples": [
+    {
+     "fr": "au hasard des réflexions",
+     "de": "ganz langsam, durch zufällige Überlegungen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "réflexions",
+    "réflexion"
+   ],
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0538",
+   "fr": "troisième",
+   "de": "dritter, dritte, drittes",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "le troisième jour",
+     "de": "am dritten Tag"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "troisième"
+   ],
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0539",
+   "fr": "grâce",
+   "de": "die Gnade; die Anmut (grâce à = dank)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "grâces",
+   "examples": [
+    {
+     "fr": "grâce au mouton",
+     "de": "dank dem Schaf"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "grâce"
+   ],
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0540",
+   "fr": "arbre",
+   "de": "der Baum",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "arbres",
+   "examples": [
+    {
+     "fr": "des arbres grands comme des églises",
+     "de": "Bäume, so groß wie Kirchen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "arbre",
+    "arbres"
+   ],
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0541",
+   "fr": "troupeau",
+   "de": "die Herde",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "troupeaux",
+   "examples": [
+    {
+     "fr": "L'idée du troupeau d'éléphants fit rire le petit prince",
+     "de": "Die Idee der Elefantenherde brachte den kleinen Prinzen zum Lachen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "troupeau"
+   ],
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0542",
+   "fr": "problème",
+   "de": "das Problem",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "problèmes",
+   "examples": [
+    {
+     "fr": "pour comprendre à moi seul ce problème",
+     "de": "dieses Problem allein zu verstehen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "problème",
+    "problèmes"
+   ],
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0543",
+   "fr": "effet",
+   "de": "die Wirkung (en effet = tatsächlich)",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "effets",
+   "examples": [
+    {
+     "fr": "Et en effet, sur la planète du petit prince",
+     "de": "Und tatsächlich gab es auf dem Planeten …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "effet"
+   ],
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0544",
+   "fr": "plante",
+   "de": "die Pflanze",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "plantes",
+   "examples": [
+    {
+     "fr": "une mauvaise plante",
+     "de": "eine schlechte Pflanze"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "plante"
+   ],
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0545",
+   "fr": "arracher",
+   "de": "ausreißen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "il faut arracher la plante aussitôt",
+     "de": "man muss die Pflanze sofort ausreißen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "arracher",
+    "arracha"
+   ],
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0546",
+   "fr": "terrible",
+   "de": "schrecklich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "des graines terribles",
+     "de": "schreckliche Samen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "terribles",
+    "terrible"
+   ],
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0547",
+   "fr": "toilette",
+   "de": "die Körperpflege; das Waschen (faire sa toilette = sich waschen)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "toilettes",
+   "examples": [
+    {
+     "fr": "sa toilette du matin",
+     "de": "die Morgentoilette"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "toilette"
+   ],
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0548",
+   "fr": "risque",
+   "de": "das Risiko",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "risques",
+   "examples": [
+    {
+     "fr": "les risques courus",
+     "de": "die Risiken"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "risque",
+    "risques"
+   ],
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0549",
+   "fr": "drame",
+   "de": "das Drama",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "drames",
+   "examples": [
+    {
+     "fr": "le drame des baobabs",
+     "de": "das Drama der Affenbrotbäume"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "drame"
+   ],
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0550",
+   "fr": "doute",
+   "de": "der Zweifel",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "doutes",
+   "examples": [
+    {
+     "fr": "comme pris d'un doute grave",
+     "de": "wie von einem ernsten Zweifel ergriffen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "doute"
+   ],
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0551",
+   "fr": "grave",
+   "de": "ernst; schwer",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "un doute grave",
+     "de": "ein ernster Zweifel"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "grave"
+   ],
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0552",
+   "fr": "par conséquent",
+   "de": "folglich (par conséquent)",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Par conséquent ils mangent aussi les baobabs",
+     "de": "Also fressen sie auch die Affenbrotbäume?"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "conséquent"
+   ],
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0553",
+   "fr": "timidement",
+   "de": "schüchtern",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "pousse d'abord timidement vers le soleil",
+     "de": "treibt zuerst schüchtern zur Sonne hin"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "timidement"
+   ],
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0554",
+   "fr": "rosier",
+   "de": "der Rosenstrauch",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "rosiers",
+   "examples": [
+    {
+     "fr": "une brindille de radis ou de rosier",
+     "de": "ein Zweig von Radieschen oder Rosenstrauch"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "rosier",
+    "rosiers"
+   ],
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0555",
+   "fr": "racine",
+   "de": "die Wurzel",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "racines",
+   "examples": [
+    {
+     "fr": "Il la perfore de ses racines.",
+     "de": "Er durchbohrt ihn mit seinen Wurzeln."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "racines"
+   ],
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0556",
+   "fr": "éclater",
+   "de": "platzen; zersprengen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "ils la font éclater",
+     "de": "sie lassen ihn zerplatzen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "éclater",
+    "éclata"
+   ],
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0557",
+   "fr": "soigneusement",
+   "de": "sorgfältig",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "il faut faire soigneusement la toilette de la planète",
+     "de": "den Planeten sorgfältig pflegen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "soigneusement"
+   ],
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0558",
+   "fr": "régulièrement",
+   "de": "regelmäßig",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il faut s'astreindre régulièrement",
+     "de": "man muss sich regelmäßig dazu zwingen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "régulièrement"
+   ],
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0559",
+   "fr": "catastrophe",
+   "de": "die Katastrophe",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "catastrophes",
+   "examples": [
+    {
+     "fr": "c'est toujours une catastrophe",
+     "de": "Das ist immer eine Katastrophe."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "catastrophe",
+    "catastrophes"
+   ],
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0560",
+   "fr": "paresseux",
+   "de": "faul (un paresseux = ein Faulpelz)",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "une planète, habitée par un paresseux",
+     "de": "ein Planet, auf dem ein Faulpelz wohnte"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "paresseux"
+   ],
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0561",
+   "fr": "valoir",
+   "de": "wert sein (valoir la peine = sich lohnen)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "La leçon que je donnais en valait la peine.",
+     "de": "Die Lektion war die Mühe wert."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "valait",
+    "valu"
+   ],
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0562",
+   "fr": "grandiose",
+   "de": "großartig; gewaltig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "d'autres dessins aussi grandioses",
+     "de": "so großartige Zeichnungen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "grandioses",
+    "grandiose"
+   ],
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0563",
+   "fr": "réponse",
+   "de": "die Antwort",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "réponses",
+   "examples": [
+    {
+     "fr": "La réponse est bien simple",
+     "de": "Die Antwort ist ganz einfach."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "réponse"
+   ],
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0564",
+   "fr": "sentiment",
+   "de": "das Gefühl",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "sentiments",
+   "examples": [
+    {
+     "fr": "le sentiment de l'urgence",
+     "de": "das Gefühl der Dringlichkeit"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "sentiment"
+   ],
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0565",
+   "fr": "pousser",
+   "de": "wachsen; schieben; stoßen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "on peut la laisser pousser comme elle veut",
+     "de": "man kann es wachsen lassen, wie es will"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "pousser",
+    "pousse",
+    "pousses"
+   ],
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0566",
+   "fr": "église",
+   "de": "die Kirche",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "églises",
+   "examples": [
+    {
+     "fr": "des arbres grands comme des églises",
+     "de": "Bäume, so groß wie Kirchen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "églises"
+   ],
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0567",
+   "fr": "bout",
+   "de": "das Ende; das Stück (venir à bout de = bewältigen)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "bouts",
+   "examples": [
+    {
+     "fr": "ne viendrait pas à bout d'un seul baobab",
+     "de": "er würde nicht mit einem einzigen Affenbrotbaum fertig"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "bout"
+   ],
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0568",
+   "fr": "sagesse",
+   "de": "die Weisheit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "sagesses",
+   "examples": [
+    {
+     "fr": "Mais il remarqua avec sagesse",
+     "de": "Aber er bemerkte weise:"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "sagesse"
+   ],
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0569",
+   "fr": "grandir",
+   "de": "wachsen; groß werden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "avant de grandir",
+     "de": "bevor sie groß werden"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "grandir"
+   ],
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0570",
+   "fr": "évidence",
+   "de": "die Selbstverständlichkeit",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "évidences",
+   "examples": [
+    {
+     "fr": "d'une évidence",
+     "de": "etwas Selbstverständliches"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "évidence"
+   ],
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0571",
+   "fr": "intelligence",
+   "de": "die Intelligenz; der Verstand",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "intelligences",
+   "examples": [
+    {
+     "fr": "un grand effort d'intelligence",
+     "de": "eine große Denkanstrengung"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "intelligence"
+   ],
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0572",
+   "fr": "fantaisie",
+   "de": "die Laune; die Fantasie",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "fantaisies",
+   "examples": [
+    {
+     "fr": "jusqu'à ce qu'il prenne fantaisie à l'une d'elles de se réveiller",
+     "de": "bis es einem von ihnen einfällt aufzuwachen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "fantaisie"
+   ],
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0573",
+   "fr": "s'étirer",
+   "de": "strecken (s'étirer = sich strecken)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Alors elle s'étire",
+     "de": "Dann streckt er sich."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "étire"
+   ],
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0574",
+   "fr": "inoffensif",
+   "de": "harmlos",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "une ravissante petite brindille inoffensive",
+     "de": "ein harmloses Zweiglein"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "inoffensive"
+   ],
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0575",
+   "fr": "radis",
+   "de": "das Radieschen",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "radis",
+   "examples": [
+    {
+     "fr": "une brindille de radis",
+     "de": "ein Zweig von Radieschen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "radis"
+   ],
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0576",
+   "fr": "sol",
+   "de": "der Boden",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "sols",
+   "examples": [
+    {
+     "fr": "Le sol de la planète en était infesté.",
+     "de": "Der Boden des Planeten war davon verseucht."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "sol"
+   ],
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0577",
+   "fr": "infester",
+   "de": "verseuchen; befallen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le sol de la planète en était infesté.",
+     "de": "Der Boden war davon verseucht."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "infesté"
+   ],
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0578",
+   "fr": "débarrasser",
+   "de": "befreien (se débarrasser de = loswerden)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "on ne peut jamais plus s'en débarrasser",
+     "de": "man wird ihn nie mehr los"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "débarrasser"
+   ],
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0579",
+   "fr": "encombrer",
+   "de": "versperren; überfüllen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il encombre toute la planète.",
+     "de": "Er versperrt den ganzen Planeten."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "encombre"
+   ],
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0580",
+   "fr": "perforer",
+   "de": "durchbohren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il la perfore de ses racines.",
+     "de": "Er durchbohrt ihn mit seinen Wurzeln."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "perfore"
+   ],
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0581",
+   "fr": "nombreux",
+   "de": "zahlreich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "si les baobabs sont trop nombreux",
+     "de": "wenn die Affenbrotbäume zu zahlreich sind"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "nombreux"
+   ],
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0582",
+   "fr": "discipline",
+   "de": "die Disziplin",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "disciplines",
+   "examples": [
+    {
+     "fr": "C'est une question de discipline",
+     "de": "Das ist eine Frage der Disziplin."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "discipline"
+   ],
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0583",
+   "fr": "terminer",
+   "de": "beenden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Quand on a terminé sa toilette du matin",
+     "de": "Wenn man mit der Morgentoilette fertig ist …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "terminé"
+   ],
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0584",
+   "fr": "astreindre",
+   "de": "zwingen (s'astreindre à = sich zwingen zu)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il faut s'astreindre régulièrement",
+     "de": "Man muss sich regelmäßig dazu zwingen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "astreindre"
+   ],
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0585",
+   "fr": "distinguer",
+   "de": "unterscheiden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "dès qu'on les distingue d'avec les rosiers",
+     "de": "sobald man sie von den Rosensträuchern unterscheiden kann"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "distingue"
+   ],
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0586",
+   "fr": "ennuyeux",
+   "de": "langweilig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "un travail très ennuyeux",
+     "de": "eine sehr langweilige Arbeit"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "ennuyeux"
+   ],
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0587",
+   "fr": "facile",
+   "de": "leicht; einfach",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "mais très facile",
+     "de": "aber sehr leicht"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "facile"
+   ],
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0588",
+   "fr": "appliquer",
+   "de": "anwenden (s'appliquer à = sich bemühen)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "de m'appliquer à réussir un beau dessin",
+     "de": "mich zu bemühen, eine schöne Zeichnung zu machen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "appliquer"
+   ],
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0589",
+   "fr": "inconvénient",
+   "de": "der Nachteil",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "inconvénients",
+   "examples": [
+    {
+     "fr": "Il est quelquefois sans inconvénient de remettre à plus tard son travail.",
+     "de": "Manchmal ist es kein Nachteil, seine Arbeit aufzuschieben."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "inconvénient"
+   ],
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0590",
+   "fr": "négliger",
+   "de": "vernachlässigen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il avait négligé trois arbustes",
+     "de": "Er hatte drei Sträucher vernachlässigt."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "négligé"
+   ],
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0591",
+   "fr": "indication",
+   "de": "die Angabe; der Hinweis",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "indications",
+   "examples": [
+    {
+     "fr": "sur les indications du petit prince",
+     "de": "nach den Angaben des kleinen Prinzen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "indications"
+   ],
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0592",
+   "fr": "guère",
+   "de": "kaum (ne … guère = kaum)",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je n'aime guère prendre le ton d'un moraliste.",
+     "de": "Ich schlage nicht gern den Ton eines Moralpredigers an."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "guère"
+   ],
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0593",
+   "fr": "moraliste",
+   "de": "der Moralprediger; der Moralist",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "moralistes",
+   "examples": [
+    {
+     "fr": "le ton d'un moraliste",
+     "de": "der Ton eines Moralpredigers"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "moraliste"
+   ],
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0594",
+   "fr": "courir",
+   "de": "laufen; rennen (courir un risque = ein Risiko eingehen)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "les risques courus",
+     "de": "die eingegangenen Risiken"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "courus"
+   ],
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0595",
+   "fr": "considérable",
+   "de": "beträchtlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "sont si considérables",
+     "de": "so beträchtlich"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "considérables"
+   ],
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0596",
+   "fr": "exception",
+   "de": "die Ausnahme",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "exceptions",
+   "examples": [
+    {
+     "fr": "je fais exception à ma réserve",
+     "de": "Ich mache eine Ausnahme von meiner Zurückhaltung."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "exception"
+   ],
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0597",
+   "fr": "réserve",
+   "de": "die Zurückhaltung; der Vorrat",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "réserves",
+   "examples": [
+    {
+     "fr": "à ma réserve",
+     "de": "meine Zurückhaltung"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "réserve"
+   ],
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0598",
+   "fr": "attention",
+   "de": "die Aufmerksamkeit (faire attention = aufpassen)",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "attentions",
+   "examples": [
+    {
+     "fr": "Faites attention aux baobabs",
+     "de": "Gebt acht auf die Affenbrotbäume!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "attention"
+   ],
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0599",
+   "fr": "avertir",
+   "de": "warnen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "pour avertir mes amis d'un danger",
+     "de": "um meine Freunde vor einer Gefahr zu warnen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "avertir"
+   ],
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0600",
+   "fr": "frôler",
+   "de": "streifen; knapp vorbeigehen an",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "un danger qu'ils frôlaient depuis longtemps",
+     "de": "eine Gefahr, an der sie seit langem knapp vorbeigingen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "frôlaient"
+   ],
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0601",
+   "fr": "leçon",
+   "de": "die Lektion; die Lehre",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "leçons",
+   "examples": [
+    {
+     "fr": "La leçon que je donnais en valait la peine.",
+     "de": "Die Lektion war die Mühe wert."
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "leçon"
+   ],
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0602",
+   "fr": "animer",
+   "de": "beleben; antreiben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "j'ai été animé par le sentiment de l'urgence",
+     "de": "vom Gefühl der Dringlichkeit angetrieben"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "animé"
+   ],
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0603",
+   "fr": "urgence",
+   "de": "die Dringlichkeit; der Notfall",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "urgences",
+   "examples": [
+    {
+     "fr": "le sentiment de l'urgence",
+     "de": "das Gefühl der Dringlichkeit"
+    }
+   ],
+   "phrases": [],
+   "chapter": 5,
+   "forms": [
+    "urgence"
+   ],
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0604",
+   "fr": "quoi",
+   "de": "was",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Attendre quoi",
+     "de": "Worauf warten?"
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "quoi"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0605",
+   "fr": "coucher",
+   "de": "der Untergang (coucher de soleil = Sonnenuntergang)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "couchers",
+   "examples": [
+    {
+     "fr": "J'aime bien les couchers de soleil.",
+     "de": "Ich mag Sonnenuntergänge sehr."
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "coucher",
+    "couchers"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0606",
+   "fr": "se coucher",
+   "de": "sich hinlegen; untergehen (Sonne)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Attendre que le soleil se couche.",
+     "de": "Warten, bis die Sonne untergeht."
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "couche",
+    "couché",
+    "coucher"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0607",
+   "fr": "minute",
+   "de": "die Minute",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "minutes",
+   "examples": [
+    {
+     "fr": "aller en France en une minute",
+     "de": "in einer Minute nach Frankreich"
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "minute",
+    "minutes"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0608",
+   "fr": "attendre",
+   "de": "warten; erwarten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Attendre que le soleil se couche.",
+     "de": "Warten, bis die Sonne untergeht."
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "attendre",
+    "attendrai",
+    "attend",
+    "attends",
+    "attendis",
+    "attendez"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0609",
+   "fr": "tirer",
+   "de": "ziehen; schießen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "de tirer ta chaise de quelques pas",
+     "de": "deinen Stuhl ein paar Schritte zu ziehen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "tirer",
+    "tirant",
+    "tiré"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0610",
+   "fr": "quarante",
+   "de": "vierzig",
+   "pos": "num",
+   "article": null,
+   "examples": [
+    {
+     "fr": "quarante-trois fois",
+     "de": "dreiundvierzigmal"
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "quarante"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0611",
+   "fr": "douceur",
+   "de": "die Sanftheit; die Süße",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "douceurs",
+   "examples": [
+    {
+     "fr": "la douceur des couchers de soleil",
+     "de": "die Sanftheit der Sonnenuntergänge"
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "douceur"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0612",
+   "fr": "assister",
+   "de": "beiwohnen; zusehen (assister à)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "pour assister au coucher de soleil",
+     "de": "um den Sonnenuntergang zu erleben"
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "assister",
+    "assistait"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0613",
+   "fr": "chaise",
+   "de": "der Stuhl",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "chaises",
+   "examples": [
+    {
+     "fr": "tirer ta chaise",
+     "de": "deinen Stuhl"
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "chaise"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0614",
+   "fr": "quatrième",
+   "de": "vierter, vierte, viertes",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "le quatrième jour au matin",
+     "de": "am Morgen des vierten Tages"
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "quatrième"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0615",
+   "fr": "mélancolique",
+   "de": "schwermütig; wehmütig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "ta petite vie mélancolique",
+     "de": "dein kleines, wehmütiges Leben"
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "mélancolique"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0616",
+   "fr": "distraction",
+   "de": "die Ablenkung; die Zerstreuung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "distractions",
+   "examples": [
+    {
+     "fr": "pour distraction",
+     "de": "zur Zerstreuung"
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "distraction"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0617",
+   "fr": "midi",
+   "de": "der Mittag (le Midi = Südfrankreich)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "midis",
+   "examples": [
+    {
+     "fr": "Quand il est midi aux États-Unis",
+     "de": "Wenn es in den Vereinigten Staaten Mittag ist …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "midi"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0618",
+   "fr": "éloigné",
+   "de": "entfernt; weit weg",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "la France est bien trop éloignée",
+     "de": "Frankreich ist viel zu weit weg."
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "éloignée"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0619",
+   "fr": "crépuscule",
+   "de": "die Dämmerung",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "crépuscules",
+   "examples": [
+    {
+     "fr": "Et tu regardais le crépuscule chaque fois que tu le désirais",
+     "de": "Und du sahst die Dämmerung an, sooft du wolltest."
+    }
+   ],
+   "phrases": [],
+   "chapter": 6,
+   "forms": [
+    "crépuscule"
+   ],
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0620",
+   "fr": "fleur",
+   "de": "die Blume",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "fleurs",
+   "examples": [
+    {
+     "fr": "Je te dessinerai une armure pour ta fleur",
+     "de": "Ich werde dir eine Rüstung für deine Blume zeichnen …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "fleur",
+    "fleurs"
+   ],
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0621",
+   "fr": "éteindre",
+   "de": "löschen; auslöschen (s'éteindre = erlöschen)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "comme si, brusquement, toutes les étoiles s'éteignaient",
+     "de": "als ob plötzlich alle Sterne erlöschen würden"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "éteint",
+    "éteindre",
+    "éteignaient",
+    "éteignit",
+    "éteints",
+    "éteinte"
+   ],
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0622",
+   "fr": "million",
+   "de": "die Million",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "millions",
+   "examples": [
+    {
+     "fr": "Il y a des millions d'années que les fleurs fabriquent des épines.",
+     "de": "Seit Millionen von Jahren machen die Blumen Dornen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "millions"
+   ],
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0623",
+   "fr": "chercher",
+   "de": "suchen (aller chercher = holen)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "de chercher à comprendre",
+     "de": "verstehen zu wollen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "chercher",
+    "cherchent",
+    "cherches",
+    "cherché",
+    "chercha",
+    "cherchons"
+   ],
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0624",
+   "fr": "épine",
+   "de": "der Dorn; der Stachel",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "épines",
+   "examples": [
+    {
+     "fr": "Même les fleurs qui ont des épines",
+     "de": "Auch die Blumen, die Dornen haben?"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "épines"
+   ],
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0625",
+   "fr": "maintenant",
+   "de": "jetzt",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le petit prince était maintenant tout pâle de colère.",
+     "de": "Der kleine Prinz war jetzt ganz blass vor Zorn."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "maintenant"
+   ],
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0626",
+   "fr": "sentir",
+   "de": "fühlen; riechen (se sentir = sich fühlen)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je me sentais très maladroit.",
+     "de": "Ich fühlte mich sehr ungeschickt."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "sentais",
+    "sentait",
+    "sentit",
+    "sentirai",
+    "sentis"
+   ],
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0627",
+   "fr": "unique",
+   "de": "einzig; einzigartig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "une fleur unique au monde",
+     "de": "eine Blume, die es nur einmal auf der Welt gibt"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "unique"
+   ],
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0628",
+   "fr": "heureux",
+   "de": "glücklich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "ça suffit pour qu'il soit heureux",
+     "de": "das genügt, damit er glücklich ist"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "heureux"
+   ],
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0629",
+   "fr": "part",
+   "de": "der Teil (quelque part = irgendwo; de la part de = vonseiten)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "parts",
+   "examples": [
+    {
+     "fr": "Ma fleur est là quelque part",
+     "de": "Meine Blume ist irgendwo dort …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "part"
+   ],
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0630",
+   "fr": "oh",
+   "de": "oh",
+   "pos": "interj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "— Oh !",
+     "de": "Oh!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "oh"
+   ],
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0631",
+   "fr": "vent",
+   "de": "der Wind",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "vents",
+   "examples": [
+    {
+     "fr": "Il secouait au vent des cheveux tout dorés",
+     "de": "Er schüttelte goldene Haare im Wind."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "vent"
+   ],
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0632",
+   "fr": "année",
+   "de": "das Jahr",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "années",
+   "examples": [
+    {
+     "fr": "des millions d'années",
+     "de": "seit Millionen von Jahren"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "années",
+    "année"
+   ],
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0633",
+   "fr": "bras",
+   "de": "der Arm",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "bras",
+   "examples": [
+    {
+     "fr": "Je le pris dans les bras.",
+     "de": "Ich nahm ihn in die Arme."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "bras"
+   ],
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0634",
+   "fr": "occuper",
+   "de": "beschäftigen (s'occuper de = sich kümmern um)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je m'occupe, moi, de choses sérieuses",
+     "de": "Ich beschäftige mich mit ernsten Dingen!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "occupé",
+    "occupe",
+    "occupent"
+   ],
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0635",
+   "fr": "apparaître",
+   "de": "erscheinen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "ma panne commençait de m'apparaître comme très grave",
+     "de": "meine Panne kam mir sehr ernst vor"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "apparaître",
+    "apparaissaient",
+    "apparut",
+    "apparu"
+   ],
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0636",
+   "fr": "main",
+   "de": "die Hand",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "mains",
+   "examples": [
+    {
+     "fr": "mon marteau à la main",
+     "de": "mit dem Hammer in der Hand"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "mains",
+    "main"
+   ],
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0637",
+   "fr": "monsieur",
+   "de": "der Herr",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "messieurs",
+   "examples": [
+    {
+     "fr": "un Monsieur cramoisi",
+     "de": "ein puterroter Herr"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "monsieur"
+   ],
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0638",
+   "fr": "compte",
+   "de": "die Rechnung; das Konto (se rendre compte = merken)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "comptes",
+   "examples": [
+    {
+     "fr": "sans se rendre compte de ce qu'il fait",
+     "de": "und er merkt nicht einmal, was er tut"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "compte"
+   ],
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0639",
+   "fr": "rougir",
+   "de": "erröten; rot werden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il rougit, puis reprit",
+     "de": "Er errötete und sprach dann weiter."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "rougit"
+   ],
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0640",
+   "fr": "muselière",
+   "de": "der Maulkorb",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "muselières",
+   "examples": [
+    {
+     "fr": "Je lui dessinerai une muselière, à ton mouton",
+     "de": "Ich werde ihm einen Maulkorb zeichnen, deinem Schaf …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "muselière"
+   ],
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0641",
+   "fr": "serrer",
+   "de": "drücken; festziehen (serré = fest, eng)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "un boulon trop serré",
+     "de": "eine zu fest sitzende Schraube"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "serré",
+    "serrés",
+    "serrais"
+   ],
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0642",
+   "fr": "boulon",
+   "de": "der Bolzen; die Schraube",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "boulons",
+   "examples": [
+    {
+     "fr": "J'étais irrité par mon boulon",
+     "de": "Ich ärgerte mich über meine Schraube."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "boulon"
+   ],
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0643",
+   "fr": "honte",
+   "de": "die Scham (avoir honte = sich schämen)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "hontes",
+   "examples": [
+    {
+     "fr": "Ça me fit un peu honte.",
+     "de": "Ich schämte mich ein bisschen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "honte"
+   ],
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0644",
+   "fr": "cheveu",
+   "de": "das Haar",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "cheveux",
+   "examples": [
+    {
+     "fr": "des cheveux tout dorés",
+     "de": "ganz goldene Haare"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "cheveux"
+   ],
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0645",
+   "fr": "reprendre",
+   "de": "wieder nehmen; fortfahren; weitersprechen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il rougit, puis reprit",
+     "de": "Er errötete und sprach dann weiter."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "reprit"
+   ],
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0646",
+   "fr": "craindre",
+   "de": "fürchten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "me faisait craindre le pire",
+     "de": "ließ mich das Schlimmste befürchten"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "crains",
+    "craindre"
+   ],
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0647",
+   "fr": "renoncer",
+   "de": "verzichten; aufgeben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le petit prince ne renonçait jamais à une question",
+     "de": "Der kleine Prinz verzichtete nie auf eine Frage."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "renoncé",
+    "renonçait"
+   ],
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0648",
+   "fr": "faible",
+   "de": "schwach",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Les fleurs sont faibles.",
+     "de": "Die Blumen sind schwach."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "faible",
+    "faibles"
+   ],
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0649",
+   "fr": "naïf",
+   "de": "naiv",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Elles sont naïves.",
+     "de": "Sie sind naiv."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "naïves",
+    "naïf",
+    "naïve"
+   ],
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0650",
+   "fr": "rassurer",
+   "de": "beruhigen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Elles se rassurent comme elles peuvent.",
+     "de": "Sie beruhigen sich, so gut sie können."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "rassurent",
+    "rassuré",
+    "rassura"
+   ],
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0651",
+   "fr": "marteau",
+   "de": "der Hammer",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "marteaux",
+   "examples": [
+    {
+     "fr": "mon marteau à la main",
+     "de": "mit dem Hammer in der Hand"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "marteau"
+   ],
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0652",
+   "fr": "déranger",
+   "de": "stören",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le petit prince dérangea de nouveau mes réflexions",
+     "de": "Der kleine Prinz störte von Neuem meine Gedanken."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "dérangea",
+    "dérangeaient",
+    "dérangé"
+   ],
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0653",
+   "fr": "doigt",
+   "de": "der Finger",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "doigts",
+   "examples": [
+    {
+     "fr": "les doigts noirs de cambouis",
+     "de": "die Finger schwarz von Schmieröl"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "doigt",
+    "doigts"
+   ],
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0654",
+   "fr": "respirer",
+   "de": "atmen; einatmen; riechen an",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il n'a jamais respiré une fleur.",
+     "de": "Er hat nie an einer Blume gerochen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "respiré",
+    "respirer",
+    "respirais"
+   ],
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0655",
+   "fr": "addition",
+   "de": "die Addition; die Rechnung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "additions",
+   "examples": [
+    {
+     "fr": "Il n'a jamais rien fait d'autre que des additions.",
+     "de": "Er hat nie etwas anderes gemacht als Additionen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "additions",
+    "addition"
+   ],
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0656",
+   "fr": "mystérieux",
+   "de": "geheimnisvoll",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est tellement mystérieux, le pays des larmes.",
+     "de": "Es ist so geheimnisvoll, das Land der Tränen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "mystérieux",
+    "mystérieuse"
+   ],
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0657",
+   "fr": "pâle",
+   "de": "blass",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "tout pâle de colère",
+     "de": "ganz blass vor Zorn"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "pâle"
+   ],
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0658",
+   "fr": "consoler",
+   "de": "trösten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "un petit prince à consoler",
+     "de": "ein kleiner Prinz, den man trösten musste!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "consolé",
+    "consoler"
+   ],
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0659",
+   "fr": "cinquième",
+   "de": "fünfter, fünfte, fünftes",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le cinquième jour",
+     "de": "am fünften Tag"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "cinquième"
+   ],
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0660",
+   "fr": "soucieux",
+   "de": "besorgt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "J'étais très soucieux",
+     "de": "Ich war sehr besorgt."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "soucieux"
+   ],
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0661",
+   "fr": "pur",
+   "de": "rein; pur",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "c'est de la pure méchanceté",
+     "de": "reine Bosheit"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "pure",
+    "pur"
+   ],
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0662",
+   "fr": "sorte",
+   "de": "die Art; die Sorte",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "sortes",
+   "examples": [
+    {
+     "fr": "avec une sorte de rancune",
+     "de": "mit einer Art Groll"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "sorte",
+    "sortes"
+   ],
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0663",
+   "fr": "instant",
+   "de": "der Augenblick",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "instants",
+   "examples": [
+    {
+     "fr": "À cet instant-là je me disais",
+     "de": "In diesem Augenblick sagte ich mir …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "instant"
+   ],
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0664",
+   "fr": "doré",
+   "de": "golden; vergoldet",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "des cheveux tout dorés",
+     "de": "ganz goldene Haare"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "dorés",
+    "doré"
+   ],
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0665",
+   "fr": "journée",
+   "de": "der Tag (Verlauf)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "journées",
+   "examples": [
+    {
+     "fr": "Et toute la journée il répète",
+     "de": "Und den ganzen Tag wiederholt er …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "journée"
+   ],
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0666",
+   "fr": "champignon",
+   "de": "der Pilz",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "champignons",
+   "examples": [
+    {
+     "fr": "ce n'est pas un homme, c'est un champignon",
+     "de": "Das ist kein Mensch, das ist ein Pilz!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "champignon"
+   ],
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0667",
+   "fr": "fabriquer",
+   "de": "herstellen; machen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "les fleurs fabriquent des épines",
+     "de": "Die Blumen machen Dornen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "fabriquent",
+    "fabriquer"
+   ],
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0668",
+   "fr": "rouge",
+   "de": "rot",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "un gros Monsieur rouge",
+     "de": "ein dicker, roter Herr"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "rouge",
+    "rouges"
+   ],
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0669",
+   "fr": "rendre",
+   "de": "zurückgeben; machen (se rendre compte = merken)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "sans se rendre compte de ce qu'il fait",
+     "de": "ohne zu merken, was er tut"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "rendre",
+    "rendra"
+   ],
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0670",
+   "fr": "atteindre",
+   "de": "erreichen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je ne savais comment l'atteindre",
+     "de": "Ich wusste nicht, wie ich ihn erreichen sollte."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "atteindre",
+    "atteint"
+   ],
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0671",
+   "fr": "rejoindre",
+   "de": "wiederfinden; einholen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "où le rejoindre",
+     "de": "wo ich ihn wiederfinden sollte"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "rejoindre"
+   ],
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0672",
+   "fr": "larme",
+   "de": "die Träne",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "larmes",
+   "examples": [
+    {
+     "fr": "le pays des larmes",
+     "de": "das Land der Tränen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "larmes"
+   ],
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0673",
+   "fr": "brusquerie",
+   "de": "die Schroffheit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "brusqueries",
+   "examples": [
+    {
+     "fr": "Il me demanda avec brusquerie",
+     "de": "Er fragte mich schroff."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "brusquerie"
+   ],
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0674",
+   "fr": "préambule",
+   "de": "die Einleitung (sans préambule = ohne Umschweife)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "préambules",
+   "examples": [
+    {
+     "fr": "sans préambule",
+     "de": "ohne Umschweife"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "préambule"
+   ],
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0675",
+   "fr": "fruit",
+   "de": "die Frucht",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "fruits",
+   "examples": [
+    {
+     "fr": "comme le fruit d'un problème longtemps médité",
+     "de": "wie die Frucht eines lange durchdachten Problems"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "fruit"
+   ],
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0676",
+   "fr": "méditer",
+   "de": "nachsinnen; überdenken",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "un problème longtemps médité en silence",
+     "de": "ein lange schweigend überdachtes Problem"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "médité"
+   ],
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0677",
+   "fr": "dévisser",
+   "de": "abschrauben; lösen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "de dévisser un boulon trop serré",
+     "de": "eine zu feste Schraube zu lösen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "dévisser"
+   ],
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0678",
+   "fr": "épuiser",
+   "de": "erschöpfen (s'épuiser = zur Neige gehen)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "l'eau à boire qui s'épuisait",
+     "de": "das Trinkwasser, das zur Neige ging"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "épuisait"
+   ],
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0679",
+   "fr": "pire",
+   "de": "das Schlimmste (pire = schlimmer)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "pires",
+   "examples": [
+    {
+     "fr": "me faisait craindre le pire",
+     "de": "ließ mich das Schlimmste befürchten"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "pire"
+   ],
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0680",
+   "fr": "méchanceté",
+   "de": "die Bosheit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "méchancetés",
+   "examples": [
+    {
+     "fr": "c'est de la pure méchanceté de la part des fleurs",
+     "de": "reine Bosheit der Blumen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "méchanceté"
+   ],
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0681",
+   "fr": "rancune",
+   "de": "der Groll",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "rancunes",
+   "examples": [
+    {
+     "fr": "avec une sorte de rancune",
+     "de": "mit einer Art Groll"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "rancune"
+   ],
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0682",
+   "fr": "résister",
+   "de": "widerstehen; standhalten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Si ce boulon résiste encore",
+     "de": "Wenn diese Schraube noch standhält …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "résiste"
+   ],
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0683",
+   "fr": "noir",
+   "de": "schwarz",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "les doigts noirs de cambouis",
+     "de": "die Finger schwarz von Schmieröl"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "noirs"
+   ],
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0684",
+   "fr": "cambouis",
+   "de": "das Altöl; die Schmiere",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "cambouis",
+   "examples": [
+    {
+     "fr": "les doigts noirs de cambouis",
+     "de": "die Finger schwarz von Schmieröl"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "cambouis"
+   ],
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0685",
+   "fr": "objet",
+   "de": "der Gegenstand",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "objets",
+   "examples": [
+    {
+     "fr": "penché sur un objet qui lui semblait très laid",
+     "de": "über einen Gegenstand gebeugt, der ihm sehr hässlich vorkam"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "objet"
+   ],
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0686",
+   "fr": "laid",
+   "de": "hässlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "qui lui semblait très laid",
+     "de": "sehr hässlich"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "laid"
+   ],
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0687",
+   "fr": "impitoyable",
+   "de": "unerbittlich; erbarmungslos",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Mais, impitoyable, il ajouta",
+     "de": "Aber unerbittlich fügte er hinzu:"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "impitoyable"
+   ],
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0688",
+   "fr": "mélanger",
+   "de": "mischen; durcheinanderbringen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "tu mélanges tout",
+     "de": "Du bringst alles durcheinander!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "mélanges"
+   ],
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0689",
+   "fr": "secouer",
+   "de": "schütteln",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il secouait au vent des cheveux tout dorés",
+     "de": "Er schüttelte goldene Haare im Wind."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "secouait"
+   ],
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0690",
+   "fr": "cramoisi",
+   "de": "puterrot; karmesinrot",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "un Monsieur cramoisi",
+     "de": "ein puterroter Herr"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "cramoisi"
+   ],
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0691",
+   "fr": "gonfler",
+   "de": "aufblasen; anschwellen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "et ça le fait gonfler d'orgueil",
+     "de": "und das lässt ihn vor Stolz anschwellen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "gonfler"
+   ],
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0692",
+   "fr": "orgueil",
+   "de": "der Stolz; der Hochmut",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "orgueils",
+   "examples": [
+    {
+     "fr": "gonfler d'orgueil",
+     "de": "vor Stolz anschwellen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "orgueil"
+   ],
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0693",
+   "fr": "colère",
+   "de": "der Zorn; die Wut",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "colères",
+   "examples": [
+    {
+     "fr": "tout pâle de colère",
+     "de": "ganz blass vor Zorn"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "colère"
+   ],
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0694",
+   "fr": "guerre",
+   "de": "der Krieg",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "guerres",
+   "examples": [
+    {
+     "fr": "la guerre des moutons et des fleurs",
+     "de": "der Krieg der Schafe und der Blumen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "guerre"
+   ],
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0695",
+   "fr": "nulle part",
+   "de": "nirgends (nulle part)",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "qui n'existe nulle part",
+     "de": "die es nirgends gibt"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "nulle"
+   ],
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0696",
+   "fr": "anéantir",
+   "de": "vernichten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "qu'un petit mouton peut anéantir d'un seul coup",
+     "de": "die ein kleines Schaf mit einem Schlag vernichten kann"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "anéantir"
+   ],
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0697",
+   "fr": "exemplaire",
+   "de": "das Exemplar",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "exemplaires",
+   "examples": [
+    {
+     "fr": "une fleur qui n'existe qu'à un exemplaire",
+     "de": "eine Blume, die es nur in einem Exemplar gibt"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "exemplaire"
+   ],
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0698",
+   "fr": "sanglot",
+   "de": "das Schluchzen",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "sanglots",
+   "examples": [
+    {
+     "fr": "Il éclata brusquement en sanglots.",
+     "de": "Er brach plötzlich in Schluchzen aus."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "sanglots"
+   ],
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0699",
+   "fr": "lâcher",
+   "de": "loslassen; fallen lassen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "J'avais lâché mes outils.",
+     "de": "Ich hatte mein Werkzeug fallen lassen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "lâché"
+   ],
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0700",
+   "fr": "outil",
+   "de": "das Werkzeug",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "outils",
+   "examples": [
+    {
+     "fr": "J'avais lâché mes outils.",
+     "de": "Ich hatte mein Werkzeug fallen lassen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "outils"
+   ],
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0701",
+   "fr": "bercer",
+   "de": "wiegen; schaukeln",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je le berçai.",
+     "de": "Ich wiegte ihn."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "berçai"
+   ],
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0702",
+   "fr": "armure",
+   "de": "die Rüstung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "armures",
+   "examples": [
+    {
+     "fr": "une armure pour ta fleur",
+     "de": "eine Rüstung für deine Blume"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "armure"
+   ],
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0703",
+   "fr": "maladroit",
+   "de": "ungeschickt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je me sentais très maladroit.",
+     "de": "Ich fühlte mich sehr ungeschickt."
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "maladroit"
+   ],
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0704",
+   "fr": "pays",
+   "de": "das Land",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "pays",
+   "examples": [
+    {
+     "fr": "le pays des larmes",
+     "de": "das Land der Tränen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 7,
+   "forms": [
+    "pays"
+   ],
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0705",
+   "fr": "heure",
+   "de": "die Stunde; die Uhrzeit (à l'heure = pünktlich)",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "heures",
+   "examples": [
+    {
+     "fr": "justement à l'heure du lever du soleil",
+     "de": "genau zur Stunde des Sonnenaufgangs"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "heure",
+    "heures"
+   ],
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0706",
+   "fr": "temps",
+   "de": "die Zeit; das Wetter (en même temps = gleichzeitig)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "temps",
+   "examples": [
+    {
+     "fr": "Et je suis née en même temps que le soleil",
+     "de": "Und ich bin zur gleichen Zeit wie die Sonne geboren …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "temps"
+   ],
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0707",
+   "fr": "quatre",
+   "de": "vier",
+   "pos": "num",
+   "article": null,
+   "examples": [
+    {
+     "fr": "ses quatre épines",
+     "de": "ihre vier Dornen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "quatre"
+   ],
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0708",
+   "fr": "place",
+   "de": "der Platz",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "places",
+   "examples": [
+    {
+     "fr": "qui ne tenaient point de place",
+     "de": "die keinen Platz einnahmen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "place"
+   ],
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0709",
+   "fr": "juger",
+   "de": "beurteilen; richten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "J'aurais dû la juger sur les actes",
+     "de": "Ich hätte sie nach ihren Taten beurteilen sollen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "juger",
+    "jugeras"
+   ],
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0710",
+   "fr": "point",
+   "de": "nicht (ne … point = gar nicht)",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "qui ne tenaient point de place",
+     "de": "die gar keinen Platz einnahmen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "point"
+   ],
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0711",
+   "fr": "vite",
+   "de": "schnell; bald",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "J'appris bien vite à mieux connaître cette fleur.",
+     "de": "Ich lernte diese Blume sehr bald besser kennen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "vite"
+   ],
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0712",
+   "fr": "globe",
+   "de": "die Glasglocke; die Kugel",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "globes",
+   "examples": [
+    {
+     "fr": "Le soir vous me mettrez sous globe.",
+     "de": "Am Abend stellen Sie mich unter eine Glasglocke."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "globe"
+   ],
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0713",
+   "fr": "tenir",
+   "de": "halten (tenir de la place = Platz einnehmen)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "qui ne tenaient point de place",
+     "de": "die keinen Platz einnahmen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "tenaient",
+    "tenir",
+    "tenait"
+   ],
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0714",
+   "fr": "écouter",
+   "de": "zuhören; hören auf",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "il ne faut jamais écouter les fleurs",
+     "de": "man darf nie auf Blumen hören"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "écouter",
+    "écoutée",
+    "écouté"
+   ],
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0715",
+   "fr": "mieux",
+   "de": "besser",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "à mieux connaître cette fleur",
+     "de": "besser kennen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "mieux"
+   ],
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0716",
+   "fr": "voici",
+   "de": "hier ist; da ist",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Et puis voici qu'un matin",
+     "de": "Und da hatte sie sich eines Morgens gezeigt."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "voici"
+   ],
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0717",
+   "fr": "deviner",
+   "de": "erraten; ahnen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "J'aurais dû deviner sa tendresse",
+     "de": "Ich hätte ihre Zärtlichkeit erraten sollen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "devina",
+    "deviner",
+    "devinai",
+    "devinerez"
+   ],
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-0718",
+   "fr": "penser",
+   "de": "denken",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "de penser à moi",
+     "de": "an mich zu denken"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "pensa",
+    "penser",
+    "pensé"
+   ],
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-0719",
+   "fr": "tigre",
+   "de": "der Tiger",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "tigres",
+   "examples": [
+    {
+     "fr": "Ils peuvent venir, les tigres, avec leurs griffes",
+     "de": "Sollen sie nur kommen, die Tiger, mit ihren Krallen!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "tigres"
+   ],
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-0720",
+   "fr": "chance",
+   "de": "das Glück; die Chance",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "chances",
+   "examples": [
+    {
+     "fr": "ce n'est pas de chance, pour une plante",
+     "de": "Das ist Pech für eine Pflanze."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "chance"
+   ],
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-0721",
+   "fr": "pardon",
+   "de": "die Verzeihung (pardon = Entschuldigung)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "pardons",
+   "examples": [
+    {
+     "fr": "Je vous demande pardon",
+     "de": "Ich bitte Sie um Verzeihung …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "pardon"
+   ],
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-0722",
+   "fr": "pétale",
+   "de": "das Blütenblatt",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "pétales",
+   "examples": [
+    {
+     "fr": "elle ajustait un à un ses pétales",
+     "de": "Sie richtete ihre Blütenblätter eins nach dem anderen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "pétales"
+   ],
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-0723",
+   "fr": "lentement",
+   "de": "langsam",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Elle s'habillait lentement",
+     "de": "Sie kleidete sich langsam an."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "lentement"
+   ],
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-0724",
+   "fr": "rayonnement",
+   "de": "der Glanz; das Strahlen",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "rayonnements",
+   "examples": [
+    {
+     "fr": "dans le plein rayonnement de sa beauté",
+     "de": "im vollen Glanz ihrer Schönheit"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "rayonnement"
+   ],
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-0725",
+   "fr": "justement",
+   "de": "genau; gerade",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "justement à l'heure du lever du soleil",
+     "de": "genau zur Stunde des Sonnenaufgangs"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "justement"
+   ],
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-0726",
+   "fr": "naître",
+   "de": "geboren werden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "je suis née en même temps que le soleil",
+     "de": "Ich bin zur gleichen Zeit wie die Sonne geboren."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "née",
+    "naître"
+   ],
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-0727",
+   "fr": "griffe",
+   "de": "die Kralle",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "griffes",
+   "examples": [
+    {
+     "fr": "avec leurs griffes",
+     "de": "mit ihren Krallen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "griffes"
+   ],
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-0728",
+   "fr": "paravent",
+   "de": "der Wandschirm",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "paravents",
+   "examples": [
+    {
+     "fr": "Vous n'auriez pas un paravent",
+     "de": "Hätten Sie keinen Wandschirm?"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "paravent"
+   ],
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-0729",
+   "fr": "installer",
+   "de": "einrichten; aufstellen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est mal installé.",
+     "de": "Das ist schlecht eingerichtet."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "installé",
+    "installai"
+   ],
+   "lesson": "l-0061"
+  },
+  {
+   "id": "w-0730",
+   "fr": "tort",
+   "de": "das Unrecht (avoir tort = unrecht haben)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "torts",
+   "examples": [
+    {
+     "fr": "pour mettre le petit prince dans son tort",
+     "de": "um den kleinen Prinzen ins Unrecht zu setzen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "tort"
+   ],
+   "lesson": "l-0061"
+  },
+  {
+   "id": "w-0731",
+   "fr": "importance",
+   "de": "die Bedeutung; die Wichtigkeit",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "importances",
+   "examples": [
+    {
+     "fr": "des mots sans importance",
+     "de": "unbedeutende Worte"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "importance"
+   ],
+   "lesson": "l-0061"
+  },
+  {
+   "id": "w-0732",
+   "fr": "éclairer",
+   "de": "beleuchten; erhellen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Elle m'embaumait et m'éclairait.",
+     "de": "Sie erfüllte mich mit Duft und Licht."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "éclairait",
+    "éclairées",
+    "éclairer"
+   ],
+   "lesson": "l-0061"
+  },
+  {
+   "id": "w-0733",
+   "fr": "surveiller",
+   "de": "überwachen; beobachten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "le petit prince avait surveillé de très près cette brindille",
+     "de": "Der kleine Prinz hatte diesen Trieb aus nächster Nähe beobachtet."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "surveillé",
+    "surveille"
+   ],
+   "lesson": "l-0061"
+  },
+  {
+   "id": "w-0734",
+   "fr": "énorme",
+   "de": "riesig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "un bouton énorme",
+     "de": "eine riesige Knospe"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "énorme",
+    "énormes"
+   ],
+   "lesson": "l-0061"
+  },
+  {
+   "id": "w-0735",
+   "fr": "abri",
+   "de": "der Schutz (à l'abri de = geschützt vor)",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "abris",
+   "examples": [
+    {
+     "fr": "à l'abri de sa chambre verte",
+     "de": "im Schutz ihres grünen Zimmers"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "abri"
+   ],
+   "lesson": "l-0061"
+  },
+  {
+   "id": "w-0736",
+   "fr": "plein",
+   "de": "voll",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "dans le plein rayonnement de sa beauté",
+     "de": "im vollen Glanz ihrer Schönheit"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "plein",
+    "pleines"
+   ],
+   "lesson": "l-0061"
+  },
+  {
+   "id": "w-0737",
+   "fr": "beauté",
+   "de": "die Schönheit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "beautés",
+   "examples": [
+    {
+     "fr": "de sa beauté",
+     "de": "ihre Schönheit"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "beauté"
+   ],
+   "lesson": "l-0061"
+  },
+  {
+   "id": "w-0738",
+   "fr": "déjeuner",
+   "de": "das Mittagessen (petit déjeuner = Frühstück)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "déjeuners",
+   "examples": [
+    {
+     "fr": "C'est l'heure, je crois, du petit déjeuner",
+     "de": "Es ist Zeit für das Frühstück."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "déjeuner"
+   ],
+   "lesson": "l-0061"
+  },
+  {
+   "id": "w-0739",
+   "fr": "confus",
+   "de": "verlegen; verwirrt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "tout confus",
+     "de": "ganz verlegen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "confus"
+   ],
+   "lesson": "l-0061"
+  },
+  {
+   "id": "w-0740",
+   "fr": "frais",
+   "de": "frisch; kühl",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "un arrosoir d'eau fraîche",
+     "de": "eine Gießkanne mit frischem Wasser"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "fraîche",
+    "frais"
+   ],
+   "lesson": "l-0061"
+  },
+  {
+   "id": "w-0741",
+   "fr": "tourmenter",
+   "de": "quälen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ainsi l'avait-elle bien vite tourmenté par sa vanité",
+     "de": "So hatte sie ihn mit ihrer Eitelkeit bald gequält."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "tourmenté",
+    "tourmenta"
+   ],
+   "lesson": "l-0062"
+  },
+  {
+   "id": "w-0742",
+   "fr": "horreur",
+   "de": "das Grauen (avoir horreur de = verabscheuen)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "horreurs",
+   "examples": [
+    {
+     "fr": "mais j'ai horreur des courants d'air",
+     "de": "aber Zugluft ist mir ein Graus"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "horreur"
+   ],
+   "lesson": "l-0062"
+  },
+  {
+   "id": "w-0743",
+   "fr": "courant",
+   "de": "die Strömung (courant d'air = Zugluft)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "courants",
+   "examples": [
+    {
+     "fr": "des courants d'air",
+     "de": "Zugluft"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "courants"
+   ],
+   "lesson": "l-0062"
+  },
+  {
+   "id": "w-0744",
+   "fr": "humilier",
+   "de": "demütigen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Humiliée de s'être laissé surprendre",
+     "de": "gedemütigt"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "humiliée",
+    "humilier"
+   ],
+   "lesson": "l-0062"
+  },
+  {
+   "id": "w-0745",
+   "fr": "tousser",
+   "de": "husten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "elle avait toussé deux ou trois fois",
+     "de": "Sie hatte zwei- oder dreimal gehustet."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "toussé",
+    "tousserait"
+   ],
+   "lesson": "l-0062"
+  },
+  {
+   "id": "w-0746",
+   "fr": "malheureux",
+   "de": "unglücklich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "et était devenu très malheureux",
+     "de": "und war sehr unglücklich geworden"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "malheureux"
+   ],
+   "lesson": "l-0062"
+  },
+  {
+   "id": "w-0747",
+   "fr": "embaumer",
+   "de": "duften; mit Duft erfüllen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Elle m'embaumait",
+     "de": "Sie erfüllte mich mit Duft."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "embaumait"
+   ],
+   "lesson": "l-0062"
+  },
+  {
+   "id": "w-0748",
+   "fr": "orner",
+   "de": "schmücken",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "ornées d'un seul rang de pétales",
+     "de": "mit einem einzigen Kranz von Blütenblättern geschmückt"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "ornées"
+   ],
+   "lesson": "l-0062"
+  },
+  {
+   "id": "w-0749",
+   "fr": "rang",
+   "de": "die Reihe; der Rang",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "rangs",
+   "examples": [
+    {
+     "fr": "d'un seul rang de pétales",
+     "de": "ein einziger Kranz von Blütenblättern"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "rang"
+   ],
+   "lesson": "l-0062"
+  },
+  {
+   "id": "w-0750",
+   "fr": "germer",
+   "de": "keimen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Mais celle-là avait germé un jour",
+     "de": "Diese hier war eines Tages gekeimt."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "germé"
+   ],
+   "lesson": "l-0062"
+  },
+  {
+   "id": "w-0751",
+   "fr": "apporter",
+   "de": "bringen; mitbringen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "d'une graine apportée d'on ne sait où",
+     "de": "aus einem Samen, der von irgendwoher gebracht worden war"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "apportée"
+   ],
+   "lesson": "l-0062"
+  },
+  {
+   "id": "w-0752",
+   "fr": "genre",
+   "de": "die Art; die Gattung",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "genres",
+   "examples": [
+    {
+     "fr": "un nouveau genre de baobab",
+     "de": "eine neue Art von Affenbrotbaum"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "genre"
+   ],
+   "lesson": "l-0062"
+  },
+  {
+   "id": "w-0753",
+   "fr": "cesser",
+   "de": "aufhören",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Mais l'arbuste cessa vite de croître",
+     "de": "Aber der Strauch hörte bald auf zu wachsen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "cessa"
+   ],
+   "lesson": "l-0063"
+  },
+  {
+   "id": "w-0754",
+   "fr": "croître",
+   "de": "wachsen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "cessa vite de croître",
+     "de": "aufhören zu wachsen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "croître"
+   ],
+   "lesson": "l-0063"
+  },
+  {
+   "id": "w-0755",
+   "fr": "installation",
+   "de": "die Entstehung; die Einrichtung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "installations",
+   "examples": [
+    {
+     "fr": "l'installation d'un bouton énorme",
+     "de": "die Entstehung einer riesigen Knospe"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "installation"
+   ],
+   "lesson": "l-0063"
+  },
+  {
+   "id": "w-0756",
+   "fr": "bouton",
+   "de": "die Knospe; der Knopf",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "boutons",
+   "examples": [
+    {
+     "fr": "un bouton énorme",
+     "de": "eine riesige Knospe"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "bouton"
+   ],
+   "lesson": "l-0063"
+  },
+  {
+   "id": "w-0757",
+   "fr": "miraculeux",
+   "de": "wunderbar",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "une apparition miraculeuse",
+     "de": "eine wunderbare Erscheinung"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "miraculeuse"
+   ],
+   "lesson": "l-0063"
+  },
+  {
+   "id": "w-0758",
+   "fr": "finir",
+   "de": "beenden; aufhören (en finir = fertig werden)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "mais la fleur n'en finissait pas",
+     "de": "aber die Blume wurde nicht fertig"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "finissait"
+   ],
+   "lesson": "l-0063"
+  },
+  {
+   "id": "w-0759",
+   "fr": "chambre",
+   "de": "das Zimmer",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "chambres",
+   "examples": [
+    {
+     "fr": "sa chambre verte",
+     "de": "ihr grünes Zimmer"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "chambre"
+   ],
+   "lesson": "l-0063"
+  },
+  {
+   "id": "w-0760",
+   "fr": "vert",
+   "de": "grün",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "sa chambre verte",
+     "de": "ihr grünes Zimmer"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "verte"
+   ],
+   "lesson": "l-0063"
+  },
+  {
+   "id": "w-0761",
+   "fr": "soin",
+   "de": "die Sorgfalt; die Pflege",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "soins",
+   "examples": [
+    {
+     "fr": "Elle choisissait avec soin ses couleurs.",
+     "de": "Sie wählte ihre Farben mit Sorgfalt."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "soin"
+   ],
+   "lesson": "l-0063"
+  },
+  {
+   "id": "w-0762",
+   "fr": "ajuster",
+   "de": "zurechtrücken; anpassen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "elle ajustait un à un ses pétales",
+     "de": "Sie richtete ihre Blütenblätter eins nach dem anderen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "ajustait"
+   ],
+   "lesson": "l-0063"
+  },
+  {
+   "id": "w-0763",
+   "fr": "fripé",
+   "de": "zerknittert",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "toute fripée comme les coquelicots",
+     "de": "ganz zerknittert wie die Mohnblumen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "fripée"
+   ],
+   "lesson": "l-0063"
+  },
+  {
+   "id": "w-0764",
+   "fr": "coquelicot",
+   "de": "die Mohnblume; der Klatschmohn",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "coquelicots",
+   "examples": [
+    {
+     "fr": "comme les coquelicots",
+     "de": "wie die Mohnblumen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "coquelicots"
+   ],
+   "lesson": "l-0063"
+  },
+  {
+   "id": "w-0765",
+   "fr": "coquet, coquette",
+   "de": "kokett; eitel",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Elle était très coquette",
+     "de": "Sie war sehr kokett!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "coquette"
+   ],
+   "lesson": "l-0064"
+  },
+  {
+   "id": "w-0766",
+   "fr": "précision",
+   "de": "die Genauigkeit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "précisions",
+   "examples": [
+    {
+     "fr": "avec tant de précision",
+     "de": "mit so viel Genauigkeit"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "précision"
+   ],
+   "lesson": "l-0064"
+  },
+  {
+   "id": "w-0767",
+   "fr": "bâiller",
+   "de": "gähnen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "dit en bâillant",
+     "de": "sagte sie gähnend"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "bâillant"
+   ],
+   "lesson": "l-0064"
+  },
+  {
+   "id": "w-0768",
+   "fr": "décoiffé",
+   "de": "zerzaust",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je suis encore toute décoiffée",
+     "de": "Ich bin noch ganz zerzaust …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "décoiffée"
+   ],
+   "lesson": "l-0064"
+  },
+  {
+   "id": "w-0769",
+   "fr": "contenir",
+   "de": "enthalten; zurückhalten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "ne put contenir son admiration",
+     "de": "konnte seine Bewunderung nicht zurückhalten"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "contenir"
+   ],
+   "lesson": "l-0064"
+  },
+  {
+   "id": "w-0770",
+   "fr": "admiration",
+   "de": "die Bewunderung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "admirations",
+   "examples": [
+    {
+     "fr": "son admiration",
+     "de": "seine Bewunderung"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "admiration"
+   ],
+   "lesson": "l-0064"
+  },
+  {
+   "id": "w-0771",
+   "fr": "modeste",
+   "de": "bescheiden",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "qu'elle n'était pas trop modeste",
+     "de": "dass sie nicht allzu bescheiden war"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "modeste"
+   ],
+   "lesson": "l-0064"
+  },
+  {
+   "id": "w-0772",
+   "fr": "émouvant",
+   "de": "rührend; bewegend",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "mais elle était si émouvante",
+     "de": "aber sie war so rührend!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "émouvante"
+   ],
+   "lesson": "l-0064"
+  },
+  {
+   "id": "w-0773",
+   "fr": "bientôt",
+   "de": "bald",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "avait-elle bientôt ajouté",
+     "de": "hatte sie bald hinzugefügt"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "bientôt"
+   ],
+   "lesson": "l-0064"
+  },
+  {
+   "id": "w-0774",
+   "fr": "bonté",
+   "de": "die Güte (avoir la bonté de = so freundlich sein)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "bontés",
+   "examples": [
+    {
+     "fr": "auriez-vous la bonté de penser à moi",
+     "de": "Hätten Sie die Güte, an mich zu denken …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "bonté"
+   ],
+   "lesson": "l-0064"
+  },
+  {
+   "id": "w-0775",
+   "fr": "arrosoir",
+   "de": "die Gießkanne",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "arrosoirs",
+   "examples": [
+    {
+     "fr": "un arrosoir d'eau fraîche",
+     "de": "eine Gießkanne mit frischem Wasser"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "arrosoir"
+   ],
+   "lesson": "l-0064"
+  },
+  {
+   "id": "w-0776",
+   "fr": "vanité",
+   "de": "die Eitelkeit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "vanités",
+   "examples": [
+    {
+     "fr": "par sa vanité un peu ombrageuse",
+     "de": "mit ihrer etwas empfindlichen Eitelkeit"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "vanité"
+   ],
+   "lesson": "l-0064"
+  },
+  {
+   "id": "w-0777",
+   "fr": "ombrageux",
+   "de": "empfindlich; argwöhnisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "sa vanité un peu ombrageuse",
+     "de": "ihre etwas empfindliche Eitelkeit"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "ombrageuse"
+   ],
+   "lesson": "l-0065"
+  },
+  {
+   "id": "w-0778",
+   "fr": "objecter",
+   "de": "einwenden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "avait objecté le petit prince",
+     "de": "hatte der kleine Prinz eingewandt"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "objecté"
+   ],
+   "lesson": "l-0065"
+  },
+  {
+   "id": "w-0779",
+   "fr": "froid",
+   "de": "kalt (il fait froid = es ist kalt)",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il fait très froid chez vous.",
+     "de": "Es ist sehr kalt bei Ihnen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "froid"
+   ],
+   "lesson": "l-0065"
+  },
+  {
+   "id": "w-0780",
+   "fr": "interrompre",
+   "de": "unterbrechen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Mais elle s'était interrompue.",
+     "de": "Aber sie hatte sich unterbrochen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "interrompue"
+   ],
+   "lesson": "l-0065"
+  },
+  {
+   "id": "w-0781",
+   "fr": "forme",
+   "de": "die Form; die Gestalt",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "formes",
+   "examples": [
+    {
+     "fr": "Elle était venue sous forme de graine.",
+     "de": "Sie war als Samen gekommen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "forme"
+   ],
+   "lesson": "l-0065"
+  },
+  {
+   "id": "w-0782",
+   "fr": "mensonge",
+   "de": "die Lüge",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "mensonges",
+   "examples": [
+    {
+     "fr": "un mensonge aussi naïf",
+     "de": "eine so naive Lüge"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "mensonge"
+   ],
+   "lesson": "l-0065"
+  },
+  {
+   "id": "w-0783",
+   "fr": "forcer",
+   "de": "zwingen; verstärken",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Alors elle avait forcé sa toux",
+     "de": "Da hatte sie ihren Husten verstärkt."
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "forcé"
+   ],
+   "lesson": "l-0065"
+  },
+  {
+   "id": "w-0784",
+   "fr": "toux",
+   "de": "der Husten",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "toux",
+   "examples": [
+    {
+     "fr": "sa toux",
+     "de": "ihr Husten"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "toux"
+   ],
+   "lesson": "l-0065"
+  },
+  {
+   "id": "w-0785",
+   "fr": "infliger",
+   "de": "zufügen; auferlegen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "pour lui infliger quand même des remords",
+     "de": "um ihm trotzdem Gewissensbisse zu machen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "infliger"
+   ],
+   "lesson": "l-0065"
+  },
+  {
+   "id": "w-0786",
+   "fr": "remords",
+   "de": "die Reue; der Gewissensbiss",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "remords",
+   "examples": [
+    {
+     "fr": "des remords",
+     "de": "Gewissensbisse"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "remords"
+   ],
+   "lesson": "l-0065"
+  },
+  {
+   "id": "w-0787",
+   "fr": "malgré",
+   "de": "trotz",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "fr": "malgré la bonne volonté de son amour",
+     "de": "trotz des guten Willens seiner Liebe"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "malgré"
+   ],
+   "lesson": "l-0065"
+  },
+  {
+   "id": "w-0788",
+   "fr": "volonté",
+   "de": "der Wille",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "volontés",
+   "examples": [
+    {
+     "fr": "la bonne volonté",
+     "de": "der gute Wille"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "volonté"
+   ],
+   "lesson": "l-0065"
+  },
+  {
+   "id": "w-0789",
+   "fr": "amour",
+   "de": "die Liebe",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "amours",
+   "examples": [
+    {
+     "fr": "de son amour",
+     "de": "seine Liebe"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "amour"
+   ],
+   "lesson": "l-0066"
+  },
+  {
+   "id": "w-0790",
+   "fr": "douter",
+   "de": "zweifeln",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "avait vite douté d'elle",
+     "de": "hatte bald an ihr gezweifelt"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "douté"
+   ],
+   "lesson": "l-0066"
+  },
+  {
+   "id": "w-0791",
+   "fr": "réjouir",
+   "de": "erfreuen (se réjouir = sich freuen)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "mais je ne savais pas m'en réjouir",
+     "de": "aber ich konnte mich nicht darüber freuen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "réjouir"
+   ],
+   "lesson": "l-0066"
+  },
+  {
+   "id": "w-0792",
+   "fr": "agacer",
+   "de": "ärgern; reizen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "qui m'avait tellement agacé",
+     "de": "die mich so geärgert hatte"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "agacé"
+   ],
+   "lesson": "l-0066"
+  },
+  {
+   "id": "w-0793",
+   "fr": "attendrir",
+   "de": "rühren; erweichen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "eût dû m'attendrir",
+     "de": "hätte mich rühren müssen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "attendrir"
+   ],
+   "lesson": "l-0066"
+  },
+  {
+   "id": "w-0794",
+   "fr": "acte",
+   "de": "die Tat; die Handlung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "actes",
+   "examples": [
+    {
+     "fr": "sur les actes et non sur les mots",
+     "de": "nach den Taten und nicht nach den Worten"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "actes"
+   ],
+   "lesson": "l-0066"
+  },
+  {
+   "id": "w-0795",
+   "fr": "s'enfuir",
+   "de": "fliehen (s'enfuir)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je n'aurais jamais dû m'enfuir",
+     "de": "Ich hätte nie fliehen dürfen!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "enfuir"
+   ],
+   "lesson": "l-0066"
+  },
+  {
+   "id": "w-0796",
+   "fr": "tendresse",
+   "de": "die Zärtlichkeit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "tendresses",
+   "examples": [
+    {
+     "fr": "sa tendresse",
+     "de": "ihre Zärtlichkeit"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "tendresse"
+   ],
+   "lesson": "l-0066"
+  },
+  {
+   "id": "w-0797",
+   "fr": "derrière",
+   "de": "hinter",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "fr": "derrière ses pauvres ruses",
+     "de": "hinter ihren armseligen Listen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "derrière"
+   ],
+   "lesson": "l-0066"
+  },
+  {
+   "id": "w-0798",
+   "fr": "pauvre",
+   "de": "arm; armselig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "ses pauvres ruses",
+     "de": "ihre armseligen Listen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "pauvres"
+   ],
+   "lesson": "l-0066"
+  },
+  {
+   "id": "w-0799",
+   "fr": "ruse",
+   "de": "die List",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "ruses",
+   "examples": [
+    {
+     "fr": "ses pauvres ruses",
+     "de": "ihre armseligen Listen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "ruses"
+   ],
+   "lesson": "l-0066"
+  },
+  {
+   "id": "w-0800",
+   "fr": "contradictoire",
+   "de": "widersprüchlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Les fleurs sont si contradictoires",
+     "de": "Die Blumen sind so widersprüchlich!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 8,
+   "forms": [
+    "contradictoires"
+   ],
+   "lesson": "l-0066"
+  },
+  {
+   "id": "w-0801",
+   "fr": "volcan",
+   "de": "der Vulkan",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "volcans",
+   "examples": [
+    {
+     "fr": "Il ramona soigneusement ses volcans en activité.",
+     "de": "Er fegte seine tätigen Vulkane sorgfältig."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "volcans",
+    "volcan"
+   ],
+   "lesson": "l-0067"
+  },
+  {
+   "id": "w-0802",
+   "fr": "posséder",
+   "de": "besitzen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il possédait deux volcans en activité.",
+     "de": "Er besaß zwei tätige Vulkane."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "possède",
+    "posséder",
+    "possédait",
+    "possèdes",
+    "possèdent"
+   ],
+   "lesson": "l-0067"
+  },
+  {
+   "id": "w-0803",
+   "fr": "revenir",
+   "de": "zurückkommen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "ne jamais devoir revenir",
+     "de": "nie mehr zurückkommen zu müssen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "revint",
+    "revenir",
+    "revenu",
+    "revient",
+    "reviendras",
+    "reviennent"
+   ],
+   "lesson": "l-0067"
+  },
+  {
+   "id": "w-0804",
+   "fr": "pleurer",
+   "de": "weinen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "elle ne voulait pas qu'il la vît pleurer",
+     "de": "Sie wollte nicht, dass er sie weinen sah."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "pleurer",
+    "pleura",
+    "pleurerai",
+    "pleurent",
+    "pleurait"
+   ],
+   "lesson": "l-0067"
+  },
+  {
+   "id": "w-0805",
+   "fr": "ordre",
+   "de": "die Ordnung; der Befehl",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "ordres",
+   "examples": [
+    {
+     "fr": "il mit sa planète bien en ordre",
+     "de": "Er brachte seinen Planeten gut in Ordnung."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "ordre",
+    "ordres"
+   ],
+   "lesson": "l-0067"
+  },
+  {
+   "id": "w-0806",
+   "fr": "ramoner",
+   "de": "(den Kamin) fegen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il ramona soigneusement ses volcans en activité.",
+     "de": "Er fegte seine tätigen Vulkane sorgfältig."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "ramona",
+    "ramone",
+    "ramonés",
+    "ramoner"
+   ],
+   "lesson": "l-0067"
+  },
+  {
+   "id": "w-0807",
+   "fr": "oiseau",
+   "de": "der Vogel",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "oiseaux",
+   "examples": [
+    {
+     "fr": "une migration d'oiseaux sauvages",
+     "de": "ein Zug wilder Vögel"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "oiseau",
+    "oiseaux"
+   ],
+   "lesson": "l-0067"
+  },
+  {
+   "id": "w-0808",
+   "fr": "dernier",
+   "de": "letzter",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "les dernières pousses de baobabs",
+     "de": "die letzten Triebe der Affenbrotbäume"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "dernière",
+    "dernières"
+   ],
+   "lesson": "l-0067"
+  },
+  {
+   "id": "w-0809",
+   "fr": "visite",
+   "de": "der Besuch (rendre visite = besuchen)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "visites",
+   "examples": [
+    {
+     "fr": "Sinon qui me rendra visite ?",
+     "de": "Wer wird mich sonst besuchen?"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "visite"
+   ],
+   "lesson": "l-0067"
+  },
+  {
+   "id": "w-0810",
+   "fr": "partir",
+   "de": "weggehen; abreisen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Tu as décidé de partir.",
+     "de": "Du hast beschlossen wegzugehen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "partir",
+    "pars"
+   ],
+   "lesson": "l-0067"
+  },
+  {
+   "id": "w-0811",
+   "fr": "activité",
+   "de": "die Tätigkeit (en activité = tätig)",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "activités",
+   "examples": [
+    {
+     "fr": "ses volcans en activité",
+     "de": "seine tätigen Vulkane"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "activité"
+   ],
+   "lesson": "l-0067"
+  },
+  {
+   "id": "w-0812",
+   "fr": "notre",
+   "de": "unser",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "fr": "sur notre terre",
+     "de": "auf unserer Erde"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "notre",
+    "nos"
+   ],
+   "lesson": "l-0067"
+  },
+  {
+   "id": "w-0813",
+   "fr": "doux",
+   "de": "sanft; angenehm",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "extrêmement doux",
+     "de": "äußerst angenehm"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "doux"
+   ],
+   "lesson": "l-0067"
+  },
+  {
+   "id": "w-0814",
+   "fr": "arroser",
+   "de": "gießen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "quand il arrosa une dernière fois la fleur",
+     "de": "als er die Blume ein letztes Mal goss"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "arrosa",
+    "arrose",
+    "arrosée"
+   ],
+   "lesson": "l-0068"
+  },
+  {
+   "id": "w-0815",
+   "fr": "rester",
+   "de": "bleiben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il restait là tout déconcerté",
+     "de": "Er blieb ganz verwirrt da stehen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "restait",
+    "resta",
+    "rester"
+   ],
+   "lesson": "l-0068"
+  },
+  {
+   "id": "w-0816",
+   "fr": "aucun",
+   "de": "kein (ne … aucun)",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Cela n'a aucune importance.",
+     "de": "Das hat keine Bedeutung."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "aucune",
+    "aucun"
+   ],
+   "lesson": "l-0068"
+  },
+  {
+   "id": "w-0817",
+   "fr": "bête",
+   "de": "das Tier",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "bêtes",
+   "examples": [
+    {
+     "fr": "Quant aux grosses bêtes, je ne crains rien.",
+     "de": "Vor großen Tieren habe ich keine Angst."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "bêtes",
+    "bête"
+   ],
+   "lesson": "l-0068"
+  },
+  {
+   "id": "w-0818",
+   "fr": "éruption",
+   "de": "der Ausbruch",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "éruptions",
+   "examples": [
+    {
+     "fr": "Les éruptions volcaniques sont comme des feux de cheminée.",
+     "de": "Vulkanausbrüche sind wie Kaminfeuer."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "éruptions"
+   ],
+   "lesson": "l-0068"
+  },
+  {
+   "id": "w-0819",
+   "fr": "envie",
+   "de": "die Lust (avoir envie de = Lust haben auf)",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "envies",
+   "examples": [
+    {
+     "fr": "il se découvrit l'envie de pleurer",
+     "de": "Er hatte plötzlich Lust zu weinen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "envie"
+   ],
+   "lesson": "l-0068"
+  },
+  {
+   "id": "w-0820",
+   "fr": "tâcher",
+   "de": "versuchen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Tâche d'être heureux.",
+     "de": "Versuch glücklich zu sein."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "tâche"
+   ],
+   "lesson": "l-0068"
+  },
+  {
+   "id": "w-0821",
+   "fr": "supporter",
+   "de": "ertragen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il faut bien que je supporte deux ou trois chenilles",
+     "de": "Ich muss wohl zwei oder drei Raupen ertragen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "supporte",
+    "supportais"
+   ],
+   "lesson": "l-0068"
+  },
+  {
+   "id": "w-0822",
+   "fr": "chenille",
+   "de": "die Raupe",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "chenilles",
+   "examples": [
+    {
+     "fr": "deux ou trois chenilles",
+     "de": "zwei oder drei Raupen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "chenilles"
+   ],
+   "lesson": "l-0068"
+  },
+  {
+   "id": "w-0823",
+   "fr": "sinon",
+   "de": "sonst",
+   "pos": "conj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Sinon qui me rendra visite ?",
+     "de": "Wer wird mich sonst besuchen?"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "sinon"
+   ],
+   "lesson": "l-0068"
+  },
+  {
+   "id": "w-0824",
+   "fr": "décider",
+   "de": "beschließen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Tu as décidé de partir.",
+     "de": "Du hast beschlossen wegzugehen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "décidé"
+   ],
+   "lesson": "l-0068"
+  },
+  {
+   "id": "w-0825",
+   "fr": "sot",
+   "de": "dumm",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "J'ai été sotte",
+     "de": "Ich bin dumm gewesen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "sotte",
+    "sot"
+   ],
+   "lesson": "l-0068"
+  },
+  {
+   "id": "w-0826",
+   "fr": "profiter",
+   "de": "nutzen; profitieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je crois qu'il profita, pour son évasion, d'une migration d'oiseaux sauvages.",
+     "de": "Ich glaube, er nutzte für seine Flucht einen Zug wilder Vögel."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "profita"
+   ],
+   "lesson": "l-0068"
+  },
+  {
+   "id": "w-0827",
+   "fr": "évasion",
+   "de": "die Flucht",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "évasions",
+   "examples": [
+    {
+     "fr": "pour son évasion",
+     "de": "für seine Flucht"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "évasion"
+   ],
+   "lesson": "l-0069"
+  },
+  {
+   "id": "w-0828",
+   "fr": "migration",
+   "de": "der Vogelzug; die Wanderung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "migrations",
+   "examples": [
+    {
+     "fr": "une migration d'oiseaux sauvages",
+     "de": "ein Zug wilder Vögel"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "migration"
+   ],
+   "lesson": "l-0069"
+  },
+  {
+   "id": "w-0829",
+   "fr": "sauvage",
+   "de": "wild",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "d'oiseaux sauvages",
+     "de": "wilde Vögel"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "sauvages"
+   ],
+   "lesson": "l-0069"
+  },
+  {
+   "id": "w-0830",
+   "fr": "commode",
+   "de": "praktisch; bequem",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Et c'était bien commode",
+     "de": "Und das war sehr praktisch."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "commode"
+   ],
+   "lesson": "l-0069"
+  },
+  {
+   "id": "w-0831",
+   "fr": "chauffer",
+   "de": "wärmen; heizen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "pour faire chauffer le petit déjeuner",
+     "de": "um das Frühstück aufzuwärmen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "chauffer"
+   ],
+   "lesson": "l-0069"
+  },
+  {
+   "id": "w-0832",
+   "fr": "également",
+   "de": "ebenfalls; auch",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il ramona donc également le volcan éteint.",
+     "de": "Er fegte also auch den erloschenen Vulkan."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "également"
+   ],
+   "lesson": "l-0069"
+  },
+  {
+   "id": "w-0833",
+   "fr": "brûler",
+   "de": "brennen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "les volcans brûlent doucement et régulièrement",
+     "de": "Die Vulkane brennen sanft und gleichmäßig."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "brûlent"
+   ],
+   "lesson": "l-0069"
+  },
+  {
+   "id": "w-0834",
+   "fr": "volcanique",
+   "de": "vulkanisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Les éruptions volcaniques",
+     "de": "Vulkanausbrüche"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "volcaniques"
+   ],
+   "lesson": "l-0069"
+  },
+  {
+   "id": "w-0835",
+   "fr": "feu",
+   "de": "das Feuer",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "feux",
+   "examples": [
+    {
+     "fr": "des feux de cheminée",
+     "de": "Kaminfeuer"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "feux"
+   ],
+   "lesson": "l-0069"
+  },
+  {
+   "id": "w-0836",
+   "fr": "cheminée",
+   "de": "der Kamin; der Schornstein",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "cheminées",
+   "examples": [
+    {
+     "fr": "des feux de cheminée",
+     "de": "Kaminfeuer"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "cheminée"
+   ],
+   "lesson": "l-0069"
+  },
+  {
+   "id": "w-0837",
+   "fr": "évidemment",
+   "de": "natürlich; offensichtlich",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Évidemment sur notre terre nous sommes beaucoup trop petits",
+     "de": "Natürlich sind wir auf unserer Erde viel zu klein."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "évidemment"
+   ],
+   "lesson": "l-0069"
+  },
+  {
+   "id": "w-0838",
+   "fr": "causer",
+   "de": "verursachen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est pourquoi ils nous causent des tas d'ennuis.",
+     "de": "Deshalb verursachen sie uns einen Haufen Ärger."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "causent"
+   ],
+   "lesson": "l-0069"
+  },
+  {
+   "id": "w-0839",
+   "fr": "ennui",
+   "de": "der Ärger; die Langeweile",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "ennuis",
+   "examples": [
+    {
+     "fr": "des tas d'ennuis",
+     "de": "einen Haufen Ärger"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "ennuis"
+   ],
+   "lesson": "l-0069"
+  },
+  {
+   "id": "w-0840",
+   "fr": "familier",
+   "de": "vertraut",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "tous ces travaux familiers",
+     "de": "all diese vertrauten Arbeiten"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "familiers"
+   ],
+   "lesson": "l-0070"
+  },
+  {
+   "id": "w-0841",
+   "fr": "extrêmement",
+   "de": "äußerst",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "extrêmement doux",
+     "de": "äußerst angenehm"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "extrêmement"
+   ],
+   "lesson": "l-0070"
+  },
+  {
+   "id": "w-0842",
+   "fr": "rhume",
+   "de": "der Schnupfen",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "rhumes",
+   "examples": [
+    {
+     "fr": "à cause de son rhume",
+     "de": "wegen ihres Schnupfens"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "rhume"
+   ],
+   "lesson": "l-0070"
+  },
+  {
+   "id": "w-0843",
+   "fr": "absence",
+   "de": "das Fehlen; die Abwesenheit",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "absences",
+   "examples": [
+    {
+     "fr": "l'absence de reproches",
+     "de": "das Ausbleiben von Vorwürfen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "absence"
+   ],
+   "lesson": "l-0070"
+  },
+  {
+   "id": "w-0844",
+   "fr": "reproche",
+   "de": "der Vorwurf",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "reproches",
+   "examples": [
+    {
+     "fr": "l'absence de reproches",
+     "de": "das Ausbleiben von Vorwürfen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "reproches"
+   ],
+   "lesson": "l-0070"
+  },
+  {
+   "id": "w-0845",
+   "fr": "déconcerté",
+   "de": "verwirrt; aus der Fassung",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "tout déconcerté",
+     "de": "ganz verwirrt"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "déconcerté"
+   ],
+   "lesson": "l-0070"
+  },
+  {
+   "id": "w-0846",
+   "fr": "calme",
+   "de": "ruhig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "cette douceur calme",
+     "de": "diese ruhige Sanftheit"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "calme"
+   ],
+   "lesson": "l-0070"
+  },
+  {
+   "id": "w-0847",
+   "fr": "enrhumé",
+   "de": "erkältet",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je ne suis pas si enrhumée que ça",
+     "de": "Ich bin gar nicht so erkältet."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "enrhumée"
+   ],
+   "lesson": "l-0070"
+  },
+  {
+   "id": "w-0848",
+   "fr": "quant à",
+   "de": "was … betrifft (quant à)",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Quant aux grosses bêtes",
+     "de": "Was die großen Tiere betrifft"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "quant"
+   ],
+   "lesson": "l-0070"
+  },
+  {
+   "id": "w-0849",
+   "fr": "naïvement",
+   "de": "naiv; treuherzig",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Et elle montrait naïvement ses quatre épines.",
+     "de": "Und sie zeigte treuherzig ihre vier Dornen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "naïvement"
+   ],
+   "lesson": "l-0070"
+  },
+  {
+   "id": "w-0850",
+   "fr": "traîner",
+   "de": "trödeln; herumstehen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ne traîne pas comme ça, c'est agaçant.",
+     "de": "Trödel nicht so herum, das ist ärgerlich."
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "traîne"
+   ],
+   "lesson": "l-0070"
+  },
+  {
+   "id": "w-0851",
+   "fr": "agaçant",
+   "de": "ärgerlich; nervig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "c'est agaçant",
+     "de": "das ist ärgerlich"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "agaçant"
+   ],
+   "lesson": "l-0070"
+  },
+  {
+   "id": "w-0852",
+   "fr": "orgueilleux",
+   "de": "stolz; hochmütig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "une fleur tellement orgueilleuse",
+     "de": "so eine stolze Blume"
+    }
+   ],
+   "phrases": [],
+   "chapter": 9,
+   "forms": [
+    "orgueilleuse"
+   ],
+   "lesson": "l-0070"
+  },
+  {
+   "id": "w-0853",
+   "fr": "roi",
+   "de": "der König",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "rois",
+   "examples": [
+    {
+     "fr": "répondit le roi",
+     "de": "antwortete der König"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "roi",
+    "rois"
+   ],
+   "lesson": "l-0071"
+  },
+  {
+   "id": "w-0854",
+   "fr": "s'asseoir",
+   "de": "sich setzen (s'asseoir)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Puis-je m'asseoir ?",
+     "de": "Darf ich mich setzen?"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "asseoir",
+    "assit",
+    "assis",
+    "assoit",
+    "assoiras"
+   ],
+   "lesson": "l-0071"
+  },
+  {
+   "id": "w-0855",
+   "fr": "puisque",
+   "de": "da ja; weil",
+   "pos": "conj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "puisqu'il ne m'a encore jamais vu",
+     "de": "da er mich ja noch nie gesehen hat"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "puisque",
+    "puisqu'"
+   ],
+   "lesson": "l-0071"
+  },
+  {
+   "id": "w-0856",
+   "fr": "cependant",
+   "de": "dennoch; jedoch",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "très simple et cependant majestueux",
+     "de": "sehr schlicht und dennoch majestätisch"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "cependant"
+   ],
+   "lesson": "l-0071"
+  },
+  {
+   "id": "w-0857",
+   "fr": "lui-même",
+   "de": "er selbst",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "fr": "S'il l'avait détenu lui-même",
+     "de": "wenn er sie selbst besessen hätte"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "lui-même"
+   ],
+   "lesson": "l-0071"
+  },
+  {
+   "id": "w-0858",
+   "fr": "ordonner",
+   "de": "befehlen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "je t'ordonne de bâiller",
+     "de": "Ich befehle dir zu gähnen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "ordonne",
+    "ordonnais",
+    "ordonnez",
+    "ordonnes",
+    "ordonner"
+   ],
+   "lesson": "l-0071"
+  },
+  {
+   "id": "w-0859",
+   "fr": "sept",
+   "de": "sieben",
+   "pos": "num",
+   "article": null,
+   "examples": [
+    {
+     "fr": "vers sept heures quarante",
+     "de": "gegen sieben Uhr vierzig"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "sept"
+   ],
+   "lesson": "l-0071"
+  },
+  {
+   "id": "w-0860",
+   "fr": "changer",
+   "de": "verwandeln; ändern",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "de se changer en oiseau de mer",
+     "de": "sich in einen Seevogel zu verwandeln"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "changé",
+    "changer",
+    "change",
+    "changent"
+   ],
+   "lesson": "l-0071"
+  },
+  {
+   "id": "w-0861",
+   "fr": "marcher",
+   "de": "gehen; laufen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "et ça me fatigue de marcher",
+     "de": "und das Gehen ermüdet mich"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "marcher",
+    "marcheras",
+    "marcherais",
+    "marchant",
+    "marchait"
+   ],
+   "lesson": "l-0071"
+  },
+  {
+   "id": "w-0862",
+   "fr": "tantôt",
+   "de": "bald … bald (tantôt … tantôt)",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "je t'ordonne tantôt de bâiller et tantôt de",
+     "de": "Ich befehle dir, bald zu gähnen und bald …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "tantôt"
+   ],
+   "lesson": "l-0071"
+  },
+  {
+   "id": "w-0863",
+   "fr": "monarque",
+   "de": "der Monarch; der Herrscher",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "monarques",
+   "examples": [
+    {
+     "fr": "C'était un monarque absolu.",
+     "de": "Er war ein absoluter Monarch."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "monarque"
+   ],
+   "lesson": "l-0071"
+  },
+  {
+   "id": "w-0864",
+   "fr": "général",
+   "de": "der General",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "généraux",
+   "examples": [
+    {
+     "fr": "à un général",
+     "de": "einem General"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "général"
+   ],
+   "lesson": "l-0071"
+  },
+  {
+   "id": "w-0865",
+   "fr": "obéir",
+   "de": "gehorchen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Et tu verras comme je suis bien obéi.",
+     "de": "Und du wirst sehen, wie gut mir gehorcht wird."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "obéissent",
+    "obéissait",
+    "obéi",
+    "obéie"
+   ],
+   "lesson": "l-0072"
+  },
+  {
+   "id": "w-0866",
+   "fr": "écrire",
+   "de": "schreiben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "d'écrire une tragédie",
+     "de": "eine Tragödie zu schreiben"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "écrire",
+    "écris",
+    "écrivait",
+    "écrivons",
+    "écrivez"
+   ],
+   "lesson": "l-0072"
+  },
+  {
+   "id": "w-0867",
+   "fr": "plaisir",
+   "de": "die Freude; das Vergnügen",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "plaisirs",
+   "examples": [
+    {
+     "fr": "Faites-moi plaisir",
+     "de": "Tun Sie mir den Gefallen …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "plaisir"
+   ],
+   "lesson": "l-0072"
+  },
+  {
+   "id": "w-0868",
+   "fr": "recevoir",
+   "de": "erhalten; empfangen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "l'ordre reçu",
+     "de": "den erhaltenen Befehl"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "reçu",
+    "reçoit",
+    "recevais",
+    "recevoir"
+   ],
+   "lesson": "l-0072"
+  },
+  {
+   "id": "w-0869",
+   "fr": "exiger",
+   "de": "verlangen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il faut exiger de chacun ce que chacun peut donner",
+     "de": "Man muss von jedem verlangen, was jeder geben kann."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "exiger",
+    "exige"
+   ],
+   "lesson": "l-0072"
+  },
+  {
+   "id": "w-0870",
+   "fr": "manquer",
+   "de": "verpassen; fehlen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "son coucher de soleil manqué",
+     "de": "seinen verpassten Sonnenuntergang"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "manquent",
+    "manqué",
+    "manquait"
+   ],
+   "lesson": "l-0072"
+  },
+  {
+   "id": "w-0871",
+   "fr": "votre",
+   "de": "Ihr (Höflichkeitsform)",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Votre Majesté",
+     "de": "Eure Majestät"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "votre"
+   ],
+   "lesson": "l-0072"
+  },
+  {
+   "id": "w-0872",
+   "fr": "hermine",
+   "de": "der Hermelin",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "hermines",
+   "examples": [
+    {
+     "fr": "son manteau d'hermine",
+     "de": "sein Hermelinmantel"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "hermine"
+   ],
+   "lesson": "l-0072"
+  },
+  {
+   "id": "w-0873",
+   "fr": "sujet",
+   "de": "der Untertan; das Thema",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "sujets",
+   "examples": [
+    {
+     "fr": "Tous les hommes sont des sujets.",
+     "de": "Alle Menschen sind Untertanen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "sujet",
+    "sujets"
+   ],
+   "lesson": "l-0072"
+  },
+  {
+   "id": "w-0874",
+   "fr": "autorité",
+   "de": "die Autorität; die Macht",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "autorités",
+   "examples": [
+    {
+     "fr": "L'autorité repose d'abord sur la raison.",
+     "de": "Die Autorität beruht zuerst auf der Vernunft."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "autorité"
+   ],
+   "lesson": "l-0072"
+  },
+  {
+   "id": "w-0875",
+   "fr": "régner",
+   "de": "herrschen; regieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "sur quoi régnez-vous ?",
+     "de": "Worüber herrschen Sie?"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "régner",
+    "régnez",
+    "règnent"
+   ],
+   "lesson": "l-0072"
+  },
+  {
+   "id": "w-0876",
+   "fr": "chacun",
+   "de": "jeder (Einzelne)",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "fr": "ce que chacun peut donner",
+     "de": "was jeder geben kann"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "chacun"
+   ],
+   "lesson": "l-0072"
+  },
+  {
+   "id": "w-0877",
+   "fr": "jeter",
+   "de": "werfen (se jeter = sich stürzen)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "se jeter à la mer",
+     "de": "sich ins Meer zu stürzen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "jeter",
+    "jeta"
+   ],
+   "lesson": "l-0073"
+  },
+  {
+   "id": "w-0878",
+   "fr": "véritable",
+   "de": "wahr; echt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "c'est que tu es un véritable sage",
+     "de": "dann bist du ein wahrer Weiser"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "véritable"
+   ],
+   "lesson": "l-0073"
+  },
+  {
+   "id": "w-0879",
+   "fr": "debout",
+   "de": "stehend (rester debout = stehen bleiben)",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il resta donc debout",
+     "de": "Er blieb also stehen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "debout"
+   ],
+   "lesson": "l-0073"
+  },
+  {
+   "id": "w-0880",
+   "fr": "visiter",
+   "de": "besuchen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il commença donc par les visiter",
+     "de": "Er begann also, sie zu besuchen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "visiter"
+   ],
+   "lesson": "l-0073"
+  },
+  {
+   "id": "w-0881",
+   "fr": "occupation",
+   "de": "die Beschäftigung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "occupations",
+   "examples": [
+    {
+     "fr": "pour y chercher une occupation",
+     "de": "um dort eine Beschäftigung zu suchen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "occupation"
+   ],
+   "lesson": "l-0073"
+  },
+  {
+   "id": "w-0882",
+   "fr": "majestueux",
+   "de": "majestätisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "très simple et cependant majestueux",
+     "de": "sehr schlicht und dennoch majestätisch"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "majestueux",
+    "majestueuse"
+   ],
+   "lesson": "l-0073"
+  },
+  {
+   "id": "w-0883",
+   "fr": "manteau",
+   "de": "der Mantel",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "manteaux",
+   "examples": [
+    {
+     "fr": "son manteau d'hermine",
+     "de": "sein Hermelinmantel"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "manteau"
+   ],
+   "lesson": "l-0073"
+  },
+  {
+   "id": "w-0884",
+   "fr": "tolérer",
+   "de": "dulden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il ne tolérait pas la désobéissance.",
+     "de": "Er duldete keinen Ungehorsam."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "tolérait",
+    "tolère"
+   ],
+   "lesson": "l-0073"
+  },
+  {
+   "id": "w-0885",
+   "fr": "absolu",
+   "de": "absolut; uneingeschränkt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'était un monarque absolu.",
+     "de": "Er war ein absoluter Monarch."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "absolu"
+   ],
+   "lesson": "l-0073"
+  },
+  {
+   "id": "w-0886",
+   "fr": "s'enquérir",
+   "de": "sich erkundigen (s'enquérir)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "s'enquit timidement le petit prince",
+     "de": "erkundigte sich der kleine Prinz schüchtern"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "enquit"
+   ],
+   "lesson": "l-0073"
+  },
+  {
+   "id": "w-0887",
+   "fr": "geste",
+   "de": "die Geste",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "gestes",
+   "examples": [
+    {
+     "fr": "d'un geste discret",
+     "de": "mit einer diskreten Geste"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "geste"
+   ],
+   "lesson": "l-0073"
+  },
+  {
+   "id": "w-0888",
+   "fr": "exécuter",
+   "de": "ausführen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "si le général n'exécutait pas l'ordre reçu",
+     "de": "wenn der General den erhaltenen Befehl nicht ausführte"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "exécutait",
+    "exécutent"
+   ],
+   "lesson": "l-0073"
+  },
+  {
+   "id": "w-0889",
+   "fr": "condition",
+   "de": "die Bedingung; die Voraussetzung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "conditions",
+   "examples": [
+    {
+     "fr": "Il me semble que les conditions sont favorables",
+     "de": "Mir scheint, die Bedingungen sind günstig …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "conditions"
+   ],
+   "lesson": "l-0074"
+  },
+  {
+   "id": "w-0890",
+   "fr": "favorable",
+   "de": "günstig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "les conditions sont favorables",
+     "de": "die Bedingungen sind günstig"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "favorables"
+   ],
+   "lesson": "l-0074"
+  },
+  {
+   "id": "w-0891",
+   "fr": "informer",
+   "de": "sich erkundigen (s'informer); informieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "s'informa le petit prince",
+     "de": "erkundigte sich der kleine Prinz"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "informa"
+   ],
+   "lesson": "l-0074"
+  },
+  {
+   "id": "w-0892",
+   "fr": "regretter",
+   "de": "bedauern; nachtrauern",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il regrettait son coucher de soleil manqué.",
+     "de": "Er trauerte seinem verpassten Sonnenuntergang nach."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "regrettait"
+   ],
+   "lesson": "l-0074"
+  },
+  {
+   "id": "w-0893",
+   "fr": "ennuyer",
+   "de": "langweilen (s'ennuyer = sich langweilen)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Et puis il s'ennuyait déjà un peu",
+     "de": "Und außerdem langweilte er sich schon ein wenig."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "ennuyait",
+    "ennuie"
+   ],
+   "lesson": "l-0074"
+  },
+  {
+   "id": "w-0894",
+   "fr": "repartir",
+   "de": "wieder abreisen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je vais repartir !",
+     "de": "Ich werde wieder abreisen!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "repartir"
+   ],
+   "lesson": "l-0074"
+  },
+  {
+   "id": "w-0895",
+   "fr": "ministre",
+   "de": "der Minister",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "ministres",
+   "examples": [
+    {
+     "fr": "je te fais ministre !",
+     "de": "Ich mache dich zum Minister!"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "ministre"
+   ],
+   "lesson": "l-0074"
+  },
+  {
+   "id": "w-0896",
+   "fr": "justice",
+   "de": "die Gerechtigkeit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "justices",
+   "examples": [
+    {
+     "fr": "Ainsi sa vie dépendra de ta justice.",
+     "de": "So wird sein Leben von deiner Gerechtigkeit abhängen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "justice"
+   ],
+   "lesson": "l-0074"
+  },
+  {
+   "id": "w-0897",
+   "fr": "rat",
+   "de": "die Ratte",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "rats",
+   "examples": [
+    {
+     "fr": "Tu pourras juger ce vieux rat.",
+     "de": "Du kannst diese alte Ratte richten."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "rat"
+   ],
+   "lesson": "l-0074"
+  },
+  {
+   "id": "w-0898",
+   "fr": "achever",
+   "de": "beenden; vollenden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "ayant achevé ses préparatifs",
+     "de": "nachdem er seine Vorbereitungen beendet hatte"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "achevé",
+    "acheva"
+   ],
+   "lesson": "l-0074"
+  },
+  {
+   "id": "w-0899",
+   "fr": "soupir",
+   "de": "der Seufzer",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "soupirs",
+   "examples": [
+    {
+     "fr": "avec un soupir",
+     "de": "mit einem Seufzer"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "soupir"
+   ],
+   "lesson": "l-0074"
+  },
+  {
+   "id": "w-0900",
+   "fr": "crier",
+   "de": "rufen; schreien",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "se hâta alors de crier le roi",
+     "de": "beeilte sich der König zu rufen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "crier",
+    "cria"
+   ],
+   "lesson": "l-0074"
+  },
+  {
+   "id": "w-0901",
+   "fr": "étrange",
+   "de": "seltsam",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Les grandes personnes sont bien étranges",
+     "de": "Die großen Leute sind wirklich seltsam."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "étranges",
+    "étrange"
+   ],
+   "lesson": "l-0075"
+  },
+  {
+   "id": "w-0902",
+   "fr": "vexé",
+   "de": "gekränkt; beleidigt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "et paraissait vexé",
+     "de": "und schien gekränkt"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "vexé",
+    "vexée"
+   ],
+   "lesson": "l-0075"
+  },
+  {
+   "id": "w-0903",
+   "fr": "là-bas",
+   "de": "dort drüben (là-bas)",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il n'y a personne là-bas non plus",
+     "de": "Dort drüben ist auch niemand …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "bas"
+   ],
+   "lesson": "l-0075"
+  },
+  {
+   "id": "w-0904",
+   "fr": "instruire",
+   "de": "(sich) bilden (s'instruire)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "pour s'instruire",
+     "de": "um sich zu bilden"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "instruire"
+   ],
+   "lesson": "l-0075"
+  },
+  {
+   "id": "w-0905",
+   "fr": "siéger",
+   "de": "thronen; tagen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le roi siégeait",
+     "de": "Der König thronte."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "siégeait"
+   ],
+   "lesson": "l-0075"
+  },
+  {
+   "id": "w-0906",
+   "fr": "pourpre",
+   "de": "der Purpur",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "pourpres",
+   "examples": [
+    {
+     "fr": "habillé de pourpre et d'hermine",
+     "de": "in Purpur und Hermelin gekleidet"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "pourpre"
+   ],
+   "lesson": "l-0075"
+  },
+  {
+   "id": "w-0907",
+   "fr": "trône",
+   "de": "der Thron",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "trônes",
+   "examples": [
+    {
+     "fr": "sur un trône très simple",
+     "de": "auf einem sehr schlichten Thron"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "trône"
+   ],
+   "lesson": "l-0075"
+  },
+  {
+   "id": "w-0908",
+   "fr": "simplifié",
+   "de": "vereinfacht",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "le monde est très simplifié",
+     "de": "Die Welt ist sehr vereinfacht."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "simplifié"
+   ],
+   "lesson": "l-0075"
+  },
+  {
+   "id": "w-0909",
+   "fr": "s'approcher",
+   "de": "sich nähern (s'approcher)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Approche-toi que je te voie mieux",
+     "de": "Komm näher, damit ich dich besser sehe."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "approche"
+   ],
+   "lesson": "l-0075"
+  },
+  {
+   "id": "w-0910",
+   "fr": "fatigué",
+   "de": "müde",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "comme il était fatigué",
+     "de": "da er müde war"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "fatigué"
+   ],
+   "lesson": "l-0075"
+  },
+  {
+   "id": "w-0911",
+   "fr": "contraire",
+   "de": "entgegen; gegen",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il est contraire à l'étiquette",
+     "de": "Es verstößt gegen die Etikette."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "contraire"
+   ],
+   "lesson": "l-0075"
+  },
+  {
+   "id": "w-0912",
+   "fr": "étiquette",
+   "de": "die Etikette; das Etikett",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "étiquettes",
+   "examples": [
+    {
+     "fr": "Il est contraire à l'étiquette",
+     "de": "Es verstößt gegen die Etikette."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "étiquette"
+   ],
+   "lesson": "l-0075"
+  },
+  {
+   "id": "w-0913",
+   "fr": "interdire",
+   "de": "verbieten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je te l'interdis.",
+     "de": "Ich verbiete es dir."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "interdis"
+   ],
+   "lesson": "l-0076"
+  },
+  {
+   "id": "w-0914",
+   "fr": "empêcher",
+   "de": "verhindern (s'empêcher de = sich zurückhalten)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je ne peux pas m'en empêcher",
+     "de": "Ich kann nicht anders."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "empêcher"
+   ],
+   "lesson": "l-0076"
+  },
+  {
+   "id": "w-0915",
+   "fr": "bâillement",
+   "de": "das Gähnen",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "bâillements",
+   "examples": [
+    {
+     "fr": "Les bâillements sont pour moi des curiosités.",
+     "de": "Das Gähnen ist für mich eine Kuriosität."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "bâillements"
+   ],
+   "lesson": "l-0076"
+  },
+  {
+   "id": "w-0916",
+   "fr": "curiosité",
+   "de": "die Kuriosität; die Neugier",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "curiosités",
+   "examples": [
+    {
+     "fr": "des curiosités",
+     "de": "eine Kuriosität"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "curiosités"
+   ],
+   "lesson": "l-0076"
+  },
+  {
+   "id": "w-0917",
+   "fr": "intimider",
+   "de": "einschüchtern",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ça m'intimide",
+     "de": "Das schüchtert mich ein …"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "intimide"
+   ],
+   "lesson": "l-0076"
+  },
+  {
+   "id": "w-0918",
+   "fr": "rougissant",
+   "de": "errötend",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "tout rougissant",
+     "de": "ganz errötend"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "rougissant"
+   ],
+   "lesson": "l-0076"
+  },
+  {
+   "id": "w-0919",
+   "fr": "bredouiller",
+   "de": "stammeln",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il bredouillait un peu",
+     "de": "Er stammelte ein wenig."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "bredouillait"
+   ],
+   "lesson": "l-0076"
+  },
+  {
+   "id": "w-0920",
+   "fr": "essentiellement",
+   "de": "vor allem; wesentlich",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Car le roi tenait essentiellement",
+     "de": "Denn dem König lag vor allem daran."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "essentiellement"
+   ],
+   "lesson": "l-0076"
+  },
+  {
+   "id": "w-0921",
+   "fr": "respecter",
+   "de": "respektieren; achten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "que son autorité fût respectée",
+     "de": "dass seine Autorität geachtet wurde"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "respectée"
+   ],
+   "lesson": "l-0076"
+  },
+  {
+   "id": "w-0922",
+   "fr": "désobéissance",
+   "de": "der Ungehorsam",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "désobéissances",
+   "examples": [
+    {
+     "fr": "Il ne tolérait pas la désobéissance.",
+     "de": "Er duldete keinen Ungehorsam."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "désobéissance"
+   ],
+   "lesson": "l-0076"
+  },
+  {
+   "id": "w-0923",
+   "fr": "couramment",
+   "de": "gewöhnlich; fließend",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "disait-il couramment",
+     "de": "sagte er gewöhnlich"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "couramment"
+   ],
+   "lesson": "l-0076"
+  },
+  {
+   "id": "w-0924",
+   "fr": "ramener",
+   "de": "zurückziehen; zurückbringen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "qui ramena majestueusement un pan de son manteau d'hermine",
+     "de": "der einen Zipfel seines Hermelinmantels majestätisch zurückzog"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "ramena"
+   ],
+   "lesson": "l-0076"
+  },
+  {
+   "id": "w-0925",
+   "fr": "majestueusement",
+   "de": "majestätisch",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "ramena majestueusement",
+     "de": "zog majestätisch zurück"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "majestueusement"
+   ],
+   "lesson": "l-0077"
+  },
+  {
+   "id": "w-0926",
+   "fr": "pan",
+   "de": "der Zipfel; das Stück",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "pans",
+   "examples": [
+    {
+     "fr": "un pan de son manteau",
+     "de": "einen Zipfel seines Mantels"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "pan"
+   ],
+   "lesson": "l-0077"
+  },
+  {
+   "id": "w-0927",
+   "fr": "minuscule",
+   "de": "winzig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "La planète était minuscule.",
+     "de": "Der Planet war winzig."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "minuscule"
+   ],
+   "lesson": "l-0077"
+  },
+  {
+   "id": "w-0928",
+   "fr": "simplicité",
+   "de": "die Schlichtheit; die Einfachheit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "simplicités",
+   "examples": [
+    {
+     "fr": "avec une grande simplicité",
+     "de": "mit großer Schlichtheit"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "simplicité"
+   ],
+   "lesson": "l-0077"
+  },
+  {
+   "id": "w-0929",
+   "fr": "discret",
+   "de": "diskret; unauffällig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "d'un geste discret",
+     "de": "mit einer diskreten Geste"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "discret"
+   ],
+   "lesson": "l-0077"
+  },
+  {
+   "id": "w-0930",
+   "fr": "désigner",
+   "de": "zeigen auf; bezeichnen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le roi d'un geste discret désigna sa planète",
+     "de": "Der König zeigte auf seinen Planeten."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "désigna"
+   ],
+   "lesson": "l-0077"
+  },
+  {
+   "id": "w-0931",
+   "fr": "universel",
+   "de": "universal; allumfassend",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "un monarque universel",
+     "de": "ein universaler Monarch"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "universel"
+   ],
+   "lesson": "l-0077"
+  },
+  {
+   "id": "w-0932",
+   "fr": "indiscipline",
+   "de": "die Disziplinlosigkeit",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "indisciplines",
+   "examples": [
+    {
+     "fr": "Je ne tolère pas l'indiscipline.",
+     "de": "Ich dulde keine Disziplinlosigkeit."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "indiscipline"
+   ],
+   "lesson": "l-0077"
+  },
+  {
+   "id": "w-0933",
+   "fr": "tel",
+   "de": "solch; so ein",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Un tel pouvoir",
+     "de": "Eine solche Macht"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "tel"
+   ],
+   "lesson": "l-0077"
+  },
+  {
+   "id": "w-0934",
+   "fr": "émerveiller",
+   "de": "in Staunen versetzen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Un tel pouvoir émerveilla le petit prince.",
+     "de": "Eine solche Macht versetzte den kleinen Prinzen in Staunen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "émerveilla"
+   ],
+   "lesson": "l-0077"
+  },
+  {
+   "id": "w-0935",
+   "fr": "détenir",
+   "de": "besitzen; innehaben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "S'il l'avait détenu lui-même",
+     "de": "wenn er sie selbst besessen hätte"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "détenu"
+   ],
+   "lesson": "l-0077"
+  },
+  {
+   "id": "w-0936",
+   "fr": "soixante-douze",
+   "de": "zweiundsiebzig",
+   "pos": "num",
+   "article": null,
+   "examples": [
+    {
+     "fr": "mais à soixante-douze",
+     "de": "zweiundsiebzig"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "soixante-douze"
+   ],
+   "lesson": "l-0077"
+  },
+  {
+   "id": "w-0937",
+   "fr": "enhardir",
+   "de": "sich ein Herz fassen (s'enhardir)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "il s'enhardit",
+     "de": "er fasste sich ein Herz"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "enhardit"
+   ],
+   "lesson": "l-0078"
+  },
+  {
+   "id": "w-0938",
+   "fr": "solliciter",
+   "de": "erbitten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "solliciter une grâce du roi",
+     "de": "eine Gunst vom König zu erbitten"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "solliciter"
+   ],
+   "lesson": "l-0078"
+  },
+  {
+   "id": "w-0939",
+   "fr": "tragédie",
+   "de": "die Tragödie",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "tragédies",
+   "examples": [
+    {
+     "fr": "d'écrire une tragédie",
+     "de": "eine Tragödie zu schreiben"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "tragédie"
+   ],
+   "lesson": "l-0078"
+  },
+  {
+   "id": "w-0940",
+   "fr": "fermement",
+   "de": "bestimmt; fest",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "dit fermement le petit prince",
+     "de": "sagte der kleine Prinz bestimmt"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "fermement"
+   ],
+   "lesson": "l-0078"
+  },
+  {
+   "id": "w-0941",
+   "fr": "reposer",
+   "de": "beruhen; ruhen (reposer sur)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "L'autorité repose d'abord sur la raison.",
+     "de": "Die Autorität beruht zuerst auf der Vernunft."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "repose"
+   ],
+   "lesson": "l-0078"
+  },
+  {
+   "id": "w-0942",
+   "fr": "révolution",
+   "de": "die Revolution",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "révolutions",
+   "examples": [
+    {
+     "fr": "il fera la révolution",
+     "de": "Es wird Revolution machen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "révolution"
+   ],
+   "lesson": "l-0078"
+  },
+  {
+   "id": "w-0943",
+   "fr": "obéissance",
+   "de": "der Gehorsam",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "obéissances",
+   "examples": [
+    {
+     "fr": "J'ai le droit d'exiger l'obéissance",
+     "de": "Ich habe das Recht, Gehorsam zu verlangen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "obéissance"
+   ],
+   "lesson": "l-0078"
+  },
+  {
+   "id": "w-0944",
+   "fr": "science",
+   "de": "die Wissenschaft; die Kunst",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "sciences",
+   "examples": [
+    {
+     "fr": "dans ma science du gouvernement",
+     "de": "in meiner Regierungskunst"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "science"
+   ],
+   "lesson": "l-0078"
+  },
+  {
+   "id": "w-0945",
+   "fr": "gouvernement",
+   "de": "die Regierung",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "gouvernements",
+   "examples": [
+    {
+     "fr": "dans ma science du gouvernement",
+     "de": "in meiner Regierungskunst"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "gouvernement"
+   ],
+   "lesson": "l-0078"
+  },
+  {
+   "id": "w-0946",
+   "fr": "consulter",
+   "de": "nachschlagen; befragen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "qui consulta d'abord un gros calendrier",
+     "de": "der zuerst einen dicken Kalender befragte"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "consulta"
+   ],
+   "lesson": "l-0078"
+  },
+  {
+   "id": "w-0947",
+   "fr": "calendrier",
+   "de": "der Kalender",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "calendriers",
+   "examples": [
+    {
+     "fr": "un gros calendrier",
+     "de": "einen dicken Kalender"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "calendrier"
+   ],
+   "lesson": "l-0078"
+  },
+  {
+   "id": "w-0948",
+   "fr": "hem",
+   "de": "hm!",
+   "pos": "interj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Hem ! dit le roi",
+     "de": "Hm! sagte der König."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "hem"
+   ],
+   "lesson": "l-0078"
+  },
+  {
+   "id": "w-0949",
+   "fr": "carrosse",
+   "de": "die Kutsche",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "carrosses",
+   "examples": [
+    {
+     "fr": "je n'ai pas de place pour un carrosse",
+     "de": "Ich habe keinen Platz für eine Kutsche."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "carrosse"
+   ],
+   "lesson": "l-0079"
+  },
+  {
+   "id": "w-0950",
+   "fr": "autrui",
+   "de": "andere",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "fr": "que de juger autrui",
+     "de": "als andere zu richten"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "autrui"
+   ],
+   "lesson": "l-0079"
+  },
+  {
+   "id": "w-0951",
+   "fr": "sage",
+   "de": "der Weise",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "sages",
+   "examples": [
+    {
+     "fr": "un véritable sage",
+     "de": "ein wahrer Weiser"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "sage"
+   ],
+   "lesson": "l-0079"
+  },
+  {
+   "id": "w-0952",
+   "fr": "dépendre",
+   "de": "abhängen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "sa vie dépendra de ta justice",
+     "de": "Sein Leben wird von deiner Gerechtigkeit abhängen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "dépendra"
+   ],
+   "lesson": "l-0079"
+  },
+  {
+   "id": "w-0953",
+   "fr": "gracier",
+   "de": "begnadigen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Mais tu le gracieras chaque fois",
+     "de": "Aber du wirst ihn jedes Mal begnadigen."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "gracieras"
+   ],
+   "lesson": "l-0079"
+  },
+  {
+   "id": "w-0954",
+   "fr": "économiser",
+   "de": "sparen; schonen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "pour l'économiser",
+     "de": "um ihn zu schonen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "économiser"
+   ],
+   "lesson": "l-0079"
+  },
+  {
+   "id": "w-0955",
+   "fr": "condamner",
+   "de": "verurteilen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "condamner à mort",
+     "de": "zum Tode verurteilen"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "condamner"
+   ],
+   "lesson": "l-0079"
+  },
+  {
+   "id": "w-0956",
+   "fr": "préparatif",
+   "de": "die Vorbereitung",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "préparatifs",
+   "examples": [
+    {
+     "fr": "ayant achevé ses préparatifs",
+     "de": "nachdem er seine Vorbereitungen beendet hatte"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "préparatifs"
+   ],
+   "lesson": "l-0079"
+  },
+  {
+   "id": "w-0957",
+   "fr": "peiner",
+   "de": "betrüben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "ne voulut point peiner le vieux monarque",
+     "de": "den alten Monarchen nicht betrüben"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "peiner"
+   ],
+   "lesson": "l-0079"
+  },
+  {
+   "id": "w-0958",
+   "fr": "majesté",
+   "de": "die Majestät",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "majestés",
+   "examples": [
+    {
+     "fr": "Votre Majesté",
+     "de": "Eure Majestät"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "majesté"
+   ],
+   "lesson": "l-0079"
+  },
+  {
+   "id": "w-0959",
+   "fr": "ponctuellement",
+   "de": "pünktlich",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "obéie ponctuellement",
+     "de": "pünktlich gehorcht"
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "ponctuellement"
+   ],
+   "lesson": "l-0079"
+  },
+  {
+   "id": "w-0960",
+   "fr": "ambassadeur",
+   "de": "der Botschafter",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "ambassadeurs",
+   "examples": [
+    {
+     "fr": "Je te fais mon ambassadeur",
+     "de": "Ich mache dich zu meinem Botschafter."
+    }
+   ],
+   "phrases": [],
+   "chapter": 10,
+   "forms": [
+    "ambassadeur"
+   ],
+   "lesson": "l-0079"
+  }
+ ]
+}

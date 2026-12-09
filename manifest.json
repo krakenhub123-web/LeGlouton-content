@@ -1,0 +1,23 @@
+{
+  "contentVersion": 1,
+  "packs": [
+    {
+      "id": "buch-01",
+      "file": "packs/buch-01.json",
+      "version": 1,
+      "sha256": "e46306cdeeeb90901937ebdf0302d7e06ef435081597c7368e84b0a8b693cfc1"
+    },
+    {
+      "id": "buch-02",
+      "file": "packs/buch-02.json",
+      "version": 1,
+      "sha256": "0286f14f0a1bf065de3e657c4e4e188302c654f6e83dcb49761630caf05c9482"
+    },
+    {
+      "id": "buch-03",
+      "file": "packs/buch-03.json",
+      "version": 1,
+      "sha256": "a5378d3c1dff09809dbae962f1d3c08e4c2469069697e5f02c25e276f8d3a49e"
+    }
+  ]
+}
