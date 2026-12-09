@@ -366,7 +366,9 @@
     "inf",
     "de",
     "pres",
-    "past",
+    "ps",
+    "impf",
+    "fut",
     "part",
     "aux",
     "obj"
@@ -387,19 +389,33 @@
     },
     "pres": {
      "type": "array",
+     "minItems": 6,
+     "maxItems": 6,
      "items": {
       "type": "string",
       "minLength": 1
      },
-     "description": "ik, jij, hij/zij, wij/jullie/zij"
+     "description": "Présent: je, tu, il/elle, nous, vous, ils/elles; Varianten mit |"
     },
-    "past": {
+    "ps": {
      "type": "array",
+     "minItems": 6,
+     "maxItems": 6,
      "items": {
       "type": "string",
       "minLength": 1
      },
-     "description": "Imperfekt Singular, Plural"
+     "description": "Passé simple: je, tu, il/elle, nous, vous, ils/elles"
+    },
+    "impf": {
+     "type": "string",
+     "minLength": 1,
+     "description": "Imparfait-Stamm (Endungen -ais … -aient)"
+    },
+    "fut": {
+     "type": "string",
+     "minLength": 1,
+     "description": "Futur-Stamm (Futur und Conditionnel)"
     },
     "part": {
      "type": "string",
@@ -407,7 +423,10 @@
     },
     "aux": {
      "type": "string",
-     "pattern": "^(hebben|zijn)(\\|(hebben|zijn))?$"
+     "enum": [
+      "avoir",
+      "être"
+     ]
     },
     "obj": {
      "type": "string"

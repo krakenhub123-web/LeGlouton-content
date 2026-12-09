@@ -1,0 +1,3699 @@
+{
+ "id": "grammatik",
+ "title": "Grammatik: Zeiten und Erklärungen",
+ "description": "Gepflegte Verbformen für den Zeiten-Trainer und Grammatik-Erklärungen zum Nachlesen.",
+ "lessons": [],
+ "tenses": [
+  {
+   "id": "t-0001",
+   "inf": "être",
+   "de": "sein",
+   "pres": [
+    "suis",
+    "es",
+    "est",
+    "sommes",
+    "êtes",
+    "sont"
+   ],
+   "ps": [
+    "fus",
+    "fus",
+    "fut",
+    "fûmes",
+    "fûtes",
+    "furent"
+   ],
+   "impf": "ét",
+   "fut": "ser",
+   "part": "été",
+   "aux": "avoir",
+   "obj": "ici"
+  },
+  {
+   "id": "t-0002",
+   "inf": "avoir",
+   "de": "haben",
+   "pres": [
+    "ai",
+    "as",
+    "a",
+    "avons",
+    "avez",
+    "ont"
+   ],
+   "ps": [
+    "eus",
+    "eus",
+    "eut",
+    "eûmes",
+    "eûtes",
+    "eurent"
+   ],
+   "impf": "av",
+   "fut": "aur",
+   "part": "eu",
+   "aux": "avoir",
+   "obj": "un mouton"
+  },
+  {
+   "id": "t-0003",
+   "inf": "dire",
+   "de": "sagen",
+   "pres": [
+    "dis",
+    "dis",
+    "dit",
+    "disons",
+    "dites",
+    "disent"
+   ],
+   "ps": [
+    "dis",
+    "dis",
+    "dit",
+    "dîmes",
+    "dîtes",
+    "dirent"
+   ],
+   "impf": "dis",
+   "fut": "dir",
+   "part": "dit",
+   "aux": "avoir",
+   "obj": "bonjour"
+  },
+  {
+   "id": "t-0004",
+   "inf": "faire",
+   "de": "machen",
+   "pres": [
+    "fais",
+    "fais",
+    "fait",
+    "faisons",
+    "faites",
+    "font"
+   ],
+   "ps": [
+    "fis",
+    "fis",
+    "fit",
+    "fîmes",
+    "fîtes",
+    "firent"
+   ],
+   "impf": "fais",
+   "fut": "fer",
+   "part": "fait",
+   "aux": "avoir",
+   "obj": "un dessin"
+  },
+  {
+   "id": "t-0005",
+   "inf": "pouvoir",
+   "de": "können",
+   "pres": [
+    "peux|puis",
+    "peux",
+    "peut",
+    "pouvons",
+    "pouvez",
+    "peuvent"
+   ],
+   "ps": [
+    "pus",
+    "pus",
+    "put",
+    "pûmes",
+    "pûtes",
+    "purent"
+   ],
+   "impf": "pouv",
+   "fut": "pourr",
+   "part": "pu",
+   "aux": "avoir",
+   "obj": "partir"
+  },
+  {
+   "id": "t-0006",
+   "inf": "devoir",
+   "de": "müssen",
+   "pres": [
+    "dois",
+    "dois",
+    "doit",
+    "devons",
+    "devez",
+    "doivent"
+   ],
+   "ps": [
+    "dus",
+    "dus",
+    "dut",
+    "dûmes",
+    "dûtes",
+    "durent"
+   ],
+   "impf": "dev",
+   "fut": "devr",
+   "part": "dû",
+   "aux": "avoir",
+   "obj": "partir"
+  },
+  {
+   "id": "t-0007",
+   "inf": "vouloir",
+   "de": "wollen",
+   "pres": [
+    "veux",
+    "veux",
+    "veut",
+    "voulons",
+    "voulez",
+    "veulent"
+   ],
+   "ps": [
+    "voulus",
+    "voulus",
+    "voulut",
+    "voulûmes",
+    "voulûtes",
+    "voulurent"
+   ],
+   "impf": "voul",
+   "fut": "voudr",
+   "part": "voulu",
+   "aux": "avoir",
+   "obj": "un mouton"
+  },
+  {
+   "id": "t-0008",
+   "inf": "savoir",
+   "de": "wissen",
+   "pres": [
+    "sais",
+    "sais",
+    "sait",
+    "savons",
+    "savez",
+    "savent"
+   ],
+   "ps": [
+    "sus",
+    "sus",
+    "sut",
+    "sûmes",
+    "sûtes",
+    "surent"
+   ],
+   "impf": "sav",
+   "fut": "saur",
+   "part": "su",
+   "aux": "avoir",
+   "obj": "la réponse"
+  },
+  {
+   "id": "t-0009",
+   "inf": "voir",
+   "de": "sehen",
+   "pres": [
+    "vois",
+    "vois",
+    "voit",
+    "voyons",
+    "voyez",
+    "voient"
+   ],
+   "ps": [
+    "vis",
+    "vis",
+    "vit",
+    "vîmes",
+    "vîtes",
+    "virent"
+   ],
+   "impf": "voy",
+   "fut": "verr",
+   "part": "vu",
+   "aux": "avoir",
+   "obj": "la fleur"
+  },
+  {
+   "id": "t-0010",
+   "inf": "aller",
+   "de": "gehen",
+   "pres": [
+    "vais",
+    "vas",
+    "va",
+    "allons",
+    "allez",
+    "vont"
+   ],
+   "ps": [
+    "allai",
+    "allas",
+    "alla",
+    "allâmes",
+    "allâtes",
+    "allèrent"
+   ],
+   "impf": "all",
+   "fut": "ir",
+   "part": "allé",
+   "aux": "être",
+   "obj": "là-bas"
+  },
+  {
+   "id": "t-0011",
+   "inf": "venir",
+   "de": "kommen",
+   "pres": [
+    "viens",
+    "viens",
+    "vient",
+    "venons",
+    "venez",
+    "viennent"
+   ],
+   "ps": [
+    "vins",
+    "vins",
+    "vint",
+    "vînmes",
+    "vîntes",
+    "vinrent"
+   ],
+   "impf": "ven",
+   "fut": "viendr",
+   "part": "venu",
+   "aux": "être",
+   "obj": "de loin"
+  },
+  {
+   "id": "t-0012",
+   "inf": "revenir",
+   "de": "zurückkommen",
+   "pres": [
+    "reviens",
+    "reviens",
+    "revient",
+    "revenons",
+    "revenez",
+    "reviennent"
+   ],
+   "ps": [
+    "revins",
+    "revins",
+    "revint",
+    "revînmes",
+    "revîntes",
+    "revinrent"
+   ],
+   "impf": "reven",
+   "fut": "reviendr",
+   "part": "revenu",
+   "aux": "être",
+   "obj": "demain"
+  },
+  {
+   "id": "t-0013",
+   "inf": "tenir",
+   "de": "halten",
+   "pres": [
+    "tiens",
+    "tiens",
+    "tient",
+    "tenons",
+    "tenez",
+    "tiennent"
+   ],
+   "ps": [
+    "tins",
+    "tins",
+    "tint",
+    "tînmes",
+    "tîntes",
+    "tinrent"
+   ],
+   "impf": "ten",
+   "fut": "tiendr",
+   "part": "tenu",
+   "aux": "avoir",
+   "obj": "la corde"
+  },
+  {
+   "id": "t-0014",
+   "inf": "prendre",
+   "de": "nehmen",
+   "pres": [
+    "prends",
+    "prends",
+    "prend",
+    "prenons",
+    "prenez",
+    "prennent"
+   ],
+   "ps": [
+    "pris",
+    "pris",
+    "prit",
+    "prîmes",
+    "prîtes",
+    "prirent"
+   ],
+   "impf": "pren",
+   "fut": "prendr",
+   "part": "pris",
+   "aux": "avoir",
+   "obj": "le train"
+  },
+  {
+   "id": "t-0015",
+   "inf": "comprendre",
+   "de": "verstehen",
+   "pres": [
+    "comprends",
+    "comprends",
+    "comprend",
+    "comprenons",
+    "comprenez",
+    "comprennent"
+   ],
+   "ps": [
+    "compris",
+    "compris",
+    "comprit",
+    "comprîmes",
+    "comprîtes",
+    "comprirent"
+   ],
+   "impf": "compren",
+   "fut": "comprendr",
+   "part": "compris",
+   "aux": "avoir",
+   "obj": "la question"
+  },
+  {
+   "id": "t-0016",
+   "inf": "apprendre",
+   "de": "lernen",
+   "pres": [
+    "apprends",
+    "apprends",
+    "apprend",
+    "apprenons",
+    "apprenez",
+    "apprennent"
+   ],
+   "ps": [
+    "appris",
+    "appris",
+    "apprit",
+    "apprîmes",
+    "apprîtes",
+    "apprirent"
+   ],
+   "impf": "appren",
+   "fut": "apprendr",
+   "part": "appris",
+   "aux": "avoir",
+   "obj": "le français"
+  },
+  {
+   "id": "t-0017",
+   "inf": "mettre",
+   "de": "legen; stellen; setzen",
+   "pres": [
+    "mets",
+    "mets",
+    "met",
+    "mettons",
+    "mettez",
+    "mettent"
+   ],
+   "ps": [
+    "mis",
+    "mis",
+    "mit",
+    "mîmes",
+    "mîtes",
+    "mirent"
+   ],
+   "impf": "mett",
+   "fut": "mettr",
+   "part": "mis",
+   "aux": "avoir",
+   "obj": "le globe"
+  },
+  {
+   "id": "t-0018",
+   "inf": "connaître",
+   "de": "kennen",
+   "pres": [
+    "connais",
+    "connais",
+    "connaît",
+    "connaissons",
+    "connaissez",
+    "connaissent"
+   ],
+   "ps": [
+    "connus",
+    "connus",
+    "connut",
+    "connûmes",
+    "connûtes",
+    "connurent"
+   ],
+   "impf": "connaiss",
+   "fut": "connaîtr",
+   "part": "connu",
+   "aux": "avoir",
+   "obj": "le renard"
+  },
+  {
+   "id": "t-0019",
+   "inf": "croire",
+   "de": "glauben",
+   "pres": [
+    "crois",
+    "crois",
+    "croit",
+    "croyons",
+    "croyez",
+    "croient"
+   ],
+   "ps": [
+    "crus",
+    "crus",
+    "crut",
+    "crûmes",
+    "crûtes",
+    "crurent"
+   ],
+   "impf": "croy",
+   "fut": "croir",
+   "part": "cru",
+   "aux": "avoir",
+   "obj": "cette histoire"
+  },
+  {
+   "id": "t-0020",
+   "inf": "boire",
+   "de": "trinken",
+   "pres": [
+    "bois",
+    "bois",
+    "boit",
+    "buvons",
+    "buvez",
+    "boivent"
+   ],
+   "ps": [
+    "bus",
+    "bus",
+    "but",
+    "bûmes",
+    "bûtes",
+    "burent"
+   ],
+   "impf": "buv",
+   "fut": "boir",
+   "part": "bu",
+   "aux": "avoir",
+   "obj": "de l'eau"
+  },
+  {
+   "id": "t-0021",
+   "inf": "rire",
+   "de": "lachen",
+   "pres": [
+    "ris",
+    "ris",
+    "rit",
+    "rions",
+    "riez",
+    "rient"
+   ],
+   "ps": [
+    "ris",
+    "ris",
+    "rit",
+    "rîmes",
+    "rîtes",
+    "rirent"
+   ],
+   "impf": "ri",
+   "fut": "rir",
+   "part": "ri",
+   "aux": "avoir",
+   "obj": ""
+  },
+  {
+   "id": "t-0022",
+   "inf": "éteindre",
+   "de": "löschen; ausmachen",
+   "pres": [
+    "éteins",
+    "éteins",
+    "éteint",
+    "éteignons",
+    "éteignez",
+    "éteignent"
+   ],
+   "ps": [
+    "éteignis",
+    "éteignis",
+    "éteignit",
+    "éteignîmes",
+    "éteignîtes",
+    "éteignirent"
+   ],
+   "impf": "éteign",
+   "fut": "éteindr",
+   "part": "éteint",
+   "aux": "avoir",
+   "obj": "le réverbère"
+  },
+  {
+   "id": "t-0023",
+   "inf": "écrire",
+   "de": "schreiben",
+   "pres": [
+    "écris",
+    "écris",
+    "écrit",
+    "écrivons",
+    "écrivez",
+    "écrivent"
+   ],
+   "ps": [
+    "écrivis",
+    "écrivis",
+    "écrivit",
+    "écrivîmes",
+    "écrivîtes",
+    "écrivirent"
+   ],
+   "impf": "écriv",
+   "fut": "écrir",
+   "part": "écrit",
+   "aux": "avoir",
+   "obj": "une lettre"
+  },
+  {
+   "id": "t-0024",
+   "inf": "lire",
+   "de": "lesen",
+   "pres": [
+    "lis",
+    "lis",
+    "lit",
+    "lisons",
+    "lisez",
+    "lisent"
+   ],
+   "ps": [
+    "lus",
+    "lus",
+    "lut",
+    "lûmes",
+    "lûtes",
+    "lurent"
+   ],
+   "impf": "lis",
+   "fut": "lir",
+   "part": "lu",
+   "aux": "avoir",
+   "obj": "un livre"
+  },
+  {
+   "id": "t-0025",
+   "inf": "mourir",
+   "de": "sterben",
+   "pres": [
+    "meurs",
+    "meurs",
+    "meurt",
+    "mourons",
+    "mourez",
+    "meurent"
+   ],
+   "ps": [
+    "mourus",
+    "mourus",
+    "mourut",
+    "mourûmes",
+    "mourûtes",
+    "moururent"
+   ],
+   "impf": "mour",
+   "fut": "mourr",
+   "part": "mort",
+   "aux": "être",
+   "obj": ""
+  },
+  {
+   "id": "t-0026",
+   "inf": "ouvrir",
+   "de": "öffnen",
+   "pres": [
+    "ouvre",
+    "ouvres",
+    "ouvre",
+    "ouvrons",
+    "ouvrez",
+    "ouvrent"
+   ],
+   "ps": [
+    "ouvris",
+    "ouvris",
+    "ouvrit",
+    "ouvrîmes",
+    "ouvrîtes",
+    "ouvrirent"
+   ],
+   "impf": "ouvr",
+   "fut": "ouvrir",
+   "part": "ouvert",
+   "aux": "avoir",
+   "obj": "la fenêtre"
+  },
+  {
+   "id": "t-0027",
+   "inf": "dormir",
+   "de": "schlafen",
+   "pres": [
+    "dors",
+    "dors",
+    "dort",
+    "dormons",
+    "dormez",
+    "dorment"
+   ],
+   "ps": [
+    "dormis",
+    "dormis",
+    "dormit",
+    "dormîmes",
+    "dormîtes",
+    "dormirent"
+   ],
+   "impf": "dorm",
+   "fut": "dormir",
+   "part": "dormi",
+   "aux": "avoir",
+   "obj": ""
+  },
+  {
+   "id": "t-0028",
+   "inf": "sortir",
+   "de": "hinausgehen",
+   "pres": [
+    "sors",
+    "sors",
+    "sort",
+    "sortons",
+    "sortez",
+    "sortent"
+   ],
+   "ps": [
+    "sortis",
+    "sortis",
+    "sortit",
+    "sortîmes",
+    "sortîtes",
+    "sortirent"
+   ],
+   "impf": "sort",
+   "fut": "sortir",
+   "part": "sorti",
+   "aux": "être",
+   "obj": "du terrier"
+  },
+  {
+   "id": "t-0029",
+   "inf": "partir",
+   "de": "weggehen; abreisen",
+   "pres": [
+    "pars",
+    "pars",
+    "part",
+    "partons",
+    "partez",
+    "partent"
+   ],
+   "ps": [
+    "partis",
+    "partis",
+    "partit",
+    "partîmes",
+    "partîtes",
+    "partirent"
+   ],
+   "impf": "part",
+   "fut": "partir",
+   "part": "parti",
+   "aux": "être",
+   "obj": "demain"
+  },
+  {
+   "id": "t-0030",
+   "inf": "répondre",
+   "de": "antworten",
+   "pres": [
+    "réponds",
+    "réponds",
+    "répond",
+    "répondons",
+    "répondez",
+    "répondent"
+   ],
+   "ps": [
+    "répondis",
+    "répondis",
+    "répondit",
+    "répondîmes",
+    "répondîtes",
+    "répondirent"
+   ],
+   "impf": "répond",
+   "fut": "répondr",
+   "part": "répondu",
+   "aux": "avoir",
+   "obj": "au roi"
+  },
+  {
+   "id": "t-0031",
+   "inf": "attendre",
+   "de": "warten (auf)",
+   "pres": [
+    "attends",
+    "attends",
+    "attend",
+    "attendons",
+    "attendez",
+    "attendent"
+   ],
+   "ps": [
+    "attendis",
+    "attendis",
+    "attendit",
+    "attendîmes",
+    "attendîtes",
+    "attendirent"
+   ],
+   "impf": "attend",
+   "fut": "attendr",
+   "part": "attendu",
+   "aux": "avoir",
+   "obj": "le coucher du soleil"
+  },
+  {
+   "id": "t-0032",
+   "inf": "entendre",
+   "de": "hören",
+   "pres": [
+    "entends",
+    "entends",
+    "entend",
+    "entendons",
+    "entendez",
+    "entendent"
+   ],
+   "ps": [
+    "entendis",
+    "entendis",
+    "entendit",
+    "entendîmes",
+    "entendîtes",
+    "entendirent"
+   ],
+   "impf": "entend",
+   "fut": "entendr",
+   "part": "entendu",
+   "aux": "avoir",
+   "obj": "la musique"
+  },
+  {
+   "id": "t-0033",
+   "inf": "perdre",
+   "de": "verlieren",
+   "pres": [
+    "perds",
+    "perds",
+    "perd",
+    "perdons",
+    "perdez",
+    "perdent"
+   ],
+   "ps": [
+    "perdis",
+    "perdis",
+    "perdit",
+    "perdîmes",
+    "perdîtes",
+    "perdirent"
+   ],
+   "impf": "perd",
+   "fut": "perdr",
+   "part": "perdu",
+   "aux": "avoir",
+   "obj": "du temps"
+  },
+  {
+   "id": "t-0034",
+   "inf": "finir",
+   "de": "beenden",
+   "pres": [
+    "finis",
+    "finis",
+    "finit",
+    "finissons",
+    "finissez",
+    "finissent"
+   ],
+   "ps": [
+    "finis",
+    "finis",
+    "finit",
+    "finîmes",
+    "finîtes",
+    "finirent"
+   ],
+   "impf": "finiss",
+   "fut": "finir",
+   "part": "fini",
+   "aux": "avoir",
+   "obj": "le travail"
+  },
+  {
+   "id": "t-0035",
+   "inf": "réussir",
+   "de": "schaffen; Erfolg haben",
+   "pres": [
+    "réussis",
+    "réussis",
+    "réussit",
+    "réussissons",
+    "réussissez",
+    "réussissent"
+   ],
+   "ps": [
+    "réussis",
+    "réussis",
+    "réussit",
+    "réussîmes",
+    "réussîtes",
+    "réussirent"
+   ],
+   "impf": "réussiss",
+   "fut": "réussir",
+   "part": "réussi",
+   "aux": "avoir",
+   "obj": ""
+  },
+  {
+   "id": "t-0036",
+   "inf": "regarder",
+   "de": "anschauen",
+   "pres": [
+    "regarde",
+    "regardes",
+    "regarde",
+    "regardons",
+    "regardez",
+    "regardent"
+   ],
+   "ps": [
+    "regardai",
+    "regardas",
+    "regarda",
+    "regardâmes",
+    "regardâtes",
+    "regardèrent"
+   ],
+   "impf": "regard",
+   "fut": "regarder",
+   "part": "regardé",
+   "aux": "avoir",
+   "obj": "les étoiles"
+  },
+  {
+   "id": "t-0037",
+   "inf": "aimer",
+   "de": "lieben; mögen",
+   "pres": [
+    "aime",
+    "aimes",
+    "aime",
+    "aimons",
+    "aimez",
+    "aiment"
+   ],
+   "ps": [
+    "aimai",
+    "aimas",
+    "aima",
+    "aimâmes",
+    "aimâtes",
+    "aimèrent"
+   ],
+   "impf": "aim",
+   "fut": "aimer",
+   "part": "aimé",
+   "aux": "avoir",
+   "obj": "les couchers de soleil"
+  },
+  {
+   "id": "t-0038",
+   "inf": "demander",
+   "de": "fragen; bitten um",
+   "pres": [
+    "demande",
+    "demandes",
+    "demande",
+    "demandons",
+    "demandez",
+    "demandent"
+   ],
+   "ps": [
+    "demandai",
+    "demandas",
+    "demanda",
+    "demandâmes",
+    "demandâtes",
+    "demandèrent"
+   ],
+   "impf": "demand",
+   "fut": "demander",
+   "part": "demandé",
+   "aux": "avoir",
+   "obj": "pardon"
+  },
+  {
+   "id": "t-0039",
+   "inf": "chercher",
+   "de": "suchen",
+   "pres": [
+    "cherche",
+    "cherches",
+    "cherche",
+    "cherchons",
+    "cherchez",
+    "cherchent"
+   ],
+   "ps": [
+    "cherchai",
+    "cherchas",
+    "chercha",
+    "cherchâmes",
+    "cherchâtes",
+    "cherchèrent"
+   ],
+   "impf": "cherch",
+   "fut": "chercher",
+   "part": "cherché",
+   "aux": "avoir",
+   "obj": "un puits"
+  },
+  {
+   "id": "t-0040",
+   "inf": "dessiner",
+   "de": "zeichnen",
+   "pres": [
+    "dessine",
+    "dessines",
+    "dessine",
+    "dessinons",
+    "dessinez",
+    "dessinent"
+   ],
+   "ps": [
+    "dessinai",
+    "dessinas",
+    "dessina",
+    "dessinâmes",
+    "dessinâtes",
+    "dessinèrent"
+   ],
+   "impf": "dessin",
+   "fut": "dessiner",
+   "part": "dessiné",
+   "aux": "avoir",
+   "obj": "une boîte"
+  },
+  {
+   "id": "t-0041",
+   "inf": "donner",
+   "de": "geben",
+   "pres": [
+    "donne",
+    "donnes",
+    "donne",
+    "donnons",
+    "donnez",
+    "donnent"
+   ],
+   "ps": [
+    "donnai",
+    "donnas",
+    "donna",
+    "donnâmes",
+    "donnâtes",
+    "donnèrent"
+   ],
+   "impf": "donn",
+   "fut": "donner",
+   "part": "donné",
+   "aux": "avoir",
+   "obj": "de l'eau"
+  },
+  {
+   "id": "t-0042",
+   "inf": "trouver",
+   "de": "finden",
+   "pres": [
+    "trouve",
+    "trouves",
+    "trouve",
+    "trouvons",
+    "trouvez",
+    "trouvent"
+   ],
+   "ps": [
+    "trouvai",
+    "trouvas",
+    "trouva",
+    "trouvâmes",
+    "trouvâtes",
+    "trouvèrent"
+   ],
+   "impf": "trouv",
+   "fut": "trouver",
+   "part": "trouvé",
+   "aux": "avoir",
+   "obj": "un diamant"
+  },
+  {
+   "id": "t-0043",
+   "inf": "apprivoiser",
+   "de": "zähmen",
+   "pres": [
+    "apprivoise",
+    "apprivoises",
+    "apprivoise",
+    "apprivoisons",
+    "apprivoisez",
+    "apprivoisent"
+   ],
+   "ps": [
+    "apprivoisai",
+    "apprivoisas",
+    "apprivoisa",
+    "apprivoisâmes",
+    "apprivoisâtes",
+    "apprivoisèrent"
+   ],
+   "impf": "apprivois",
+   "fut": "apprivoiser",
+   "part": "apprivoisé",
+   "aux": "avoir",
+   "obj": "le renard"
+  },
+  {
+   "id": "t-0044",
+   "inf": "parler",
+   "de": "sprechen",
+   "pres": [
+    "parle",
+    "parles",
+    "parle",
+    "parlons",
+    "parlez",
+    "parlent"
+   ],
+   "ps": [
+    "parlai",
+    "parlas",
+    "parla",
+    "parlâmes",
+    "parlâtes",
+    "parlèrent"
+   ],
+   "impf": "parl",
+   "fut": "parler",
+   "part": "parlé",
+   "aux": "avoir",
+   "obj": "à la fleur"
+  },
+  {
+   "id": "t-0045",
+   "inf": "habiter",
+   "de": "wohnen",
+   "pres": [
+    "habite",
+    "habites",
+    "habite",
+    "habitons",
+    "habitez",
+    "habitent"
+   ],
+   "ps": [
+    "habitai",
+    "habitas",
+    "habita",
+    "habitâmes",
+    "habitâtes",
+    "habitèrent"
+   ],
+   "impf": "habit",
+   "fut": "habiter",
+   "part": "habité",
+   "aux": "avoir",
+   "obj": "sur une petite planète"
+  },
+  {
+   "id": "t-0046",
+   "inf": "oublier",
+   "de": "vergessen",
+   "pres": [
+    "oublie",
+    "oublies",
+    "oublie",
+    "oublions",
+    "oubliez",
+    "oublient"
+   ],
+   "ps": [
+    "oubliai",
+    "oublias",
+    "oublia",
+    "oubliâmes",
+    "oubliâtes",
+    "oublièrent"
+   ],
+   "impf": "oubli",
+   "fut": "oublier",
+   "part": "oublié",
+   "aux": "avoir",
+   "obj": "le dessin"
+  },
+  {
+   "id": "t-0047",
+   "inf": "ressembler",
+   "de": "ähneln",
+   "pres": [
+    "ressemble",
+    "ressembles",
+    "ressemble",
+    "ressemblons",
+    "ressemblez",
+    "ressemblent"
+   ],
+   "ps": [
+    "ressemblai",
+    "ressemblas",
+    "ressembla",
+    "ressemblâmes",
+    "ressemblâtes",
+    "ressemblèrent"
+   ],
+   "impf": "ressembl",
+   "fut": "ressembler",
+   "part": "ressemblé",
+   "aux": "avoir",
+   "obj": "à un chapeau"
+  },
+  {
+   "id": "t-0048",
+   "inf": "écouter",
+   "de": "zuhören; hören auf",
+   "pres": [
+    "écoute",
+    "écoutes",
+    "écoute",
+    "écoutons",
+    "écoutez",
+    "écoutent"
+   ],
+   "ps": [
+    "écoutai",
+    "écoutas",
+    "écouta",
+    "écoutâmes",
+    "écoutâtes",
+    "écoutèrent"
+   ],
+   "impf": "écout",
+   "fut": "écouter",
+   "part": "écouté",
+   "aux": "avoir",
+   "obj": "les fleurs"
+  },
+  {
+   "id": "t-0049",
+   "inf": "pleurer",
+   "de": "weinen",
+   "pres": [
+    "pleure",
+    "pleures",
+    "pleure",
+    "pleurons",
+    "pleurez",
+    "pleurent"
+   ],
+   "ps": [
+    "pleurai",
+    "pleuras",
+    "pleura",
+    "pleurâmes",
+    "pleurâtes",
+    "pleurèrent"
+   ],
+   "impf": "pleur",
+   "fut": "pleurer",
+   "part": "pleuré",
+   "aux": "avoir",
+   "obj": ""
+  },
+  {
+   "id": "t-0050",
+   "inf": "jouer",
+   "de": "spielen",
+   "pres": [
+    "joue",
+    "joues",
+    "joue",
+    "jouons",
+    "jouez",
+    "jouent"
+   ],
+   "ps": [
+    "jouai",
+    "jouas",
+    "joua",
+    "jouâmes",
+    "jouâtes",
+    "jouèrent"
+   ],
+   "impf": "jou",
+   "fut": "jouer",
+   "part": "joué",
+   "aux": "avoir",
+   "obj": "avec le renard"
+  },
+  {
+   "id": "t-0051",
+   "inf": "tomber",
+   "de": "fallen",
+   "pres": [
+    "tombe",
+    "tombes",
+    "tombe",
+    "tombons",
+    "tombez",
+    "tombent"
+   ],
+   "ps": [
+    "tombai",
+    "tombas",
+    "tomba",
+    "tombâmes",
+    "tombâtes",
+    "tombèrent"
+   ],
+   "impf": "tomb",
+   "fut": "tomber",
+   "part": "tombé",
+   "aux": "être",
+   "obj": "dans le sable"
+  },
+  {
+   "id": "t-0052",
+   "inf": "rester",
+   "de": "bleiben",
+   "pres": [
+    "reste",
+    "restes",
+    "reste",
+    "restons",
+    "restez",
+    "restent"
+   ],
+   "ps": [
+    "restai",
+    "restas",
+    "resta",
+    "restâmes",
+    "restâtes",
+    "restèrent"
+   ],
+   "impf": "rest",
+   "fut": "rester",
+   "part": "resté",
+   "aux": "être",
+   "obj": "ici"
+  },
+  {
+   "id": "t-0053",
+   "inf": "arriver",
+   "de": "ankommen",
+   "pres": [
+    "arrive",
+    "arrives",
+    "arrive",
+    "arrivons",
+    "arrivez",
+    "arrivent"
+   ],
+   "ps": [
+    "arrivai",
+    "arrivas",
+    "arriva",
+    "arrivâmes",
+    "arrivâtes",
+    "arrivèrent"
+   ],
+   "impf": "arriv",
+   "fut": "arriver",
+   "part": "arrivé",
+   "aux": "être",
+   "obj": "sur la Terre"
+  },
+  {
+   "id": "t-0054",
+   "inf": "commencer",
+   "de": "anfangen",
+   "pres": [
+    "commence",
+    "commences",
+    "commence",
+    "commençons",
+    "commencez",
+    "commencent"
+   ],
+   "ps": [
+    "commençai",
+    "commenças",
+    "commença",
+    "commençâmes",
+    "commençâtes",
+    "commencèrent"
+   ],
+   "impf": "commenç",
+   "fut": "commencer",
+   "part": "commencé",
+   "aux": "avoir",
+   "obj": "le voyage"
+  },
+  {
+   "id": "t-0055",
+   "inf": "manger",
+   "de": "essen",
+   "pres": [
+    "mange",
+    "manges",
+    "mange",
+    "mangeons",
+    "mangez",
+    "mangent"
+   ],
+   "ps": [
+    "mangeai",
+    "mangeas",
+    "mangea",
+    "mangeâmes",
+    "mangeâtes",
+    "mangèrent"
+   ],
+   "impf": "mange",
+   "fut": "manger",
+   "part": "mangé",
+   "aux": "avoir",
+   "obj": "du pain"
+  },
+  {
+   "id": "t-0056",
+   "inf": "voyager",
+   "de": "reisen",
+   "pres": [
+    "voyage",
+    "voyages",
+    "voyage",
+    "voyageons",
+    "voyagez",
+    "voyagent"
+   ],
+   "ps": [
+    "voyageai",
+    "voyageas",
+    "voyagea",
+    "voyageâmes",
+    "voyageâtes",
+    "voyagèrent"
+   ],
+   "impf": "voyage",
+   "fut": "voyager",
+   "part": "voyagé",
+   "aux": "avoir",
+   "obj": ""
+  }
+ ],
+ "guides": [
+  {
+   "id": "artikel",
+   "title": "Der Artikel: le, la, l', les",
+   "short": "Bestimmter und unbestimmter Artikel, Geschlecht",
+   "group": "Artikel & Nomen",
+   "practice": "artikel",
+   "source": "Dautel, S. 10–19",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Jedes französische Nomen ist **maskulin** oder **feminin** – ein Neutrum gibt es nicht. Der bestimmte Artikel ist **le** (maskulin) oder **la** (feminin). Vor Vokal und stummem h werden beide zu **l'**. In der Mehrzahl heißt es immer **les**."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "maskulin",
+         "feminin"
+        ],
+        "rows": [
+         [
+          "bestimmt, Einzahl",
+          "le mouton, l'avion",
+          "la fleur, l'étoile"
+         ],
+         [
+          "bestimmt, Mehrzahl",
+          "les moutons",
+          "les fleurs"
+         ],
+         [
+          "unbestimmt, Einzahl",
+          "un mouton",
+          "une fleur"
+         ],
+         [
+          "unbestimmt, Mehrzahl",
+          "des moutons",
+          "des fleurs"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Bei **l'** siehst du das Geschlecht nicht mehr: *l'avion* ist maskulin, *l'étoile* feminin. Deshalb zeigt die App bei diesen Wörtern „männlich“ oder „weiblich“ an."
+      },
+      {
+       "p": "Das deutsche Geschlecht hilft kaum: *die Sonne* → **le soleil**, *der Mond* → **la lune**, *das Schaf* → **le mouton**."
+      },
+      {
+       "p": "Ein paar Wörter beginnen mit einem **h aspiré**: Das h wird nicht gesprochen, verhindert aber trotzdem das l': **le hasard**, **la honte**. Die App markiert solche Wörter."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann braucht man den Artikel?",
+     "blocks": [
+      {
+       "list": [
+        "Fast immer vor einem Nomen – auch dort, wo das Deutsche keinen hat: *J'aime **les** couchers de soleil* = Ich mag Sonnenuntergänge.",
+        "**un/une/des** für etwas Unbestimmtes, Neues: *Dessine-moi **un** mouton* (Kap. 2).",
+        "**le/la/les** für etwas Bekanntes oder Allgemeines: ***Les** grandes personnes ne comprennent jamais rien toutes seules* (Kap. 1)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "le petit prince",
+         "de": "der kleine Prinz"
+        },
+        {
+         "fr": "la planète",
+         "de": "der Planet"
+        },
+        {
+         "fr": "l'aviateur",
+         "de": "der Flieger (maskulin)"
+        },
+        {
+         "fr": "l'étoile",
+         "de": "der Stern (feminin)"
+        },
+        {
+         "fr": "les baobabs",
+         "de": "die Affenbrotbäume"
+        },
+        {
+         "fr": "Dessine-moi un mouton.",
+         "de": "Zeichne mir ein Schaf. (Kap. 2)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Endungen, die helfen",
+     "blocks": [
+      {
+       "list": [
+        "**Meist feminin:** -tion/-sion (*la question*), -té (*la beauté*), -ance/-ence (*la patience*), -ure (*la nature*), -ette/-elle (*la cachette*), -ée (*l'idée*), -ude/-ade, -ière/-euse.",
+        "**Meist maskulin:** -ment (*le moment*), -age (*le voyage* – aber *la page*, *la cage*), -eau (*le chapeau* – aber *l'eau* ist feminin), -isme, -oir, -ail, -eil (*le soleil*), -et, -ier.",
+        "Viele Wörter auf **-e** sind feminin, aber längst nicht alle: *le monde*, *le livre*, *le désert*."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*la soleil*",
+         "right": "**le soleil**",
+         "why": "Das deutsche „die Sonne“ führt in die Irre."
+        },
+        {
+         "wrong": "*le étoile*",
+         "right": "**l'étoile**",
+         "why": "Vor Vokal wird le/la immer zu l'."
+        },
+        {
+         "wrong": "*l'hasard*",
+         "right": "**le hasard**",
+         "why": "Bei h aspiré gibt es kein l'."
+        },
+        {
+         "wrong": "*J'aime moutons.*",
+         "right": "**J'aime les moutons.**",
+         "why": "Im Französischen steht fast immer ein Artikel."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Lerne jedes Nomen mit Artikel – bei l'-Wörtern mit *un* oder *une* dazu: *un avion*, *une étoile*. Die Artikel-Übung trainiert genau das."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teilungsartikel",
+   "title": "du, de la, des – und de",
+   "short": "Teilungsartikel, Mengen und Verneinung",
+   "group": "Artikel & Nomen",
+   "practice": null,
+   "source": "Dautel, S. 12–15, 42",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Für eine unbestimmte Menge von etwas Unzählbarem steht der **Teilungsartikel**: **du** (maskulin), **de la** (feminin), **de l'** (vor Vokal). Im Deutschen steht dort meist gar nichts."
+      },
+      {
+       "p": "Nach einer **Verneinung** und nach **Mengenangaben** wird un/une/des/du/de la zu **de** (vor Vokal **d'**)."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "bejaht",
+         "verneint"
+        ],
+        "rows": [
+         [
+          "maskulin",
+          "du pain",
+          "pas de pain"
+         ],
+         [
+          "feminin",
+          "de la patience",
+          "pas de patience"
+         ],
+         [
+          "vor Vokal",
+          "de l'eau",
+          "pas d'eau"
+         ],
+         [
+          "Mehrzahl",
+          "des moutons",
+          "pas de moutons"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "**du** ist zusammengezogen aus *de + le*, genauso wie **au** aus *à + le*: *Je parle **au** roi*, *le coucher **du** soleil*. *De la* und *à la* bleiben getrennt, *de les* wird zu **des**, *à les* zu **aux**."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Je ne mange pas de pain.",
+         "de": "Ich esse kein Brot. (Kap. 21)"
+        },
+        {
+         "fr": "Je bois de l'eau.",
+         "de": "Ich trinke Wasser."
+        },
+        {
+         "fr": "beaucoup de patience",
+         "de": "viel Geduld"
+        },
+        {
+         "fr": "le coucher du soleil",
+         "de": "der Sonnenuntergang"
+        },
+        {
+         "fr": "Il n'y a pas d'eau.",
+         "de": "Es gibt kein Wasser."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Je n'ai pas un mouton.*",
+         "right": "**Je n'ai pas de mouton.**",
+         "why": "Nach der Verneinung wird un zu de."
+        },
+        {
+         "wrong": "*beaucoup des étoiles*",
+         "right": "**beaucoup d'étoiles**",
+         "why": "Nach Mengenangaben steht nur de."
+        },
+        {
+         "wrong": "*de le soleil*",
+         "right": "**du soleil**",
+         "why": "de + le wird immer zu du."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "„Kein“ heißt fast immer **pas de**: *pas de mouton, pas d'eau, pas de fleurs*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plural",
+   "title": "Die Mehrzahl",
+   "short": "-s, -x und unregelmäßige Formen",
+   "group": "Artikel & Nomen",
+   "practice": null,
+   "source": "Dautel, S. 19–21",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Die Mehrzahl bekommt meistens ein **-s**, das man **nicht hört**. Hören kann man die Mehrzahl meist nur am Artikel: *le mouton* – *les moutons*."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "list": [
+        "Wörter auf **-s, -x, -z** bleiben gleich: *le bras – les bras*, *la voix – les voix*.",
+        "**-eau, -au, -eu** bekommen **-x**: *le chapeau – les chapeaux*, *le cheveu – les cheveux*.",
+        "**-al** wird meist zu **-aux**: *le journal – les journaux*, *le général – les généraux*."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "une étoile – des étoiles",
+         "de": "ein Stern – Sterne"
+        },
+        {
+         "fr": "un chapeau – des chapeaux",
+         "de": "ein Hut – Hüte"
+        },
+        {
+         "fr": "un œil – des yeux",
+         "de": "ein Auge – Augen"
+        },
+        {
+         "fr": "un monsieur – des messieurs",
+         "de": "ein Herr – Herren"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Ausnahmen",
+     "blocks": [
+      {
+       "list": [
+        "**l'œil – les yeux** (das Auge – die Augen) kommt im Buch oft vor.",
+        "Einige Wörter auf -ou bekommen -x: *le genou – les genoux*, *le chou – les choux*.",
+        "*le travail – les travaux* (die Arbeit – die Arbeiten)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Beim Lesen: Ein **les**, **des** oder **ces** davor sagt dir sicherer als die Endung, dass es Mehrzahl ist."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demonstrativ",
+   "title": "ce, cet, cette, ces",
+   "short": "dieser, diese, dieses",
+   "group": "Artikel & Nomen",
+   "practice": "ditdeze",
+   "source": "Dautel, S. 81–84",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "„Dieser, diese, dieses“ richtet sich nach Geschlecht und Zahl des Nomens:"
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "Einzahl",
+         "Mehrzahl"
+        ],
+        "rows": [
+         [
+          "maskulin vor Konsonant",
+          "**ce** mouton",
+          "**ces** moutons"
+         ],
+         [
+          "maskulin vor Vokal / stummem h",
+          "**cet** arbre",
+          "**ces** arbres"
+         ],
+         [
+          "feminin",
+          "**cette** fleur",
+          "**ces** fleurs"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "**cet** gibt es nur, damit man zwei Vokale nicht hart aneinanderstößt: *cet homme*, *cet astéroïde*. Ausgesprochen klingt es wie *cette*. Vor h aspiré bleibt es bei **ce**: *ce hasard*."
+      },
+      {
+       "p": "Willst du betonen „dieser hier“ oder „jener dort“, hängst du **-ci** oder **-là** an: *cette planète-là*, *ce matin-là*."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "ce mouton",
+         "de": "dieses Schaf"
+        },
+        {
+         "fr": "cet astéroïde",
+         "de": "dieser Asteroid"
+        },
+        {
+         "fr": "cette planète-là",
+         "de": "dieser Planet dort"
+        },
+        {
+         "fr": "ces étoiles",
+         "de": "diese Sterne"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*ce arbre*",
+         "right": "**cet arbre**",
+         "why": "Maskulin vor Vokal heißt cet."
+        },
+        {
+         "wrong": "*cet fleur*",
+         "right": "**cette fleur**",
+         "why": "Feminin ist immer cette."
+        },
+        {
+         "wrong": "*cettes fleurs*",
+         "right": "**ces fleurs**",
+         "why": "In der Mehrzahl gibt es nur ces."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Erst das Geschlecht, dann den Anlaut prüfen: feminin → **cette**; maskulin → **ce**, vor Vokal **cet**; Mehrzahl → immer **ces**."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adjektive",
+   "title": "Adjektive",
+   "short": "Angleichung und Stellung",
+   "group": "Satz",
+   "practice": null,
+   "source": "Dautel, S. 57–61",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Adjektive richten sich in **Geschlecht und Zahl** nach dem Nomen. Feminin bekommt meist ein **-e**, Mehrzahl ein **-s**: *un petit prince – une petite fleur – des petits moutons – des petites planètes*."
+      },
+      {
+       "p": "Die meisten Adjektive stehen **nach** dem Nomen: *une fleur **unique***. Kurze, häufige stehen **davor**: *petit, grand, beau, bon, vieux, jeune, joli, gros*."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "list": [
+        "Endet das Adjektiv schon auf -e, ändert sich nichts: *triste – triste*.",
+        "**-eux → -euse**: *heureux – heureuse*, *orgueilleux – orgueilleuse*.",
+        "**-er → -ère**: *premier – première*, *dernier – dernière*.",
+        "**-f → -ve**: *neuf – neuve*.",
+        "Doppelter Konsonant: *bon – bonne*, *gentil – gentille*.",
+        "Unregelmäßig: *beau – belle*, *vieux – vieille*, *blanc – blanche*, *doux – douce*."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "le petit prince",
+         "de": "der kleine Prinz"
+        },
+        {
+         "fr": "une fleur orgueilleuse",
+         "de": "eine stolze Blume"
+        },
+        {
+         "fr": "Les grandes personnes sont bien étranges.",
+         "de": "Die großen Leute sind wirklich seltsam. (Kap. 10)"
+        },
+        {
+         "fr": "Vous êtes belles, mais vous êtes vides.",
+         "de": "Ihr seid schön, aber ihr seid leer. (Kap. 21)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Ausnahmen",
+     "blocks": [
+      {
+       "list": [
+        "*beau, vieux, nouveau* haben vor Vokal eine eigene Form: *un **bel** arbre*, *un **vieil** homme*.",
+        "Manche Adjektive ändern die Bedeutung mit der Stellung: *un grand homme* (ein großer, bedeutender Mann) – *un homme grand* (ein großgewachsener Mann)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*une petit fleur*",
+         "right": "**une petite fleur**",
+         "why": "Das Adjektiv richtet sich nach dem Nomen."
+        },
+        {
+         "wrong": "*une fleur belle*",
+         "right": "**une belle fleur**",
+         "why": "beau/belle steht vor dem Nomen."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Vorne stehen die kurzen Alltagsadjektive für **Schönheit, Alter, Güte und Größe**: *beau, joli – jeune, vieux – bon, mauvais – petit, grand, gros*. Alles andere kommt dahinter."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verneinung",
+   "title": "Die Verneinung",
+   "short": "ne … pas, ne … plus, ne … jamais, ne … point",
+   "group": "Satz",
+   "practice": null,
+   "source": "Dautel, S. 41–44",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Die Verneinung hat **zwei Teile**: **ne** vor dem Verb und **pas** (oder ein anderes Wort) danach. Vor Vokal wird ne zu **n'**: *Je **ne** sais **pas**. Je **n'**ai **pas** de mouton.*"
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "Bedeutung"
+        ],
+        "rows": [
+         [
+          "ne … pas",
+          "nicht"
+         ],
+         [
+          "ne … plus",
+          "nicht mehr"
+         ],
+         [
+          "ne … jamais",
+          "nie"
+         ],
+         [
+          "ne … rien",
+          "nichts"
+         ],
+         [
+          "ne … personne",
+          "niemand"
+         ],
+         [
+          "ne … que",
+          "nur"
+         ],
+         [
+          "ne … point",
+          "gar nicht (gehoben, im Buch sehr häufig)"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "In zusammengesetzten Zeiten umschließt die Verneinung das **Hilfsverb**: *Je **n'**ai **pas** compris.*"
+      },
+      {
+       "p": "Vor einem Infinitiv stehen beide Teile zusammen: *pour **ne pas** pleurer*."
+      },
+      {
+       "p": "Im gesprochenen Französisch fällt *ne* oft weg (*Je sais pas*). Im Petit Prince steht es immer."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Les grandes personnes ne comprennent jamais rien toutes seules.",
+         "de": "Die großen Leute verstehen nie etwas von selbst. (Kap. 1)"
+        },
+        {
+         "fr": "Je n'ai plus rien à boire.",
+         "de": "Ich habe nichts mehr zu trinken."
+        },
+        {
+         "fr": "On ne voit bien qu'avec le cœur.",
+         "de": "Man sieht nur mit dem Herzen gut. (Kap. 21)"
+        },
+        {
+         "fr": "Je ne suis pas apprivoisé.",
+         "de": "Ich bin nicht gezähmt. (Kap. 21)"
+        },
+        {
+         "fr": "Il n'y a personne là-bas non plus…",
+         "de": "Dort drüben ist auch niemand … (Kap. 10)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Besonderheiten",
+     "blocks": [
+      {
+       "list": [
+        "**ne … que** ist keine Verneinung, sondern heißt „nur“: *On ne voit bien qu'avec le cœur.*",
+        "*personne* und *rien* können auch vorne stehen: ***Rien** n'est parfait* (Kap. 21)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Je pas sais.*",
+         "right": "**Je ne sais pas.**",
+         "why": "pas steht nach dem Verb."
+        },
+        {
+         "wrong": "*Je n'ai compris pas.*",
+         "right": "**Je n'ai pas compris.**",
+         "why": "pas steht nach dem Hilfsverb."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Beim Lesen das **ne** als Signal nehmen: Jetzt kommt eine Verneinung – und das zweite Wort (pas, plus, jamais, rien, que, point) sagt, welche."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fragen",
+   "title": "Fragen",
+   "short": "est-ce que, Inversion, Fragewörter",
+   "group": "Satz",
+   "practice": null,
+   "source": "Dautel, S. 37–40",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Es gibt drei Arten, eine Frage zu stellen:"
+      },
+      {
+       "table": {
+        "head": [
+         "Art",
+         "Beispiel",
+         "Klang"
+        ],
+        "rows": [
+         [
+          "Intonation",
+          "Tu viens ?",
+          "gesprochen, locker"
+         ],
+         [
+          "est-ce que",
+          "Est-ce que tu viens ?",
+          "neutral"
+         ],
+         [
+          "Inversion",
+          "Viens-tu ?",
+          "gehoben – so fragt man im Buch"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Bei der **Inversion** tauschen Subjektpronomen und Verb die Plätze und werden mit Bindestrich verbunden: *Que fais-**tu** ?* Treffen zwei Vokale aufeinander, kommt ein **-t-** dazwischen: *Où habite-**t**-il ?*"
+      },
+      {
+       "p": "Wichtige Fragewörter: **qui** (wer), **que / qu'est-ce que** (was), **où** (wo, wohin), **quand** (wann), **comment** (wie), **pourquoi** (warum), **combien** (wie viel), **quel/quelle** (welcher, welche)."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Qu'est-ce que signifie « apprivoiser » ?",
+         "de": "Was bedeutet „zähmen“? (Kap. 21)"
+        },
+        {
+         "fr": "Que fais-tu là ?",
+         "de": "Was machst du da? (Kap. 12)"
+        },
+        {
+         "fr": "Pourquoi bois-tu ?",
+         "de": "Warum trinkst du? (Kap. 12)"
+        },
+        {
+         "fr": "Où sont les hommes ?",
+         "de": "Wo sind die Menschen?"
+        },
+        {
+         "fr": "Tu viens donc d'une autre planète ?",
+         "de": "Du kommst also von einem anderen Planeten? (Kap. 3)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Ein Bindestrich zwischen Verb und Pronomen (*dit-il*, *répondit-il*) zeigt auch beim Erzählen die umgestellte Reihenfolge: „sagte er“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pronomen",
+   "title": "Pronomen",
+   "short": "le, la, lui, leur, en, y und moi, toi",
+   "group": "Satz",
+   "practice": null,
+   "source": "Dautel, S. 85–99",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Objektpronomen stehen im Französischen **vor dem Verb** (in zusammengesetzten Zeiten vor dem Hilfsverb):"
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "direkt (wen?)",
+         "indirekt (wem?)"
+        ],
+        "rows": [
+         [
+          "ich / mich, mir",
+          "me",
+          "me"
+         ],
+         [
+          "du / dich, dir",
+          "te",
+          "te"
+         ],
+         [
+          "er, sie, es / ihn, sie, ihm, ihr",
+          "le, la, l'",
+          "lui"
+         ],
+         [
+          "wir / uns",
+          "nous",
+          "nous"
+         ],
+         [
+          "ihr / euch",
+          "vous",
+          "vous"
+         ],
+         [
+          "sie / sie, ihnen",
+          "les",
+          "leur"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "Dazu kommen **en** (davon, welche) und **y** (dort, dahin, daran)."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "*Je **la** vois* = Ich sehe sie. – *Je **lui** parle* = Ich spreche mit ihm/ihr."
+      },
+      {
+       "p": "Im **bejahten Befehl** stehen die Pronomen dahinter, mit Bindestrich – und aus me wird **moi**: *Dessine-**moi** un mouton*, *Apprivoise-**moi** !*"
+      },
+      {
+       "p": "Nach Präpositionen und zur Betonung stehen die betonten Formen **moi, toi, lui, elle, nous, vous, eux, elles**: *Viens jouer avec **moi*** (Kap. 21)."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Dessine-moi un mouton.",
+         "de": "Zeichne mir ein Schaf. (Kap. 2)"
+        },
+        {
+         "fr": "S'il te plaît… apprivoise-moi !",
+         "de": "Bitte … zähme mich! (Kap. 21)"
+        },
+        {
+         "fr": "Je les compte et je les recompte",
+         "de": "Ich zähle sie und zähle sie nach (Kap. 13)"
+        },
+        {
+         "fr": "Tu en fais le tour en trois enjambées.",
+         "de": "Du gehst in drei Schritten um ihn herum. (Kap. 14)"
+        },
+        {
+         "fr": "Viens jouer avec moi",
+         "de": "Komm und spiel mit mir (Kap. 21)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Besonderheiten",
+     "blocks": [
+      {
+       "list": [
+        "**en** ersetzt etwas mit *de*: *J'en ai deux* = Ich habe zwei davon.",
+        "**y** ersetzt einen Ort oder etwas mit *à*: *J'y vais* = Ich gehe dorthin.",
+        "Reflexivpronomen (*se*): *il **s'**assit* = er setzte sich, *il **se** dit* = er sagte sich."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Je vois la.*",
+         "right": "**Je la vois.**",
+         "why": "Das Pronomen steht vor dem Verb."
+        },
+        {
+         "wrong": "*Dessine-me un mouton.*",
+         "right": "**Dessine-moi un mouton.**",
+         "why": "Im bejahten Befehl wird me zu moi."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Beim Lesen: Kleine Wörter direkt vor dem Verb (*le, la, lui, les, leur, en, y, se*) sind fast immer Pronomen – nicht Artikel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "possessiv",
+   "title": "mon, ma, mes",
+   "short": "Besitzbegleiter",
+   "group": "Artikel & Nomen",
+   "practice": null,
+   "source": "Dautel, S. 75–80",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Der Besitzbegleiter richtet sich nach dem **Nomen**, nicht nach dem Besitzer:"
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "maskulin",
+         "feminin",
+         "Mehrzahl"
+        ],
+        "rows": [
+         [
+          "mein",
+          "mon",
+          "ma",
+          "mes"
+         ],
+         [
+          "dein",
+          "ton",
+          "ta",
+          "tes"
+         ],
+         [
+          "sein / ihr",
+          "son",
+          "sa",
+          "ses"
+         ],
+         [
+          "unser",
+          "notre",
+          "notre",
+          "nos"
+         ],
+         [
+          "euer",
+          "votre",
+          "votre",
+          "vos"
+         ],
+         [
+          "ihr (Mehrzahl)",
+          "leur",
+          "leur",
+          "leurs"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "*sa fleur* kann „seine Blume“ oder „ihre Blume“ heißen – entscheidend ist nur, dass *fleur* feminin ist."
+      },
+      {
+       "p": "Vor Vokal steht auch bei femininen Wörtern **mon, ton, son**: *mon amie*, ***son** étoile*."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Mon dessin numéro 1",
+         "de": "Meine Zeichnung Nummer 1 (Kap. 1)"
+        },
+        {
+         "fr": "ma fleur",
+         "de": "meine Blume"
+        },
+        {
+         "fr": "son étoile",
+         "de": "sein Stern"
+        },
+        {
+         "fr": "Regarde ma planète.",
+         "de": "Schau meinen Planeten an. (Kap. 17)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*ma étoile*",
+         "right": "**mon étoile**",
+         "why": "Vor Vokal steht mon – auch bei femininen Wörtern."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Frag immer: Welches Geschlecht hat das **Ding**? Wem es gehört, ist für die Form egal."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tenses",
+   "title": "Die Zeiten im Überblick",
+   "short": "Was du zum Lesen und Sprechen brauchst",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Dautel, S. 22–32, 45–56, 100–113",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die sieben Zeitformen des Trainers",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "Zeitform",
+         "Beispiel",
+         "wofür"
+        ],
+        "rows": [
+         [
+          "Gegenwart (Présent)",
+          "il parle",
+          "jetzt, immer"
+         ],
+         [
+          "Perfekt (Passé composé)",
+          "il a parlé",
+          "Vergangenheit im Gespräch"
+         ],
+         [
+          "Imperfekt (Imparfait)",
+          "il parlait",
+          "beschreiben, wie es war"
+         ],
+         [
+          "Passé simple",
+          "il parla",
+          "Erzählzeit in Büchern"
+         ],
+         [
+          "Vorvergangenheit (Plus-que-parfait)",
+          "il avait parlé",
+          "noch früher geschehen"
+         ],
+         [
+          "Zukunft (Futur simple)",
+          "il parlera",
+          "später"
+         ],
+         [
+          "Bedingungsform (Conditionnel)",
+          "il parlerait",
+          "würde, könnte"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So hängen sie zusammen",
+     "blocks": [
+      {
+       "p": "**Einfache Zeiten** bestehen aus einem Wort: Présent, Imparfait, Passé simple, Futur, Conditionnel."
+      },
+      {
+       "p": "**Zusammengesetzte Zeiten** bestehen aus *avoir* oder *être* + Partizip: Passé composé (Hilfsverb im Präsens) und Plus-que-parfait (Hilfsverb im Imparfait)."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Was brauchst du für den Petit Prince?",
+     "blocks": [
+      {
+       "p": "Der Erzähler schreibt im **Passé simple** und **Imparfait**: *Le petit prince **s'assit** sur une pierre*, *il **était** très fatigué*. In den Gesprächen stehen **Présent** und **Passé composé**: *Tu **as décidé** de partir*."
+      },
+      {
+       "p": "Das Passé simple musst du nur **erkennen** – gesprochen wird es nicht."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Le petit prince s'en fut, perplexe.",
+         "de": "Der kleine Prinz ging ratlos davon. (Kap. 12)"
+        },
+        {
+         "fr": "Il possédait deux volcans en activité.",
+         "de": "Er besaß zwei tätige Vulkane. (Kap. 9)"
+        },
+        {
+         "fr": "Tu as décidé de partir.",
+         "de": "Du hast beschlossen wegzugehen. (Kap. 9)"
+        },
+        {
+         "fr": "Ce sera ce soir vers sept heures quarante !",
+         "de": "Das wird heute Abend gegen sieben Uhr vierzig sein! (Kap. 10)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Fang mit dem Einstieg Stufe 1–4 an: Gegenwart, Perfekt, Imperfekt, Passé simple. Damit kannst du jeden Satz des Buchs zeitlich einordnen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-praesens",
+   "title": "Gegenwart (Présent)",
+   "short": "je parle, tu parles, nous parlons",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Dautel, S. 22–32",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Die meisten Verben enden auf **-er** und sind regelmäßig: Stamm + **-e, -es, -e, -ons, -ez, -ent**."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "parler (sprechen)",
+         "finir (beenden)",
+         "attendre (warten)"
+        ],
+        "rows": [
+         [
+          "je / j'",
+          "parle",
+          "finis",
+          "attends"
+         ],
+         [
+          "tu",
+          "parles",
+          "finis",
+          "attends"
+         ],
+         [
+          "il / elle",
+          "parle",
+          "finit",
+          "attend"
+         ],
+         [
+          "nous",
+          "parlons",
+          "finissons",
+          "attendons"
+         ],
+         [
+          "vous",
+          "parlez",
+          "finissez",
+          "attendez"
+         ],
+         [
+          "ils / elles",
+          "parlent",
+          "finissent",
+          "attendent"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Bei den -er-Verben klingen *parle, parles, parlent* **gleich** – die Endungen -e, -es, -ent sind stumm."
+      },
+      {
+       "p": "Die -ir-Verben wie *finir* bekommen in der Mehrzahl ein **-iss-**: *nous finissons*."
+      },
+      {
+       "p": "**je** wird vor Vokal und stummem h zu **j'**: *j'aime, j'habite*."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man die Gegenwart?",
+     "blocks": [
+      {
+       "list": [
+        "Für alles, was jetzt geschieht oder immer gilt: *On ne voit bien qu'avec le cœur.*",
+        "Für die nahe Zukunft: *Je pars demain* = Ich reise morgen ab."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Je suis ici.",
+         "de": "Ich bin hier."
+        },
+        {
+         "fr": "J'ai un mouton.",
+         "de": "Ich habe ein Schaf."
+        },
+        {
+         "fr": "Nous allons là-bas.",
+         "de": "Wir gehen dorthin."
+        },
+        {
+         "fr": "Ils font un dessin.",
+         "de": "Sie machen eine Zeichnung."
+        },
+        {
+         "fr": "Les grandes personnes aiment les chiffres.",
+         "de": "Die großen Leute lieben Zahlen. (Kap. 4)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Unregelmäßige Verben",
+     "blocks": [
+      {
+       "p": "Die häufigsten Verben sind unregelmäßig und kommen im Buch ständig vor: **être** (je suis, il est, ils sont), **avoir** (j'ai, il a, ils ont), **aller** (je vais, il va, ils vont), **faire** (je fais, il fait, ils font), **dire** (je dis, vous dites), **pouvoir** (je peux – im Buch oft gehoben **je puis**), **vouloir** (je veux), **savoir** (je sais), **voir** (je vois), **venir** (je viens)."
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*je aime*",
+         "right": "**j'aime**",
+         "why": "Vor Vokal wird je zu j'."
+        },
+        {
+         "wrong": "*vous faisez*",
+         "right": "**vous faites**",
+         "why": "faire, dire und être haben unregelmäßige vous-Formen (faites, dites, êtes)."
+        },
+        {
+         "wrong": "*nous finons*",
+         "right": "**nous finissons**",
+         "why": "finir-Verben bekommen in der Mehrzahl -iss-."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Bei -er-Verben musst du nur zwei hörbare Endungen lernen: **-ons** (nous) und **-ez** (vous). Alles andere klingt wie der Stamm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-perfekt",
+   "title": "Perfekt (Passé composé)",
+   "short": "j'ai parlé, je suis allé",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Dautel, S. 45–50",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Passé composé = **avoir** oder **être** im Präsens + **Partizip**: *j'**ai** parl**é**, je **suis** all**é***."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So bildest du das Partizip",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "Infinitiv",
+         "Partizip"
+        ],
+        "rows": [
+         [
+          "-er: parler",
+          "parlé"
+         ],
+         [
+          "-ir: finir",
+          "fini"
+         ],
+         [
+          "-re: attendre",
+          "attendu"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "Unregelmäßig sind u. a.: *être – été, avoir – eu, faire – fait, dire – dit, prendre – pris, mettre – mis, voir – vu, pouvoir – pu, vouloir – voulu, savoir – su, venir – venu, mourir – mort, ouvrir – ouvert*."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "avoir oder être?",
+     "blocks": [
+      {
+       "list": [
+        "Fast alle Verben bilden es mit **avoir**.",
+        "Mit **être** gehen die Verben der Bewegung und Veränderung: *aller, venir, revenir, arriver, partir, sortir, entrer, rester, tomber, naître, mourir, devenir* – und alle reflexiven Verben (*il s'est assis*).",
+        "Mit **être** richtet sich das Partizip nach dem Subjekt wie ein Adjektiv: *elle est allé**e**, ils sont allé**s**, elles sont allé**es***."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Tu as décidé de partir.",
+         "de": "Du hast beschlossen wegzugehen. (Kap. 9)"
+        },
+        {
+         "fr": "J'ai été sotte.",
+         "de": "Ich bin dumm gewesen. (Kap. 9)"
+        },
+        {
+         "fr": "Je suis allé là-bas.",
+         "de": "Ich bin dorthin gegangen."
+        },
+        {
+         "fr": "Elle est tombée dans le sable.",
+         "de": "Sie ist in den Sand gefallen."
+        },
+        {
+         "fr": "Les hommes ont oublié cette vérité.",
+         "de": "Die Menschen haben diese Wahrheit vergessen. (Kap. 21)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Passé composé oder Imparfait?",
+     "blocks": [
+      {
+       "p": "Das **Passé composé** erzählt, was **passiert** ist (ein Ereignis, abgeschlossen). Das **Imparfait** beschreibt, **wie es war** (Zustand, Hintergrund, Gewohnheit): *Il **pleuvait** quand je **suis arrivé**.*"
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*J'ai allé*",
+         "right": "**Je suis allé**",
+         "why": "aller bildet das Perfekt mit être."
+        },
+        {
+         "wrong": "*Elle est allé*",
+         "right": "**Elle est allée**",
+         "why": "Mit être wird das Partizip angeglichen."
+        },
+        {
+         "wrong": "*J'ai parler*",
+         "right": "**J'ai parlé**",
+         "why": "Nach avoir/être steht das Partizip, nicht der Infinitiv."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Die être-Verben bilden fast alle Paare: aller – venir, arriver – partir, entrer – sortir, naître – mourir, monter – descendre. Wer eines kennt, kennt das Gegenstück."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-imperfekt",
+   "title": "Imperfekt (Imparfait)",
+   "short": "je parlais, j'étais",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Dautel, S. 51–54",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Imparfait = Stamm der **nous-Form** im Präsens + **-ais, -ais, -ait, -ions, -iez, -aient**."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "parler (nous parlons)",
+         "finir (nous finissons)",
+         "être (Ausnahme)"
+        ],
+        "rows": [
+         [
+          "je / j'",
+          "parlais",
+          "finissais",
+          "étais"
+         ],
+         [
+          "tu",
+          "parlais",
+          "finissais",
+          "étais"
+         ],
+         [
+          "il / elle",
+          "parlait",
+          "finissait",
+          "était"
+         ],
+         [
+          "nous",
+          "parlions",
+          "finissions",
+          "étions"
+         ],
+         [
+          "vous",
+          "parliez",
+          "finissiez",
+          "étiez"
+         ],
+         [
+          "ils / elles",
+          "parlaient",
+          "finissaient",
+          "étaient"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Die Regel gilt für **alle** Verben – auch für unregelmäßige: *nous faisons → je faisais*, *nous voyons → je voyais*, *nous buvons → je buvais*. Einzige Ausnahme: **être → j'étais**."
+      },
+      {
+       "p": "Bei *commencer* und *manger* bleibt die Schreibhilfe nur vor a: *je commençais, nous commencions*; *je mangeais, nous mangions*."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man es?",
+     "blocks": [
+      {
+       "list": [
+        "Beschreibung und Hintergrund: *La planète **était** minuscule* (Kap. 10).",
+        "Zustände und Gefühle: *Il **possédait** deux volcans en activité.*",
+        "Gewohnheiten in der Vergangenheit: *J'**éteignais** le matin et j'**allumais** le soir* (Kap. 14)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "La planète était minuscule.",
+         "de": "Der Planet war winzig. (Kap. 10)"
+        },
+        {
+         "fr": "Il possédait deux volcans en activité.",
+         "de": "Er besaß zwei tätige Vulkane. (Kap. 9)"
+        },
+        {
+         "fr": "J'éteignais le matin et j'allumais le soir.",
+         "de": "Ich löschte am Morgen und zündete am Abend an. (Kap. 14)"
+        },
+        {
+         "fr": "Il ne tolérait pas la désobéissance.",
+         "de": "Er duldete keinen Ungehorsam. (Kap. 10)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*je étais*",
+         "right": "**j'étais**",
+         "why": "Auch hier wird je vor Vokal zu j'."
+        },
+        {
+         "wrong": "*nous commençions*",
+         "right": "**nous commencions**",
+         "why": "Vor i braucht c keine Cedille."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Endungen auf **-ais/-ait/-aient** sind das sicherste Erkennungszeichen beim Lesen: Das ist Hintergrund, nicht Handlung."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-psimple",
+   "title": "Passé simple",
+   "short": "il parla, il fut, il fit – die Erzählzeit",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "eigene Erklärung (nicht in Dautel)",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Das **Passé simple** ist die Zeit, in der Bücher erzählen – auch *Le Petit Prince*. Es entspricht dem deutschen Präteritum beim Erzählen („er sagte, er ging“). Gesprochen wird es kaum, aber du musst es **erkennen**."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "parler",
+         "répondre",
+         "être",
+         "faire"
+        ],
+        "rows": [
+         [
+          "je",
+          "parlai",
+          "répondis",
+          "fus",
+          "fis"
+         ],
+         [
+          "tu",
+          "parlas",
+          "répondis",
+          "fus",
+          "fis"
+         ],
+         [
+          "il / elle",
+          "parla",
+          "répondit",
+          "fut",
+          "fit"
+         ],
+         [
+          "nous",
+          "parlâmes",
+          "répondîmes",
+          "fûmes",
+          "fîmes"
+         ],
+         [
+          "vous",
+          "parlâtes",
+          "répondîtes",
+          "fûtes",
+          "fîtes"
+         ],
+         [
+          "ils / elles",
+          "parlèrent",
+          "répondirent",
+          "furent",
+          "firent"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "*avoir* geht wie *être*: j'eus, il eut, ils eurent."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So erkennst du es",
+     "blocks": [
+      {
+       "list": [
+        "**-er-Verben:** il **-a**, ils **-èrent**: *il regarda, il demanda, ils restèrent*.",
+        "**-ir/-re-Verben:** il **-it**, ils **-irent**: *il répondit, il sortit, ils dormirent*.",
+        "Viele unregelmäßige: il **-ut**, ils **-urent**: *il fut, il eut, il put, il voulut, il connut, il but*.",
+        "*venir, tenir* und Verwandte: *il vint, il revint, il tint*."
+       ]
+      },
+      {
+       "p": "Achtung: *il finit, il dit, il rit* sehen im Präsens und im Passé simple gleich aus – der Zusammenhang entscheidet."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Passé simple und Imparfait im Buch",
+     "blocks": [
+      {
+       "p": "Im Buch wechseln sich zwei Zeiten ab: Das **Passé simple** treibt die Handlung voran (was dann geschah), das **Imparfait** malt den Hintergrund (wie es war). *Le roi **siégeait** sur un trône* (Hintergrund) – *Le petit prince **bâilla*** (Ereignis)."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Le géographe soudain s'émut.",
+         "de": "Der Geograph geriet plötzlich in Erregung. (Kap. 15)"
+        },
+        {
+         "fr": "Le petit prince traversa le désert",
+         "de": "Der kleine Prinz durchquerte die Wüste (Kap. 18)"
+        },
+        {
+         "fr": "Il resta donc debout",
+         "de": "Er blieb also stehen (Kap. 10)"
+        },
+        {
+         "fr": "La septième planète fut donc la Terre.",
+         "de": "Der siebte Planet war also die Erde. (Kap. 16)"
+        },
+        {
+         "fr": "La fleur toussa.",
+         "de": "Die Blume hustete. (Kap. 9)"
+        },
+        {
+         "fr": "Il but, les yeux fermés.",
+         "de": "Er trank mit geschlossenen Augen. (Kap. 25)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Formen, die man leicht verwechselt",
+     "blocks": [
+      {
+       "list": [
+        "**fut** (war) gehört zu *être*, nicht zu *falloir* oder *futur*.",
+        "**eut** (hatte) gehört zu *avoir*.",
+        "**vit** kann *er sah* (voir) oder *er lebt* (vivre) heißen.",
+        "**but** heißt im Buch meist *er trank* (boire) – das Nomen *le but* (das Ziel) hat einen Artikel.",
+        "**s'en fut** ist eine alte Form von *s'en aller*: er ging davon."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*il parlat*",
+         "right": "**il parla**",
+         "why": "Das -t steht nur bei -ir/-re- und -u-Formen (il finit, il fut)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Beim Lesen reicht die 3. Person: **-a / -èrent**, **-it / -irent**, **-ut / -urent**. Mehr braucht es für das Buch fast nie."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-plusq",
+   "title": "Vorvergangenheit (Plus-que-parfait)",
+   "short": "j'avais parlé, j'étais allé",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Dautel, S. 55–56",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Plus-que-parfait = **avoir** oder **être** im **Imparfait** + Partizip: *j'**avais** parlé, j'**étais** allé*. Wie im Deutschen „ich hatte gesprochen, ich war gegangen“."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Hilfsverb und Angleichung sind dieselben wie beim Passé composé – nur steht das Hilfsverb im Imparfait (*avais, avait, avaient / étais, était, étaient*)."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man sie?",
+     "blocks": [
+      {
+       "p": "Für etwas, das **vor** einem anderen Ereignis in der Vergangenheit geschah: *Il **avait** déjà **vu** des couchers de soleil* = Er hatte schon Sonnenuntergänge gesehen."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Il s'était évadé sans bruit.",
+         "de": "Er war lautlos entflohen. (Kap. 26)"
+        },
+        {
+         "fr": "Je n'avais rien à répondre.",
+         "de": "Ich hatte nichts zu antworten."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*j'ai eu parlé*",
+         "right": "**j'avais parlé**",
+         "why": "Das Hilfsverb steht im Imparfait."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "**avait/était + Partizip** = „hatte/war … “ – das ist die Vorgeschichte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-futur",
+   "title": "Zukunft (Futur simple)",
+   "short": "je parlerai, je serai",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Dautel, S. 100–107",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Futur simple = **Infinitiv** + **-ai, -as, -a, -ons, -ez, -ont**. Bei Verben auf -re fällt das -e weg: *attendre → j'attendrai*."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Die Endungen sind die Präsensformen von *avoir* (ai, as, a, (av)ons, (av)ez, ont)."
+      },
+      {
+       "p": "Unregelmäßige Verben haben einen eigenen Stamm, die Endungen bleiben gleich: **être → ser-**, **avoir → aur-**, **aller → ir-**, **faire → fer-**, **pouvoir → pourr-**, **vouloir → voudr-**, **savoir → saur-**, **voir → verr-**, **venir → viendr-**, **devoir → devr-**, **mourir → mourr-**."
+      },
+      {
+       "p": "Gesprochen sagt man oft einfach **aller + Infinitiv**: *Je vais partir* = Ich werde abreisen."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Ce sera ce soir vers sept heures quarante !",
+         "de": "Das wird heute Abend gegen sieben Uhr vierzig sein! (Kap. 10)"
+        },
+        {
+         "fr": "Tu seras pour moi unique au monde.",
+         "de": "Du wirst für mich einzig sein auf der Welt. (Kap. 21)"
+        },
+        {
+         "fr": "Je ne te quitterai pas.",
+         "de": "Ich werde dich nicht verlassen. (Kap. 26)"
+        },
+        {
+         "fr": "Tu verras comme je suis bien obéi.",
+         "de": "Du wirst sehen, wie gut mir gehorcht wird. (Kap. 10)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*je allerai*",
+         "right": "**j'irai**",
+         "why": "aller hat den Stamm ir-."
+        },
+        {
+         "wrong": "*j'attenderai*",
+         "right": "**j'attendrai**",
+         "why": "Bei -re-Verben fällt das e weg."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Erkennungszeichen beim Lesen: ein **r** direkt vor der Endung (*-rai, -ras, -ra, -rons, -rez, -ront*)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-kond",
+   "title": "Bedingungsform (Conditionnel)",
+   "short": "je voudrais, ce serait",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Dautel, S. 108–113",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Conditionnel = **Futur-Stamm** + **Imparfait-Endungen** (*-ais, -ais, -ait, -ions, -iez, -aient*): *je parler**ais***, *je ser**ais***, *je voudr**ais***."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Es entspricht dem deutschen „würde“ oder „wäre, hätte, könnte“. Höfliche Bitten klingen damit weicher: *Je **voudrais** voir un coucher de soleil* (Kap. 10)."
+      },
+      {
+       "p": "In **si-Sätzen**: *si* + Imparfait, Hauptsatz im Conditionnel: *Si j'ordonnais…, ce **serait** ma faute* = Wenn ich befehlen würde …, wäre es meine Schuld."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Je voudrais voir un coucher de soleil…",
+         "de": "Ich würde gerne einen Sonnenuntergang sehen … (Kap. 10)"
+        },
+        {
+         "fr": "Ce serait vous, dit fermement le petit prince.",
+         "de": "Das wären Sie, sagte der kleine Prinz bestimmt. (Kap. 10)"
+        },
+        {
+         "fr": "Elle serait bien vexée",
+         "de": "Sie wäre sehr gekränkt (Kap. 20)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Si j'aurais*",
+         "right": "**Si j'avais**",
+         "why": "Nach si (wenn) steht nie das Conditionnel."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Futur: **-rai, -ra** – Conditionnel: **-rais, -rait**. Ein **i** mehr macht aus „werde“ ein „würde“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "subjonctif",
+   "title": "Subjonctif",
+   "short": "dass er kommt – erkennen beim Lesen",
+   "group": "Zeiten",
+   "practice": null,
+   "source": "Dautel, S. 137–145",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Der Subjonctif steht nach Ausdrücken des **Wollens, Fühlens und Müssens**, meist nach **que**: *il faut que*, *je veux que*, *bien que*, *pour que*."
+      },
+      {
+       "p": "Gebildet wird er aus dem Stamm der **ils-Form** im Präsens + **-e, -es, -e, -ions, -iez, -ent**: *ils partent → que je parte*."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Viele Formen sehen aus wie das Präsens (*qu'il parle*). Eigene Formen haben vor allem: **être** (que je sois, qu'il soit), **avoir** (que j'aie, qu'il ait), **faire** (que je fasse), **aller** (que j'aille), **pouvoir** (que je puisse), **savoir** (que je sache)."
+      },
+      {
+       "p": "Im Buch kommt auch der alte **Subjonctif Imparfait** vor: *qu'il la **vît** pleurer*, *que son autorité **fût** respectée*. Erkennungszeichen: **-ât, -ît, -ût** mit Dach in der 3. Person."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Il faut que tu tiennes ta promesse",
+         "de": "Du musst dein Versprechen halten (Kap. 25)"
+        },
+        {
+         "fr": "Il ne faut pas qu'il te morde…",
+         "de": "Sie darf dich nicht beißen … (Kap. 26)"
+        },
+        {
+         "fr": "Approche-toi que je te voie mieux",
+         "de": "Komm näher, damit ich dich besser sehe (Kap. 10)"
+        },
+        {
+         "fr": "elle ne voulait pas qu'il la vît pleurer",
+         "de": "sie wollte nicht, dass er sie weinen sah (Kap. 9)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Zum Lesen reicht: Nach **que** steht manchmal eine ungewohnte Verbform – das ist der Subjonctif, die Bedeutung bleibt dieselbe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gerondif",
+   "title": "Gérondif: en + -ant",
+   "short": "indem, während, wobei",
+   "group": "Satz",
+   "practice": null,
+   "source": "Dautel, S. 152–157",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "**en** + Partizip Präsens (**-ant**) heißt „indem, während, wobei“. Gebildet wird es aus der nous-Form: *nous soulevons → en soulevant*."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Zwei Handlungen laufen gleichzeitig ab, beide macht dieselbe Person: *Il salua **en soulevant** son chapeau* = Er grüßte, wobei er seinen Hut lüftete."
+      },
+      {
+       "p": "Ausnahmen: *être → étant, avoir → ayant, savoir → sachant*. *Ayant* + Partizip heißt „nachdem … hatte“: ***ayant achevé** ses préparatifs* (Kap. 10)."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "fr": "Le vaniteux recommença de saluer en soulevant son chapeau.",
+         "de": "Der Eitle grüßte wieder, wobei er seinen Hut lüftete. (Kap. 11)"
+        },
+        {
+         "fr": "avoua le buveur en baissant la tête",
+         "de": "gestand der Trinker und senkte den Kopf (Kap. 12)"
+        },
+        {
+         "fr": "ayant achevé ses préparatifs",
+         "de": "nachdem er seine Vorbereitungen beendet hatte (Kap. 10)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "**-ant** am Wortende = „-end“ im Deutschen (*rougissant* = errötend). Mit **en** davor: „indem/während“."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

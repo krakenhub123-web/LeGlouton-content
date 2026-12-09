@@ -1,5 +1,5 @@
 {
-  "contentVersion": 1,
+  "contentVersion": 3,
   "packs": [
     {
       "id": "buch-01",
@@ -18,6 +18,12 @@
       "file": "packs/buch-03.json",
       "version": 1,
       "sha256": "a5378d3c1dff09809dbae962f1d3c08e4c2469069697e5f02c25e276f8d3a49e"
+    },
+    {
+      "id": "grammatik",
+      "file": "packs/grammatik.json",
+      "version": 2,
+      "sha256": "7ed2b1e71c0732dec7dbefb672a24600cb93eecc173c1854e35bf0c1340c01e4"
     }
   ]
 }
