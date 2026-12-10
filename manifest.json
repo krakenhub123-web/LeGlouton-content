@@ -1,5 +1,5 @@
 {
-  "contentVersion": 3,
+  "contentVersion": 4,
   "packs": [
     {
       "id": "buch-01",
@@ -10,8 +10,8 @@
     {
       "id": "buch-02",
       "file": "packs/buch-02.json",
-      "version": 1,
-      "sha256": "0286f14f0a1bf065de3e657c4e4e188302c654f6e83dcb49761630caf05c9482"
+      "version": 2,
+      "sha256": "6f22b9aba661864bad7a5a70970df92939bfb883424408bece00b76a78a668f7"
     },
     {
       "id": "buch-03",
@@ -24,6 +24,12 @@
       "file": "packs/grammatik.json",
       "version": 2,
       "sha256": "7ed2b1e71c0732dec7dbefb672a24600cb93eecc173c1854e35bf0c1340c01e4"
+    },
+    {
+      "id": "grund-01",
+      "file": "packs/grund-01.json",
+      "version": 1,
+      "sha256": "bb8a8ddad96e9d6d2e13328d9306bae1a3002d136d9519c4589f173ed07517f8"
     }
   ]
 }

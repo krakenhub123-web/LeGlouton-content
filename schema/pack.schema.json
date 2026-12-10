@@ -269,6 +269,12 @@
      "maximum": 27,
      "description": "Kapitel von Le Petit Prince, in dem das Wort zum ersten Mal vorkommt"
     },
+    "rank": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 5000,
+     "description": "Grundwortschatz: Platz in der Häufigkeitsliste (statt chapter)"
+    },
     "forms": {
      "type": "array",
      "items": {
