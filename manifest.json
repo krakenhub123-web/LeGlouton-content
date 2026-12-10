@@ -1,5 +1,5 @@
 {
-  "contentVersion": 4,
+  "contentVersion": 5,
   "packs": [
     {
       "id": "buch-01",
@@ -30,6 +30,12 @@
       "file": "packs/grund-01.json",
       "version": 1,
       "sha256": "bb8a8ddad96e9d6d2e13328d9306bae1a3002d136d9519c4589f173ed07517f8"
+    },
+    {
+      "id": "grund-02",
+      "file": "packs/grund-02.json",
+      "version": 1,
+      "sha256": "a50e3d535f533fa0dc00943fa594378190e36bfb03041b7e59b9330caf732093"
     }
   ]
 }

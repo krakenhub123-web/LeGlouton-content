@@ -1,0 +1,8676 @@
+{
+ "id": "grund-02",
+ "title": "Grundwortschatz 2",
+ "description": "Häufige Wörter, die nicht im Buch vorkommen – Teil 2 von 8 (nach Häufigkeit).",
+ "lessons": [
+  {
+   "id": "l-0163",
+   "title": "Grundwortschatz 2 · Teil 1",
+   "type": "words",
+   "order": 1630,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0164",
+   "title": "Grundwortschatz 2 · Teil 2",
+   "type": "words",
+   "order": 1640,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0165",
+   "title": "Grundwortschatz 2 · Teil 3",
+   "type": "words",
+   "order": 1650,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0166",
+   "title": "Grundwortschatz 2 · Teil 4",
+   "type": "words",
+   "order": 1660,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0167",
+   "title": "Grundwortschatz 2 · Teil 5",
+   "type": "words",
+   "order": 1670,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0168",
+   "title": "Grundwortschatz 2 · Teil 6",
+   "type": "words",
+   "order": 1680,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0169",
+   "title": "Grundwortschatz 2 · Teil 7",
+   "type": "words",
+   "order": 1690,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0170",
+   "title": "Grundwortschatz 2 · Teil 8",
+   "type": "words",
+   "order": 1700,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0171",
+   "title": "Grundwortschatz 2 · Teil 9",
+   "type": "words",
+   "order": 1710,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0172",
+   "title": "Grundwortschatz 2 · Teil 10",
+   "type": "words",
+   "order": 1720,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0173",
+   "title": "Grundwortschatz 2 · Teil 11",
+   "type": "words",
+   "order": 1730,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0174",
+   "title": "Grundwortschatz 2 · Teil 12",
+   "type": "words",
+   "order": 1740,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0175",
+   "title": "Grundwortschatz 2 · Teil 13",
+   "type": "words",
+   "order": 1750,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0176",
+   "title": "Grundwortschatz 2 · Teil 14",
+   "type": "words",
+   "order": 1760,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0177",
+   "title": "Grundwortschatz 2 · Teil 15",
+   "type": "words",
+   "order": 1770,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0178",
+   "title": "Grundwortschatz 2 · Teil 16",
+   "type": "words",
+   "order": 1780,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0179",
+   "title": "Grundwortschatz 2 · Teil 17",
+   "type": "words",
+   "order": 1790,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0180",
+   "title": "Grundwortschatz 2 · Teil 18",
+   "type": "words",
+   "order": 1800,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0181",
+   "title": "Grundwortschatz 2 · Teil 19",
+   "type": "words",
+   "order": 1810,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0182",
+   "title": "Grundwortschatz 2 · Teil 20",
+   "type": "words",
+   "order": 1820,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0183",
+   "title": "Grundwortschatz 2 · Teil 21",
+   "type": "words",
+   "order": 1830,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0184",
+   "title": "Grundwortschatz 2 · Teil 22",
+   "type": "words",
+   "order": 1840,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0185",
+   "title": "Grundwortschatz 2 · Teil 23",
+   "type": "words",
+   "order": 1850,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0186",
+   "title": "Grundwortschatz 2 · Teil 24",
+   "type": "words",
+   "order": 1860,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0187",
+   "title": "Grundwortschatz 2 · Teil 25",
+   "type": "words",
+   "order": 1870,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0188",
+   "title": "Grundwortschatz 2 · Teil 26",
+   "type": "words",
+   "order": 1880,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0189",
+   "title": "Grundwortschatz 2 · Teil 27",
+   "type": "words",
+   "order": 1890,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0190",
+   "title": "Grundwortschatz 2 · Teil 28",
+   "type": "words",
+   "order": 1900,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0191",
+   "title": "Grundwortschatz 2 · Teil 29",
+   "type": "words",
+   "order": 1910,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0192",
+   "title": "Grundwortschatz 2 · Teil 30",
+   "type": "words",
+   "order": 1920,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0193",
+   "title": "Grundwortschatz 2 · Teil 31",
+   "type": "words",
+   "order": 1930,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0194",
+   "title": "Grundwortschatz 2 · Teil 32",
+   "type": "words",
+   "order": 1940,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0195",
+   "title": "Grundwortschatz 2 · Teil 33",
+   "type": "words",
+   "order": 1950,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0196",
+   "title": "Grundwortschatz 2 · Teil 34",
+   "type": "words",
+   "order": 1960,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0197",
+   "title": "Grundwortschatz 2 · Teil 35",
+   "type": "words",
+   "order": 1970,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0198",
+   "title": "Grundwortschatz 2 · Teil 36",
+   "type": "words",
+   "order": 1980,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0199",
+   "title": "Grundwortschatz 2 · Teil 37",
+   "type": "words",
+   "order": 1990,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0200",
+   "title": "Grundwortschatz 2 · Teil 38",
+   "type": "words",
+   "order": 2000,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0201",
+   "title": "Grundwortschatz 2 · Teil 39",
+   "type": "words",
+   "order": 2010,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0202",
+   "title": "Grundwortschatz 2 · Teil 40",
+   "type": "words",
+   "order": 2020,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0203",
+   "title": "Grundwortschatz 2 · Teil 41",
+   "type": "words",
+   "order": 2030,
+   "chapter": "Grundwortschatz"
+  }
+ ],
+ "words": [
+  {
+   "id": "w-1934",
+   "fr": "titre",
+   "de": "der Titel; die Überschrift",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "titres",
+   "examples": [
+    {
+     "fr": "Quel est le titre du livre ?",
+     "de": "Wie heißt das Buch?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1094,
+   "lesson": "l-0163"
+  },
+  {
+   "id": "w-1935",
+   "fr": "cellule",
+   "de": "die Zelle",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "cellules",
+   "examples": [
+    {
+     "fr": "Le prisonnier reste dans sa cellule.",
+     "de": "Der Gefangene bleibt in seiner Zelle."
+    }
+   ],
+   "phrases": [],
+   "rank": 1096,
+   "lesson": "l-0163"
+  },
+  {
+   "id": "w-1936",
+   "fr": "fortune",
+   "de": "das Vermögen; das Glück",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "fortunes",
+   "examples": [
+    {
+     "fr": "Il a fait fortune en Amérique.",
+     "de": "Er ist in Amerika reich geworden."
+    }
+   ],
+   "phrases": [],
+   "rank": 1098,
+   "lesson": "l-0163"
+  },
+  {
+   "id": "w-1937",
+   "fr": "divorce",
+   "de": "die Scheidung",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "divorces",
+   "examples": [
+    {
+     "fr": "Ses parents ont demandé le divorce.",
+     "de": "Seine Eltern haben die Scheidung eingereicht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1099,
+   "lesson": "l-0163"
+  },
+  {
+   "id": "w-1938",
+   "fr": "ours",
+   "de": "der Bär",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "ours",
+   "examples": [
+    {
+     "fr": "Un ours vit dans cette forêt.",
+     "de": "In diesem Wald lebt ein Bär."
+    }
+   ],
+   "phrases": [],
+   "rank": 1100,
+   "lesson": "l-0163"
+  },
+  {
+   "id": "w-1939",
+   "fr": "lunettes",
+   "de": "die Brille",
+   "pos": "noun",
+   "article": "les",
+   "gender": "f",
+   "plural": "lunettes",
+   "examples": [
+    {
+     "fr": "Où sont mes lunettes ?",
+     "de": "Wo ist meine Brille?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1101,
+   "lesson": "l-0163"
+  },
+  {
+   "id": "w-1940",
+   "fr": "exploser",
+   "de": "explodieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "La bouteille a explosé dans le congélateur.",
+     "de": "Die Flasche ist im Gefrierfach geplatzt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1102,
+   "lesson": "l-0163"
+  },
+  {
+   "id": "w-1941",
+   "fr": "évident",
+   "de": "offensichtlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est évident, il est amoureux.",
+     "de": "Es ist offensichtlich, er ist verliebt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1103,
+   "lesson": "l-0163"
+  },
+  {
+   "id": "w-1942",
+   "fr": "examen",
+   "de": "die Prüfung; die Untersuchung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "examens",
+   "examples": [
+    {
+     "fr": "Demain, j'ai un examen de maths.",
+     "de": "Morgen habe ich eine Matheprüfung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1104,
+   "lesson": "l-0163"
+  },
+  {
+   "id": "w-1943",
+   "fr": "tableau",
+   "de": "das Bild, das Gemälde; die Tafel; die Tabelle",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "tableaux",
+   "examples": [
+    {
+     "fr": "Ce tableau est au Louvre.",
+     "de": "Dieses Gemälde hängt im Louvre."
+    }
+   ],
+   "phrases": [],
+   "rank": 1106,
+   "lesson": "l-0163"
+  },
+  {
+   "id": "w-1944",
+   "fr": "plat",
+   "de": "das Gericht (Speise)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "plats",
+   "examples": [
+    {
+     "fr": "Quel est le plat du jour ?",
+     "de": "Was ist das Tagesgericht?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1107,
+   "lesson": "l-0163"
+  },
+  {
+   "id": "w-1945",
+   "fr": "survivre",
+   "de": "überleben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Personne n'a survécu à l'accident.",
+     "de": "Niemand hat den Unfall überlebt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1108,
+   "lesson": "l-0163"
+  },
+  {
+   "id": "w-1946",
+   "fr": "principal",
+   "de": "hauptsächlich, Haupt-",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est la rue principale du village.",
+     "de": "Das ist die Hauptstraße des Dorfes."
+    }
+   ],
+   "phrases": [],
+   "rank": 1110,
+   "lesson": "l-0164"
+  },
+  {
+   "id": "w-1947",
+   "fr": "violence",
+   "de": "die Gewalt",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "violences",
+   "examples": [
+    {
+     "fr": "Il est contre toute violence.",
+     "de": "Er ist gegen jede Gewalt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1112,
+   "lesson": "l-0164"
+  },
+  {
+   "id": "w-1948",
+   "fr": "amitié",
+   "de": "die Freundschaft",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "amitiés",
+   "examples": [
+    {
+     "fr": "Notre amitié dure depuis vingt ans.",
+     "de": "Unsere Freundschaft hält seit zwanzig Jahren."
+    }
+   ],
+   "phrases": [],
+   "rank": 1113,
+   "lesson": "l-0164"
+  },
+  {
+   "id": "w-1949",
+   "fr": "blessure",
+   "de": "die Verletzung, die Wunde",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "blessures",
+   "examples": [
+    {
+     "fr": "La blessure n'est pas grave.",
+     "de": "Die Verletzung ist nicht schlimm."
+    }
+   ],
+   "phrases": [],
+   "rank": 1114,
+   "lesson": "l-0164"
+  },
+  {
+   "id": "w-1950",
+   "fr": "distance",
+   "de": "die Entfernung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "distances",
+   "examples": [
+    {
+     "fr": "Quelle est la distance entre Paris et Lyon ?",
+     "de": "Wie weit ist es von Paris nach Lyon?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1115,
+   "lesson": "l-0164"
+  },
+  {
+   "id": "w-1951",
+   "fr": "démon",
+   "de": "der Dämon",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "démons",
+   "examples": [
+    {
+     "fr": "Il se bat contre ses démons.",
+     "de": "Er kämpft gegen seine Dämonen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1118,
+   "lesson": "l-0164"
+  },
+  {
+   "id": "w-1952",
+   "fr": "puissance",
+   "de": "die Macht; die Leistung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "puissances",
+   "examples": [
+    {
+     "fr": "La puissance du moteur est impressionnante.",
+     "de": "Die Leistung des Motors ist beeindruckend."
+    }
+   ],
+   "phrases": [],
+   "rank": 1119,
+   "lesson": "l-0164"
+  },
+  {
+   "id": "w-1953",
+   "fr": "ambulance",
+   "de": "der Krankenwagen",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "ambulances",
+   "examples": [
+    {
+     "fr": "Appelez une ambulance !",
+     "de": "Rufen Sie einen Krankenwagen!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1120,
+   "lesson": "l-0164"
+  },
+  {
+   "id": "w-1954",
+   "fr": "romantique",
+   "de": "romantisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ils ont passé un week-end romantique.",
+     "de": "Sie haben ein romantisches Wochenende verbracht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1122,
+   "lesson": "l-0164"
+  },
+  {
+   "id": "w-1955",
+   "fr": "responsabilité",
+   "de": "die Verantwortung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "responsabilités",
+   "examples": [
+    {
+     "fr": "C'est ma responsabilité.",
+     "de": "Das ist meine Verantwortung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1123,
+   "lesson": "l-0164"
+  },
+  {
+   "id": "w-1956",
+   "fr": "crédit",
+   "de": "der Kredit; das Guthaben",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "crédits",
+   "examples": [
+    {
+     "fr": "Ils ont pris un crédit pour la maison.",
+     "de": "Sie haben einen Kredit für das Haus aufgenommen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1124,
+   "lesson": "l-0164"
+  },
+  {
+   "id": "w-1957",
+   "fr": "concert",
+   "de": "das Konzert",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "concerts",
+   "examples": [
+    {
+     "fr": "Le concert commence à neuf heures.",
+     "de": "Das Konzert beginnt um neun Uhr."
+    }
+   ],
+   "phrases": [],
+   "rank": 1126,
+   "lesson": "l-0164"
+  },
+  {
+   "id": "w-1958",
+   "fr": "gare",
+   "de": "der Bahnhof",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "gares",
+   "examples": [
+    {
+     "fr": "Le train arrive à la gare à midi.",
+     "de": "Der Zug kommt mittags am Bahnhof an."
+    }
+   ],
+   "phrases": [],
+   "rank": 1128,
+   "lesson": "l-0165"
+  },
+  {
+   "id": "w-1959",
+   "fr": "permission",
+   "de": "die Erlaubnis",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "permissions",
+   "examples": [
+    {
+     "fr": "Tu as la permission de sortir ?",
+     "de": "Darfst du ausgehen?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1130,
+   "lesson": "l-0165"
+  },
+  {
+   "id": "w-1960",
+   "fr": "dessous",
+   "de": "darunter, unten",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le chat dort dessous.",
+     "de": "Die Katze schläft darunter."
+    }
+   ],
+   "phrases": [],
+   "rank": 1131,
+   "lesson": "l-0165"
+  },
+  {
+   "id": "w-1961",
+   "fr": "explosion",
+   "de": "die Explosion",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "explosions",
+   "examples": [
+    {
+     "fr": "On a entendu une forte explosion.",
+     "de": "Man hat eine laute Explosion gehört."
+    }
+   ],
+   "phrases": [],
+   "rank": 1132,
+   "lesson": "l-0165"
+  },
+  {
+   "id": "w-1962",
+   "fr": "annonce",
+   "de": "die Anzeige; die Durchsage",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "annonces",
+   "examples": [
+    {
+     "fr": "J'ai lu l'annonce dans le journal.",
+     "de": "Ich habe die Anzeige in der Zeitung gelesen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1133,
+   "lesson": "l-0165"
+  },
+  {
+   "id": "w-1963",
+   "fr": "secrétaire",
+   "de": "der Sekretär, die Sekretärin",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "secrétaires",
+   "examples": [
+    {
+     "fr": "Le secrétaire prend les messages.",
+     "de": "Der Sekretär nimmt die Nachrichten entgegen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1134,
+   "lesson": "l-0165"
+  },
+  {
+   "id": "w-1964",
+   "fr": "attaquer",
+   "de": "angreifen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le chien a attaqué le facteur.",
+     "de": "Der Hund hat den Briefträger angegriffen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1136,
+   "lesson": "l-0165"
+  },
+  {
+   "id": "w-1965",
+   "fr": "cabinet",
+   "de": "die Praxis (Arzt, Anwalt); das Kabinett",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "cabinets",
+   "examples": [
+    {
+     "fr": "Le cabinet du dentiste est au premier étage.",
+     "de": "Die Zahnarztpraxis ist im ersten Stock."
+    }
+   ],
+   "phrases": [],
+   "rank": 1137,
+   "lesson": "l-0165"
+  },
+  {
+   "id": "w-1966",
+   "fr": "usine",
+   "de": "die Fabrik",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "usines",
+   "examples": [
+    {
+     "fr": "Mon père travaille à l'usine.",
+     "de": "Mein Vater arbeitet in der Fabrik."
+    }
+   ],
+   "phrases": [],
+   "rank": 1138,
+   "lesson": "l-0165"
+  },
+  {
+   "id": "w-1967",
+   "fr": "vache",
+   "de": "die Kuh",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "vaches",
+   "examples": [
+    {
+     "fr": "Les vaches sont dans le pré.",
+     "de": "Die Kühe sind auf der Weide."
+    }
+   ],
+   "phrases": [],
+   "rank": 1140,
+   "lesson": "l-0165"
+  },
+  {
+   "id": "w-1968",
+   "fr": "prudent",
+   "de": "vorsichtig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Sois prudent sur la route !",
+     "de": "Sei vorsichtig auf der Straße!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1141,
+   "lesson": "l-0165"
+  },
+  {
+   "id": "w-1969",
+   "fr": "épée",
+   "de": "das Schwert",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "épées",
+   "examples": [
+    {
+     "fr": "Le chevalier sort son épée.",
+     "de": "Der Ritter zieht sein Schwert."
+    }
+   ],
+   "phrases": [],
+   "rank": 1142,
+   "lesson": "l-0165"
+  },
+  {
+   "id": "w-1970",
+   "fr": "station",
+   "de": "die Station; die Haltestelle",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "stations",
+   "examples": [
+    {
+     "fr": "Je descends à la prochaine station.",
+     "de": "Ich steige an der nächsten Station aus."
+    }
+   ],
+   "phrases": [],
+   "rank": 1143,
+   "lesson": "l-0166"
+  },
+  {
+   "id": "w-1971",
+   "fr": "logique",
+   "de": "die Logik",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "logiques",
+   "examples": [
+    {
+     "fr": "Je ne comprends pas sa logique.",
+     "de": "Ich verstehe seine Logik nicht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1144,
+   "lesson": "l-0166"
+  },
+  {
+   "id": "w-1972",
+   "fr": "rentrée",
+   "de": "der Schulbeginn (nach den Ferien); die Rückkehr",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "rentrées",
+   "examples": [
+    {
+     "fr": "La rentrée est le premier septembre.",
+     "de": "Die Schule fängt am ersten September an."
+    }
+   ],
+   "phrases": [],
+   "rank": 1146,
+   "lesson": "l-0166"
+  },
+  {
+   "id": "w-1973",
+   "fr": "liquide",
+   "de": "die Flüssigkeit; das Bargeld (en liquide)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "liquides",
+   "examples": [
+    {
+     "fr": "Je peux payer en liquide ?",
+     "de": "Kann ich bar bezahlen?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1147,
+   "lesson": "l-0166"
+  },
+  {
+   "id": "w-1974",
+   "fr": "libérer",
+   "de": "befreien; freilassen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ils ont libéré les otages.",
+     "de": "Sie haben die Geiseln freigelassen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1148,
+   "lesson": "l-0166"
+  },
+  {
+   "id": "w-1975",
+   "fr": "mesure",
+   "de": "das Maß; die Maßnahme",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "mesures",
+   "examples": [
+    {
+     "fr": "Le gouvernement prend des mesures.",
+     "de": "Die Regierung ergreift Maßnahmen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1149,
+   "lesson": "l-0166"
+  },
+  {
+   "id": "w-1976",
+   "fr": "drogue",
+   "de": "die Droge",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "drogues",
+   "examples": [
+    {
+     "fr": "La drogue détruit sa vie.",
+     "de": "Die Droge zerstört sein Leben."
+    }
+   ],
+   "phrases": [],
+   "rank": 1151,
+   "lesson": "l-0166"
+  },
+  {
+   "id": "w-1977",
+   "fr": "garage",
+   "de": "die Garage; die Werkstatt",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "garages",
+   "examples": [
+    {
+     "fr": "La voiture est au garage.",
+     "de": "Das Auto ist in der Werkstatt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1152,
+   "lesson": "l-0166"
+  },
+  {
+   "id": "w-1978",
+   "fr": "vision",
+   "de": "die Sicht; die Vision",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "visions",
+   "examples": [
+    {
+     "fr": "Il a une vision claire de l'avenir.",
+     "de": "Er hat eine klare Vorstellung von der Zukunft."
+    }
+   ],
+   "phrases": [],
+   "rank": 1155,
+   "lesson": "l-0166"
+  },
+  {
+   "id": "w-1979",
+   "fr": "château",
+   "de": "das Schloss, die Burg",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "châteaux",
+   "examples": [
+    {
+     "fr": "Nous visitons un château de la Loire.",
+     "de": "Wir besichtigen ein Loire-Schloss."
+    }
+   ],
+   "phrases": [],
+   "rank": 1156,
+   "lesson": "l-0166"
+  },
+  {
+   "id": "w-1980",
+   "fr": "physique",
+   "de": "körperlich, physisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ce travail est très physique.",
+     "de": "Diese Arbeit ist körperlich sehr anstrengend."
+    }
+   ],
+   "phrases": [],
+   "rank": 1157,
+   "lesson": "l-0166"
+  },
+  {
+   "id": "w-1981",
+   "fr": "alerte",
+   "de": "der Alarm, die Warnung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "alertes",
+   "examples": [
+    {
+     "fr": "La météo a lancé une alerte orange.",
+     "de": "Der Wetterdienst hat eine Unwetterwarnung herausgegeben."
+    }
+   ],
+   "phrases": [],
+   "rank": 1158,
+   "lesson": "l-0166"
+  },
+  {
+   "id": "w-1982",
+   "fr": "fer",
+   "de": "das Eisen; das Bügeleisen (fer à repasser)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "fers",
+   "examples": [
+    {
+     "fr": "La porte est en fer.",
+     "de": "Die Tür ist aus Eisen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1160,
+   "lesson": "l-0167"
+  },
+  {
+   "id": "w-1983",
+   "fr": "version",
+   "de": "die Fassung, die Version",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "versions",
+   "examples": [
+    {
+     "fr": "Je préfère le film en version originale.",
+     "de": "Ich sehe den Film lieber in Originalfassung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1161,
+   "lesson": "l-0167"
+  },
+  {
+   "id": "w-1984",
+   "fr": "lac",
+   "de": "der See",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "lacs",
+   "examples": [
+    {
+     "fr": "Nous nous baignons dans le lac.",
+     "de": "Wir baden im See."
+    }
+   ],
+   "phrases": [],
+   "rank": 1162,
+   "lesson": "l-0167"
+  },
+  {
+   "id": "w-1985",
+   "fr": "réellement",
+   "de": "wirklich, tatsächlich",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Tu crois réellement à cette histoire ?",
+     "de": "Glaubst du diese Geschichte wirklich?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1163,
+   "lesson": "l-0167"
+  },
+  {
+   "id": "w-1986",
+   "fr": "artiste",
+   "de": "der Künstler, die Künstlerin",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "artistes",
+   "examples": [
+    {
+     "fr": "Cet artiste peint des paysages.",
+     "de": "Dieser Künstler malt Landschaften."
+    }
+   ],
+   "phrases": [],
+   "rank": 1164,
+   "lesson": "l-0167"
+  },
+  {
+   "id": "w-1987",
+   "fr": "côte",
+   "de": "die Küste; die Rippe; der Hang",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "côtes",
+   "examples": [
+    {
+     "fr": "Nous passons nos vacances sur la côte.",
+     "de": "Wir verbringen unseren Urlaub an der Küste."
+    }
+   ],
+   "phrases": [],
+   "rank": 1165,
+   "lesson": "l-0167"
+  },
+  {
+   "id": "w-1988",
+   "fr": "quiconque",
+   "de": "wer auch immer, jeder (der)",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Quiconque a vu l'accident doit appeler la police.",
+     "de": "Wer den Unfall gesehen hat, soll die Polizei rufen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1166,
+   "lesson": "l-0167"
+  },
+  {
+   "id": "w-1989",
+   "fr": "délicieux",
+   "de": "köstlich, lecker",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ce gâteau est délicieux !",
+     "de": "Dieser Kuchen ist köstlich!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1167,
+   "lesson": "l-0167"
+  },
+  {
+   "id": "w-1990",
+   "fr": "chaleur",
+   "de": "die Hitze, die Wärme",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "chaleurs",
+   "examples": [
+    {
+     "fr": "Je ne supporte pas la chaleur.",
+     "de": "Ich vertrage die Hitze nicht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1168,
+   "lesson": "l-0167"
+  },
+  {
+   "id": "w-1991",
+   "fr": "essence",
+   "de": "das Benzin; das Wesentliche",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "essences",
+   "examples": [
+    {
+     "fr": "Il faut mettre de l'essence.",
+     "de": "Wir müssen tanken."
+    }
+   ],
+   "phrases": [],
+   "rank": 1169,
+   "lesson": "l-0167"
+  },
+  {
+   "id": "w-1992",
+   "fr": "soutien",
+   "de": "die Unterstützung",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "soutiens",
+   "examples": [
+    {
+     "fr": "Merci pour ton soutien.",
+     "de": "Danke für deine Unterstützung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1170,
+   "lesson": "l-0167"
+  },
+  {
+   "id": "w-1993",
+   "fr": "particulier",
+   "de": "besonders; privat; eigen",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il n'y a rien de particulier.",
+     "de": "Es gibt nichts Besonderes."
+    }
+   ],
+   "phrases": [],
+   "rank": 1171,
+   "lesson": "l-0167"
+  },
+  {
+   "id": "w-1994",
+   "fr": "virus",
+   "de": "das Virus",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "virus",
+   "examples": [
+    {
+     "fr": "Mon ordinateur a un virus.",
+     "de": "Mein Computer hat einen Virus."
+    }
+   ],
+   "phrases": [],
+   "rank": 1174,
+   "lesson": "l-0168"
+  },
+  {
+   "id": "w-1995",
+   "fr": "menteur",
+   "de": "der Lügner",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "menteurs",
+   "examples": [
+    {
+     "fr": "Tu es un menteur !",
+     "de": "Du bist ein Lügner!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1176,
+   "lesson": "l-0168"
+  },
+  {
+   "id": "w-1996",
+   "fr": "sombre",
+   "de": "dunkel, düster",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "La pièce est très sombre.",
+     "de": "Das Zimmer ist sehr dunkel."
+    }
+   ],
+   "phrases": [],
+   "rank": 1177,
+   "lesson": "l-0168"
+  },
+  {
+   "id": "w-1997",
+   "fr": "bosser",
+   "de": "arbeiten, schuften (ugs.)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je bosse tout le week-end.",
+     "de": "Ich arbeite das ganze Wochenende."
+    }
+   ],
+   "phrases": [],
+   "rank": 1178,
+   "lesson": "l-0168"
+  },
+  {
+   "id": "w-1998",
+   "fr": "construire",
+   "de": "bauen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ils construisent une nouvelle école.",
+     "de": "Sie bauen eine neue Schule."
+    }
+   ],
+   "phrases": [],
+   "rank": 1182,
+   "lesson": "l-0168"
+  },
+  {
+   "id": "w-1999",
+   "fr": "coach",
+   "de": "der Trainer, der Coach",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "coachs",
+   "examples": [
+    {
+     "fr": "Le coach parle aux joueurs.",
+     "de": "Der Trainer spricht mit den Spielern."
+    }
+   ],
+   "phrases": [],
+   "rank": 1183,
+   "lesson": "l-0168"
+  },
+  {
+   "id": "w-2000",
+   "fr": "agence",
+   "de": "die Agentur; die Filiale",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "agences",
+   "examples": [
+    {
+     "fr": "Elle travaille dans une agence de voyages.",
+     "de": "Sie arbeitet in einem Reisebüro."
+    }
+   ],
+   "phrases": [],
+   "rank": 1184,
+   "lesson": "l-0168"
+  },
+  {
+   "id": "w-2001",
+   "fr": "criminel",
+   "de": "der Verbrecher",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "criminels",
+   "examples": [
+    {
+     "fr": "Le criminel a été arrêté.",
+     "de": "Der Verbrecher wurde festgenommen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1185,
+   "lesson": "l-0168"
+  },
+  {
+   "id": "w-2002",
+   "fr": "chèque",
+   "de": "der Scheck",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "chèques",
+   "examples": [
+    {
+     "fr": "Je peux payer par chèque ?",
+     "de": "Kann ich mit Scheck bezahlen?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1186,
+   "lesson": "l-0168"
+  },
+  {
+   "id": "w-2003",
+   "fr": "comportement",
+   "de": "das Verhalten",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "comportements",
+   "examples": [
+    {
+     "fr": "Son comportement est bizarre.",
+     "de": "Sein Verhalten ist seltsam."
+    }
+   ],
+   "phrases": [],
+   "rank": 1187,
+   "lesson": "l-0168"
+  },
+  {
+   "id": "w-2004",
+   "fr": "période",
+   "de": "der Zeitraum, die Zeit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "périodes",
+   "examples": [
+    {
+     "fr": "C'est une période difficile pour lui.",
+     "de": "Das ist eine schwierige Zeit für ihn."
+    }
+   ],
+   "phrases": [],
+   "rank": 1188,
+   "lesson": "l-0168"
+  },
+  {
+   "id": "w-2005",
+   "fr": "compliment",
+   "de": "das Kompliment",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "compliments",
+   "examples": [
+    {
+     "fr": "Merci pour le compliment !",
+     "de": "Danke für das Kompliment!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1191,
+   "lesson": "l-0168"
+  },
+  {
+   "id": "w-2006",
+   "fr": "fumer",
+   "de": "rauchen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il est interdit de fumer ici.",
+     "de": "Hier ist Rauchen verboten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1193,
+   "lesson": "l-0169"
+  },
+  {
+   "id": "w-2007",
+   "fr": "horloge",
+   "de": "die Uhr (Wand-, Turmuhr)",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "horloges",
+   "examples": [
+    {
+     "fr": "L'horloge de la gare indique midi.",
+     "de": "Die Bahnhofsuhr zeigt zwölf Uhr."
+    }
+   ],
+   "phrases": [],
+   "rank": 1194,
+   "lesson": "l-0169"
+  },
+  {
+   "id": "w-2008",
+   "fr": "maintenir",
+   "de": "aufrechterhalten, beibehalten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il faut maintenir la température.",
+     "de": "Man muss die Temperatur halten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1195,
+   "lesson": "l-0169"
+  },
+  {
+   "id": "w-2009",
+   "fr": "inviter",
+   "de": "einladen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je t'invite au restaurant.",
+     "de": "Ich lade dich ins Restaurant ein."
+    }
+   ],
+   "phrases": [],
+   "rank": 1196,
+   "lesson": "l-0169"
+  },
+  {
+   "id": "w-2010",
+   "fr": "rock",
+   "de": "der Rock (Musik)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "rocks",
+   "examples": [
+    {
+     "fr": "Il écoute du rock toute la journée.",
+     "de": "Er hört den ganzen Tag Rock."
+    }
+   ],
+   "phrases": [],
+   "rank": 1198,
+   "lesson": "l-0169"
+  },
+  {
+   "id": "w-2011",
+   "fr": "fromage",
+   "de": "der Käse",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "fromages",
+   "examples": [
+    {
+     "fr": "La France a beaucoup de fromages.",
+     "de": "Frankreich hat viele Käsesorten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1199,
+   "lesson": "l-0169"
+  },
+  {
+   "id": "w-2012",
+   "fr": "adulte",
+   "de": "der Erwachsene",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "adultes",
+   "examples": [
+    {
+     "fr": "Ce film est pour les adultes.",
+     "de": "Dieser Film ist für Erwachsene."
+    }
+   ],
+   "phrases": [],
+   "rank": 1200,
+   "lesson": "l-0169"
+  },
+  {
+   "id": "w-2013",
+   "fr": "piscine",
+   "de": "das Schwimmbad",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "piscines",
+   "examples": [
+    {
+     "fr": "On va à la piscine cet après-midi.",
+     "de": "Wir gehen heute Nachmittag ins Schwimmbad."
+    }
+   ],
+   "phrases": [],
+   "rank": 1201,
+   "lesson": "l-0169"
+  },
+  {
+   "id": "w-2014",
+   "fr": "vive",
+   "de": "es lebe …, hoch lebe …",
+   "pos": "interj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Vive les vacances !",
+     "de": "Es leben die Ferien!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1202,
+   "lesson": "l-0169"
+  },
+  {
+   "id": "w-2015",
+   "fr": "billet",
+   "de": "die Fahrkarte, die Eintrittskarte; der Geldschein",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "billets",
+   "examples": [
+    {
+     "fr": "J'ai acheté deux billets pour le concert.",
+     "de": "Ich habe zwei Karten für das Konzert gekauft."
+    }
+   ],
+   "phrases": [],
+   "rank": 1203,
+   "lesson": "l-0169"
+  },
+  {
+   "id": "w-2016",
+   "fr": "chair",
+   "de": "das Fleisch (Körper)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "chairs",
+   "examples": [
+    {
+     "fr": "Il est là, en chair et en os.",
+     "de": "Er ist da, leibhaftig."
+    }
+   ],
+   "phrases": [],
+   "rank": 1205,
+   "lesson": "l-0169"
+  },
+  {
+   "id": "w-2017",
+   "fr": "résultat",
+   "de": "das Ergebnis",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "résultats",
+   "examples": [
+    {
+     "fr": "Les résultats arrivent demain.",
+     "de": "Die Ergebnisse kommen morgen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1206,
+   "lesson": "l-0169"
+  },
+  {
+   "id": "w-2018",
+   "fr": "concours",
+   "de": "der Wettbewerb",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "concours",
+   "examples": [
+    {
+     "fr": "Elle a gagné le concours de chant.",
+     "de": "Sie hat den Gesangswettbewerb gewonnen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1209,
+   "lesson": "l-0170"
+  },
+  {
+   "id": "w-2019",
+   "fr": "concernant",
+   "de": "bezüglich, betreffend",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "fr": "J'ai une question concernant la facture.",
+     "de": "Ich habe eine Frage zur Rechnung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1210,
+   "lesson": "l-0170"
+  },
+  {
+   "id": "w-2020",
+   "fr": "sorcière",
+   "de": "die Hexe",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "sorcières",
+   "examples": [
+    {
+     "fr": "La sorcière vit dans la forêt.",
+     "de": "Die Hexe lebt im Wald."
+    }
+   ],
+   "phrases": [],
+   "rank": 1211,
+   "lesson": "l-0170"
+  },
+  {
+   "id": "w-2021",
+   "fr": "crâne",
+   "de": "der Schädel",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "crânes",
+   "examples": [
+    {
+     "fr": "Il s'est cogné le crâne.",
+     "de": "Er hat sich den Kopf gestoßen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1212,
+   "lesson": "l-0170"
+  },
+  {
+   "id": "w-2022",
+   "fr": "élevé",
+   "de": "hoch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Les prix sont très élevés.",
+     "de": "Die Preise sind sehr hoch."
+    }
+   ],
+   "phrases": [],
+   "rank": 1213,
+   "lesson": "l-0170"
+  },
+  {
+   "id": "w-2023",
+   "fr": "attente",
+   "de": "das Warten; die Erwartung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "attentes",
+   "examples": [
+    {
+     "fr": "La salle d'attente est pleine.",
+     "de": "Das Wartezimmer ist voll."
+    }
+   ],
+   "phrases": [],
+   "rank": 1214,
+   "lesson": "l-0170"
+  },
+  {
+   "id": "w-2024",
+   "fr": "gardien",
+   "de": "der Wächter; der Torwart",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "gardiens",
+   "examples": [
+    {
+     "fr": "Le gardien a arrêté le ballon.",
+     "de": "Der Torwart hat den Ball gehalten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1215,
+   "lesson": "l-0170"
+  },
+  {
+   "id": "w-2025",
+   "fr": "laver",
+   "de": "waschen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Lave-toi les mains avant de manger.",
+     "de": "Wasch dir vor dem Essen die Hände."
+    }
+   ],
+   "phrases": [],
+   "rank": 1216,
+   "lesson": "l-0170"
+  },
+  {
+   "id": "w-2026",
+   "fr": "gouverneur",
+   "de": "der Gouverneur",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "gouverneurs",
+   "examples": [
+    {
+     "fr": "Le gouverneur visite la région.",
+     "de": "Der Gouverneur besucht die Region."
+    }
+   ],
+   "phrases": [],
+   "rank": 1217,
+   "lesson": "l-0170"
+  },
+  {
+   "id": "w-2027",
+   "fr": "jaloux",
+   "de": "eifersüchtig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il est jaloux de son frère.",
+     "de": "Er ist eifersüchtig auf seinen Bruder."
+    }
+   ],
+   "phrases": [],
+   "rank": 1218,
+   "lesson": "l-0170"
+  },
+  {
+   "id": "w-2028",
+   "fr": "enfance",
+   "de": "die Kindheit",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "enfances",
+   "examples": [
+    {
+     "fr": "Elle a passé son enfance à la campagne.",
+     "de": "Sie hat ihre Kindheit auf dem Land verbracht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1219,
+   "lesson": "l-0170"
+  },
+  {
+   "id": "w-2029",
+   "fr": "chouette",
+   "de": "toll, schön (ugs.); die Eule (la chouette)",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est chouette, ton vélo !",
+     "de": "Dein Fahrrad ist toll!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1222,
+   "lesson": "l-0170"
+  },
+  {
+   "id": "w-2030",
+   "fr": "sénateur",
+   "de": "der Senator",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "sénateurs",
+   "examples": [
+    {
+     "fr": "Le sénateur a voté contre la loi.",
+     "de": "Der Senator hat gegen das Gesetz gestimmt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1223,
+   "lesson": "l-0171"
+  },
+  {
+   "id": "w-2031",
+   "fr": "vote",
+   "de": "die Abstimmung",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "votes",
+   "examples": [
+    {
+     "fr": "Le vote a lieu dimanche.",
+     "de": "Die Abstimmung findet am Sonntag statt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1225,
+   "lesson": "l-0171"
+  },
+  {
+   "id": "w-2032",
+   "fr": "gaffe",
+   "de": "der Fauxpas, der Schnitzer (ugs.)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "gaffes",
+   "examples": [
+    {
+     "fr": "J'ai fait une gaffe.",
+     "de": "Ich habe ins Fettnäpfchen getreten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1228,
+   "lesson": "l-0171"
+  },
+  {
+   "id": "w-2033",
+   "fr": "poitrine",
+   "de": "die Brust",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "poitrines",
+   "examples": [
+    {
+     "fr": "Il a une douleur dans la poitrine.",
+     "de": "Er hat Schmerzen in der Brust."
+    }
+   ],
+   "phrases": [],
+   "rank": 1229,
+   "lesson": "l-0171"
+  },
+  {
+   "id": "w-2034",
+   "fr": "magique",
+   "de": "magisch, Zauber-",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le magicien a une baguette magique.",
+     "de": "Der Zauberer hat einen Zauberstab."
+    }
+   ],
+   "phrases": [],
+   "rank": 1230,
+   "lesson": "l-0171"
+  },
+  {
+   "id": "w-2035",
+   "fr": "inquiet",
+   "de": "besorgt, beunruhigt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ne sois pas inquiet, tout va bien.",
+     "de": "Mach dir keine Sorgen, alles ist gut."
+    }
+   ],
+   "phrases": [],
+   "rank": 1231,
+   "lesson": "l-0171"
+  },
+  {
+   "id": "w-2036",
+   "fr": "sucre",
+   "de": "der Zucker",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "sucres",
+   "examples": [
+    {
+     "fr": "Tu prends du sucre dans ton café ?",
+     "de": "Nimmst du Zucker in den Kaffee?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1232,
+   "lesson": "l-0171"
+  },
+  {
+   "id": "w-2037",
+   "fr": "siècle",
+   "de": "das Jahrhundert",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "siècles",
+   "examples": [
+    {
+     "fr": "Cette église date du douzième siècle.",
+     "de": "Diese Kirche stammt aus dem zwölften Jahrhundert."
+    }
+   ],
+   "phrases": [],
+   "rank": 1233,
+   "lesson": "l-0171"
+  },
+  {
+   "id": "w-2038",
+   "fr": "prison",
+   "de": "das Gefängnis",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "prisons",
+   "examples": [
+    {
+     "fr": "Il a passé deux ans en prison.",
+     "de": "Er hat zwei Jahre im Gefängnis verbracht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1235,
+   "lesson": "l-0171"
+  },
+  {
+   "id": "w-2039",
+   "fr": "forcément",
+   "de": "zwangsläufig, unbedingt",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ce n'est pas forcément vrai.",
+     "de": "Das stimmt nicht unbedingt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1238,
+   "lesson": "l-0171"
+  },
+  {
+   "id": "w-2040",
+   "fr": "département",
+   "de": "das Departement; die Abteilung",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "départements",
+   "examples": [
+    {
+     "fr": "La Savoie est un département français.",
+     "de": "Savoyen ist ein französisches Departement."
+    }
+   ],
+   "phrases": [],
+   "rank": 1240,
+   "lesson": "l-0171"
+  },
+  {
+   "id": "w-2041",
+   "fr": "cloche",
+   "de": "die Glocke",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "cloches",
+   "examples": [
+    {
+     "fr": "Les cloches sonnent à midi.",
+     "de": "Die Glocken läuten um zwölf."
+    }
+   ],
+   "phrases": [],
+   "rank": 1241,
+   "lesson": "l-0171"
+  },
+  {
+   "id": "w-2042",
+   "fr": "joueur",
+   "de": "der Spieler",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "joueurs",
+   "examples": [
+    {
+     "fr": "C'est le meilleur joueur de l'équipe.",
+     "de": "Er ist der beste Spieler der Mannschaft."
+    }
+   ],
+   "phrases": [],
+   "rank": 1243,
+   "lesson": "l-0172"
+  },
+  {
+   "id": "w-2043",
+   "fr": "peinture",
+   "de": "die Malerei; die Farbe (Anstrich)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "peintures",
+   "examples": [
+    {
+     "fr": "Attention, peinture fraîche !",
+     "de": "Vorsicht, frisch gestrichen!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1244,
+   "lesson": "l-0172"
+  },
+  {
+   "id": "w-2044",
+   "fr": "pizza",
+   "de": "die Pizza",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "pizzas",
+   "examples": [
+    {
+     "fr": "On commande une pizza ?",
+     "de": "Bestellen wir eine Pizza?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1246,
+   "lesson": "l-0172"
+  },
+  {
+   "id": "w-2045",
+   "fr": "tenue",
+   "de": "die Kleidung, das Outfit; die Haltung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "tenues",
+   "examples": [
+    {
+     "fr": "Il porte une tenue de sport.",
+     "de": "Er trägt Sportkleidung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1247,
+   "lesson": "l-0172"
+  },
+  {
+   "id": "w-2046",
+   "fr": "marine",
+   "de": "die Marine",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "marines",
+   "examples": [
+    {
+     "fr": "Son frère est dans la marine.",
+     "de": "Sein Bruder ist bei der Marine."
+    }
+   ],
+   "phrases": [],
+   "rank": 1248,
+   "lesson": "l-0172"
+  },
+  {
+   "id": "w-2047",
+   "fr": "barre",
+   "de": "die Stange; der Riegel",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "barres",
+   "examples": [
+    {
+     "fr": "Une barre de chocolat, s'il vous plaît.",
+     "de": "Einen Schokoriegel, bitte."
+    }
+   ],
+   "phrases": [],
+   "rank": 1250,
+   "lesson": "l-0172"
+  },
+  {
+   "id": "w-2048",
+   "fr": "plainte",
+   "de": "die Beschwerde; die Anzeige (porter plainte)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "plaintes",
+   "examples": [
+    {
+     "fr": "Elle a porté plainte contre lui.",
+     "de": "Sie hat Anzeige gegen ihn erstattet."
+    }
+   ],
+   "phrases": [],
+   "rank": 1251,
+   "lesson": "l-0172"
+  },
+  {
+   "id": "w-2049",
+   "fr": "soupe",
+   "de": "die Suppe",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "soupes",
+   "examples": [
+    {
+     "fr": "La soupe est trop chaude.",
+     "de": "Die Suppe ist zu heiß."
+    }
+   ],
+   "phrases": [],
+   "rank": 1252,
+   "lesson": "l-0172"
+  },
+  {
+   "id": "w-2050",
+   "fr": "studio",
+   "de": "das Studio; die Einzimmerwohnung",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "studios",
+   "examples": [
+    {
+     "fr": "Il habite dans un petit studio.",
+     "de": "Er wohnt in einer kleinen Einzimmerwohnung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1253,
+   "lesson": "l-0172"
+  },
+  {
+   "id": "w-2051",
+   "fr": "crème",
+   "de": "die Sahne; die Creme",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "crèmes",
+   "examples": [
+    {
+     "fr": "Une glace avec de la crème, s'il vous plaît.",
+     "de": "Ein Eis mit Sahne, bitte."
+    }
+   ],
+   "phrases": [],
+   "rank": 1255,
+   "lesson": "l-0172"
+  },
+  {
+   "id": "w-2052",
+   "fr": "foyer",
+   "de": "der Haushalt, das Zuhause; das Heim",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "foyers",
+   "examples": [
+    {
+     "fr": "Chaque foyer reçoit une lettre.",
+     "de": "Jeder Haushalt bekommt einen Brief."
+    }
+   ],
+   "phrases": [],
+   "rank": 1256,
+   "lesson": "l-0172"
+  },
+  {
+   "id": "w-2053",
+   "fr": "somme",
+   "de": "die Summe, der Betrag",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "sommes",
+   "examples": [
+    {
+     "fr": "C'est une grosse somme d'argent.",
+     "de": "Das ist eine große Geldsumme."
+    }
+   ],
+   "phrases": [],
+   "rank": 1257,
+   "lesson": "l-0172"
+  },
+  {
+   "id": "w-2054",
+   "fr": "incendie",
+   "de": "der Brand",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "incendies",
+   "examples": [
+    {
+     "fr": "L'incendie a détruit la forêt.",
+     "de": "Der Brand hat den Wald zerstört."
+    }
+   ],
+   "phrases": [],
+   "rank": 1259,
+   "lesson": "l-0173"
+  },
+  {
+   "id": "w-2055",
+   "fr": "journaliste",
+   "de": "der Journalist, die Journalistin",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "journalistes",
+   "examples": [
+    {
+     "fr": "Le journaliste pose beaucoup de questions.",
+     "de": "Der Journalist stellt viele Fragen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1260,
+   "lesson": "l-0173"
+  },
+  {
+   "id": "w-2056",
+   "fr": "cauchemar",
+   "de": "der Albtraum",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "cauchemars",
+   "examples": [
+    {
+     "fr": "J'ai fait un cauchemar cette nuit.",
+     "de": "Ich hatte heute Nacht einen Albtraum."
+    }
+   ],
+   "phrases": [],
+   "rank": 1263,
+   "lesson": "l-0173"
+  },
+  {
+   "id": "w-2057",
+   "fr": "uniforme",
+   "de": "die Uniform",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "uniformes",
+   "examples": [
+    {
+     "fr": "Les élèves portent un uniforme.",
+     "de": "Die Schüler tragen eine Uniform."
+    }
+   ],
+   "phrases": [],
+   "rank": 1264,
+   "lesson": "l-0173"
+  },
+  {
+   "id": "w-2058",
+   "fr": "prêtre",
+   "de": "der Priester",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "prêtres",
+   "examples": [
+    {
+     "fr": "Le prêtre célèbre la messe.",
+     "de": "Der Priester feiert die Messe."
+    }
+   ],
+   "phrases": [],
+   "rank": 1265,
+   "lesson": "l-0173"
+  },
+  {
+   "id": "w-2059",
+   "fr": "lapin",
+   "de": "das Kaninchen",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "lapins",
+   "examples": [
+    {
+     "fr": "Les enfants ont un lapin.",
+     "de": "Die Kinder haben ein Kaninchen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1266,
+   "lesson": "l-0173"
+  },
+  {
+   "id": "w-2060",
+   "fr": "scientifique",
+   "de": "der Wissenschaftler",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "scientifiques",
+   "examples": [
+    {
+     "fr": "Les scientifiques étudient le climat.",
+     "de": "Die Wissenschaftler erforschen das Klima."
+    }
+   ],
+   "phrases": [],
+   "rank": 1267,
+   "lesson": "l-0173"
+  },
+  {
+   "id": "w-2061",
+   "fr": "propriété",
+   "de": "das Eigentum; der Besitz; die Eigenschaft",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "propriétés",
+   "examples": [
+    {
+     "fr": "Ce terrain est une propriété privée.",
+     "de": "Dieses Grundstück ist Privatbesitz."
+    }
+   ],
+   "phrases": [],
+   "rank": 1269,
+   "lesson": "l-0173"
+  },
+  {
+   "id": "w-2062",
+   "fr": "calmer",
+   "de": "beruhigen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Calme-toi, ce n'est pas grave.",
+     "de": "Beruhige dich, das ist nicht schlimm."
+    }
+   ],
+   "phrases": [],
+   "rank": 1271,
+   "lesson": "l-0173"
+  },
+  {
+   "id": "w-2063",
+   "fr": "hiver",
+   "de": "der Winter",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "hivers",
+   "examples": [
+    {
+     "fr": "En hiver, il neige souvent.",
+     "de": "Im Winter schneit es oft."
+    }
+   ],
+   "phrases": [],
+   "rank": 1273,
+   "lesson": "l-0173"
+  },
+  {
+   "id": "w-2064",
+   "fr": "jus",
+   "de": "der Saft",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "jus",
+   "examples": [
+    {
+     "fr": "Un jus d'orange, s'il vous plaît.",
+     "de": "Einen Orangensaft, bitte."
+    }
+   ],
+   "phrases": [],
+   "rank": 1274,
+   "lesson": "l-0173"
+  },
+  {
+   "id": "w-2065",
+   "fr": "champion",
+   "de": "der Meister, der Champion",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "champions",
+   "examples": [
+    {
+     "fr": "Il est champion de France de natation.",
+     "de": "Er ist französischer Meister im Schwimmen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1275,
+   "lesson": "l-0173"
+  },
+  {
+   "id": "w-2066",
+   "fr": "conférence",
+   "de": "die Konferenz; der Vortrag",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "conférences",
+   "examples": [
+    {
+     "fr": "Elle donne une conférence à l'université.",
+     "de": "Sie hält einen Vortrag an der Universität."
+    }
+   ],
+   "phrases": [],
+   "rank": 1276,
+   "lesson": "l-0174"
+  },
+  {
+   "id": "w-2067",
+   "fr": "complet",
+   "de": "voll, ausgebucht; vollständig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "L'hôtel est complet.",
+     "de": "Das Hotel ist ausgebucht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1277,
+   "lesson": "l-0174"
+  },
+  {
+   "id": "w-2068",
+   "fr": "couloir",
+   "de": "der Flur, der Gang",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "couloirs",
+   "examples": [
+    {
+     "fr": "Les toilettes sont au bout du couloir.",
+     "de": "Die Toilette ist am Ende des Flurs."
+    }
+   ],
+   "phrases": [],
+   "rank": 1278,
+   "lesson": "l-0174"
+  },
+  {
+   "id": "w-2069",
+   "fr": "matériel",
+   "de": "die Ausrüstung, das Material",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "matériels",
+   "examples": [
+    {
+     "fr": "Nous avons tout le matériel de camping.",
+     "de": "Wir haben die ganze Campingausrüstung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1280,
+   "lesson": "l-0174"
+  },
+  {
+   "id": "w-2070",
+   "fr": "admettre",
+   "de": "zugeben; zulassen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "J'admets que j'ai eu tort.",
+     "de": "Ich gebe zu, dass ich unrecht hatte."
+    }
+   ],
+   "phrases": [],
+   "rank": 1281,
+   "lesson": "l-0174"
+  },
+  {
+   "id": "w-2071",
+   "fr": "foule",
+   "de": "die Menge (Menschen)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "foules",
+   "examples": [
+    {
+     "fr": "Il y a une foule devant le stade.",
+     "de": "Vor dem Stadion ist eine Menschenmenge."
+    }
+   ],
+   "phrases": [],
+   "rank": 1282,
+   "lesson": "l-0174"
+  },
+  {
+   "id": "w-2072",
+   "fr": "réaction",
+   "de": "die Reaktion",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "réactions",
+   "examples": [
+    {
+     "fr": "Sa réaction m'a surpris.",
+     "de": "Seine Reaktion hat mich überrascht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1283,
+   "lesson": "l-0174"
+  },
+  {
+   "id": "w-2073",
+   "fr": "réseau",
+   "de": "das Netz; das Netzwerk",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "réseaux",
+   "examples": [
+    {
+     "fr": "Il n'y a pas de réseau ici.",
+     "de": "Hier gibt es kein Netz."
+    }
+   ],
+   "phrases": [],
+   "rank": 1285,
+   "lesson": "l-0174"
+  },
+  {
+   "id": "w-2074",
+   "fr": "entraînement",
+   "de": "das Training",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "entraînements",
+   "examples": [
+    {
+     "fr": "L'entraînement commence à six heures.",
+     "de": "Das Training beginnt um sechs Uhr."
+    }
+   ],
+   "phrases": [],
+   "rank": 1286,
+   "lesson": "l-0174"
+  },
+  {
+   "id": "w-2075",
+   "fr": "ascenseur",
+   "de": "der Aufzug",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "ascenseurs",
+   "examples": [
+    {
+     "fr": "Prenons l'ascenseur.",
+     "de": "Nehmen wir den Aufzug."
+    }
+   ],
+   "phrases": [],
+   "rank": 1288,
+   "lesson": "l-0174"
+  },
+  {
+   "id": "w-2076",
+   "fr": "liaison",
+   "de": "die Verbindung; die Liaison; die Affäre",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "liaisons",
+   "examples": [
+    {
+     "fr": "Il y a une liaison directe en train.",
+     "de": "Es gibt eine direkte Zugverbindung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1289,
+   "lesson": "l-0174"
+  },
+  {
+   "id": "w-2077",
+   "fr": "vélo",
+   "de": "das Fahrrad",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "vélos",
+   "examples": [
+    {
+     "fr": "Je vais au travail à vélo.",
+     "de": "Ich fahre mit dem Fahrrad zur Arbeit."
+    }
+   ],
+   "phrases": [],
+   "rank": 1291,
+   "lesson": "l-0174"
+  },
+  {
+   "id": "w-2078",
+   "fr": "discussion",
+   "de": "die Diskussion, das Gespräch",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "discussions",
+   "examples": [
+    {
+     "fr": "La discussion a duré une heure.",
+     "de": "Die Diskussion dauerte eine Stunde."
+    }
+   ],
+   "phrases": [],
+   "rank": 1292,
+   "lesson": "l-0175"
+  },
+  {
+   "id": "w-2079",
+   "fr": "filer",
+   "de": "abhauen, flitzen (ugs.); spinnen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il est tard, je file !",
+     "de": "Es ist spät, ich muss los!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1293,
+   "lesson": "l-0175"
+  },
+  {
+   "id": "w-2080",
+   "fr": "coopérer",
+   "de": "zusammenarbeiten, kooperieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le témoin refuse de coopérer.",
+     "de": "Der Zeuge weigert sich zu kooperieren."
+    }
+   ],
+   "phrases": [],
+   "rank": 1295,
+   "lesson": "l-0175"
+  },
+  {
+   "id": "w-2081",
+   "fr": "estomac",
+   "de": "der Magen",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "estomacs",
+   "examples": [
+    {
+     "fr": "J'ai mal à l'estomac.",
+     "de": "Ich habe Magenschmerzen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1296,
+   "lesson": "l-0175"
+  },
+  {
+   "id": "w-2082",
+   "fr": "boutique",
+   "de": "der Laden, die Boutique",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "boutiques",
+   "examples": [
+    {
+     "fr": "Elle a ouvert une petite boutique.",
+     "de": "Sie hat einen kleinen Laden eröffnet."
+    }
+   ],
+   "phrases": [],
+   "rank": 1298,
+   "lesson": "l-0175"
+  },
+  {
+   "id": "w-2083",
+   "fr": "mardi",
+   "de": "der Dienstag",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "mardis",
+   "examples": [
+    {
+     "fr": "Le mardi, j'ai cours de piano.",
+     "de": "Dienstags habe ich Klavierunterricht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1300,
+   "lesson": "l-0175"
+  },
+  {
+   "id": "w-2084",
+   "fr": "empire",
+   "de": "das Reich, das Imperium",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "empires",
+   "examples": [
+    {
+     "fr": "L'empire romain était immense.",
+     "de": "Das Römische Reich war riesig."
+    }
+   ],
+   "phrases": [],
+   "rank": 1301,
+   "lesson": "l-0175"
+  },
+  {
+   "id": "w-2085",
+   "fr": "médecine",
+   "de": "die Medizin",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "médecines",
+   "examples": [
+    {
+     "fr": "Mon frère étudie la médecine.",
+     "de": "Mein Bruder studiert Medizin."
+    }
+   ],
+   "phrases": [],
+   "rank": 1302,
+   "lesson": "l-0175"
+  },
+  {
+   "id": "w-2086",
+   "fr": "ballon",
+   "de": "der Ball; der Luftballon",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "ballons",
+   "examples": [
+    {
+     "fr": "Les enfants jouent au ballon.",
+     "de": "Die Kinder spielen Ball."
+    }
+   ],
+   "phrases": [],
+   "rank": 1304,
+   "lesson": "l-0175"
+  },
+  {
+   "id": "w-2087",
+   "fr": "combattre",
+   "de": "bekämpfen, kämpfen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il faut combattre la pauvreté.",
+     "de": "Man muss die Armut bekämpfen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1305,
+   "lesson": "l-0175"
+  },
+  {
+   "id": "w-2088",
+   "fr": "remonter",
+   "de": "wieder hinaufgehen; hochziehen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Remonte ton pantalon !",
+     "de": "Zieh deine Hose hoch!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1306,
+   "lesson": "l-0175"
+  },
+  {
+   "id": "w-2089",
+   "fr": "acteur",
+   "de": "der Schauspieler",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "acteurs",
+   "examples": [
+    {
+     "fr": "C'est un acteur très connu.",
+     "de": "Er ist ein sehr bekannter Schauspieler."
+    }
+   ],
+   "phrases": [],
+   "rank": 1307,
+   "lesson": "l-0175"
+  },
+  {
+   "id": "w-2090",
+   "fr": "tâche",
+   "de": "die Aufgabe",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "tâches",
+   "examples": [
+    {
+     "fr": "Chacun a sa tâche.",
+     "de": "Jeder hat seine Aufgabe."
+    }
+   ],
+   "phrases": [],
+   "rank": 1311,
+   "lesson": "l-0176"
+  },
+  {
+   "id": "w-2091",
+   "fr": "cérémonie",
+   "de": "die Zeremonie, die Feier",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "cérémonies",
+   "examples": [
+    {
+     "fr": "La cérémonie a lieu à l'église.",
+     "de": "Die Feier findet in der Kirche statt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1314,
+   "lesson": "l-0176"
+  },
+  {
+   "id": "w-2092",
+   "fr": "rater",
+   "de": "verpassen; misslingen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "J'ai raté le bus.",
+     "de": "Ich habe den Bus verpasst."
+    }
+   ],
+   "phrases": [],
+   "rank": 1317,
+   "lesson": "l-0176"
+  },
+  {
+   "id": "w-2093",
+   "fr": "communauté",
+   "de": "die Gemeinschaft",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "communautés",
+   "examples": [
+    {
+     "fr": "Toute la communauté l'aide.",
+     "de": "Die ganze Gemeinschaft hilft ihm."
+    }
+   ],
+   "phrases": [],
+   "rank": 1318,
+   "lesson": "l-0176"
+  },
+  {
+   "id": "w-2094",
+   "fr": "prisonnier",
+   "de": "der Gefangene",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "prisonniers",
+   "examples": [
+    {
+     "fr": "Le prisonnier s'est évadé.",
+     "de": "Der Gefangene ist geflohen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1319,
+   "lesson": "l-0176"
+  },
+  {
+   "id": "w-2095",
+   "fr": "surface",
+   "de": "die Oberfläche; die Fläche",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "surfaces",
+   "examples": [
+    {
+     "fr": "Le poisson monte à la surface.",
+     "de": "Der Fisch steigt an die Oberfläche."
+    }
+   ],
+   "phrases": [],
+   "rank": 1320,
+   "lesson": "l-0176"
+  },
+  {
+   "id": "w-2096",
+   "fr": "gloire",
+   "de": "der Ruhm",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "gloires",
+   "examples": [
+    {
+     "fr": "Il cherche la gloire.",
+     "de": "Er sucht den Ruhm."
+    }
+   ],
+   "phrases": [],
+   "rank": 1321,
+   "lesson": "l-0176"
+  },
+  {
+   "id": "w-2097",
+   "fr": "nana",
+   "de": "die Frau, das Mädchen (ugs.)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "nanas",
+   "examples": [
+    {
+     "fr": "Il sort avec une nana de sa classe.",
+     "de": "Er geht mit einem Mädchen aus seiner Klasse aus."
+    }
+   ],
+   "phrases": [],
+   "rank": 1322,
+   "lesson": "l-0176"
+  },
+  {
+   "id": "w-2098",
+   "fr": "remplacer",
+   "de": "ersetzen; vertreten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Qui remplace le professeur ?",
+     "de": "Wer vertritt den Lehrer?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1324,
+   "lesson": "l-0176"
+  },
+  {
+   "id": "w-2099",
+   "fr": "affreux",
+   "de": "schrecklich, scheußlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ce pull est affreux.",
+     "de": "Dieser Pullover ist scheußlich."
+    }
+   ],
+   "phrases": [],
+   "rank": 1325,
+   "lesson": "l-0176"
+  },
+  {
+   "id": "w-2100",
+   "fr": "enterrement",
+   "de": "die Beerdigung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "enterrements",
+   "examples": [
+    {
+     "fr": "L'enterrement a lieu jeudi.",
+     "de": "Die Beerdigung ist am Donnerstag."
+    }
+   ],
+   "phrases": [],
+   "rank": 1326,
+   "lesson": "l-0176"
+  },
+  {
+   "id": "w-2101",
+   "fr": "tapis",
+   "de": "der Teppich",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "tapis",
+   "examples": [
+    {
+     "fr": "Le chat dort sur le tapis.",
+     "de": "Die Katze schläft auf dem Teppich."
+    }
+   ],
+   "phrases": [],
+   "rank": 1328,
+   "lesson": "l-0176"
+  },
+  {
+   "id": "w-2102",
+   "fr": "tenter",
+   "de": "versuchen; reizen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je vais tenter ma chance.",
+     "de": "Ich werde mein Glück versuchen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1329,
+   "lesson": "l-0177"
+  },
+  {
+   "id": "w-2103",
+   "fr": "véhicule",
+   "de": "das Fahrzeug",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "véhicules",
+   "examples": [
+    {
+     "fr": "Ce véhicule est trop lourd pour le pont.",
+     "de": "Dieses Fahrzeug ist zu schwer für die Brücke."
+    }
+   ],
+   "phrases": [],
+   "rank": 1330,
+   "lesson": "l-0177"
+  },
+  {
+   "id": "w-2104",
+   "fr": "déclaration",
+   "de": "die Erklärung; die Meldung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "déclarations",
+   "examples": [
+    {
+     "fr": "Le ministre a fait une déclaration.",
+     "de": "Der Minister hat eine Erklärung abgegeben."
+    }
+   ],
+   "phrases": [],
+   "rank": 1331,
+   "lesson": "l-0177"
+  },
+  {
+   "id": "w-2105",
+   "fr": "réaliser",
+   "de": "verwirklichen; erkennen, merken",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il a réalisé son rêve.",
+     "de": "Er hat seinen Traum verwirklicht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1332,
+   "lesson": "l-0177"
+  },
+  {
+   "id": "w-2106",
+   "fr": "baisse",
+   "de": "der Rückgang, die Senkung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "baisses",
+   "examples": [
+    {
+     "fr": "Les prix sont en baisse.",
+     "de": "Die Preise sinken."
+    }
+   ],
+   "phrases": [],
+   "rank": 1334,
+   "lesson": "l-0177"
+  },
+  {
+   "id": "w-2107",
+   "fr": "venger",
+   "de": "rächen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il veut venger son père.",
+     "de": "Er will seinen Vater rächen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1336,
+   "lesson": "l-0177"
+  },
+  {
+   "id": "w-2108",
+   "fr": "brillant",
+   "de": "glänzend; brillant",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est une élève brillante.",
+     "de": "Sie ist eine hervorragende Schülerin."
+    }
+   ],
+   "phrases": [],
+   "rank": 1338,
+   "lesson": "l-0177"
+  },
+  {
+   "id": "w-2109",
+   "fr": "récompense",
+   "de": "die Belohnung; die Auszeichnung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "récompenses",
+   "examples": [
+    {
+     "fr": "Il y a une récompense pour le chien perdu.",
+     "de": "Für den entlaufenen Hund gibt es eine Belohnung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1339,
+   "lesson": "l-0177"
+  },
+  {
+   "id": "w-2110",
+   "fr": "frontière",
+   "de": "die Grenze",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "frontières",
+   "examples": [
+    {
+     "fr": "Nous passons la frontière suisse.",
+     "de": "Wir überqueren die Schweizer Grenze."
+    }
+   ],
+   "phrases": [],
+   "rank": 1341,
+   "lesson": "l-0177"
+  },
+  {
+   "id": "w-2111",
+   "fr": "sandwich",
+   "de": "das Sandwich, das belegte Brot",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "sandwichs",
+   "examples": [
+    {
+     "fr": "Je mange un sandwich à midi.",
+     "de": "Mittags esse ich ein Sandwich."
+    }
+   ],
+   "phrases": [],
+   "rank": 1342,
+   "lesson": "l-0177"
+  },
+  {
+   "id": "w-2112",
+   "fr": "loup",
+   "de": "der Wolf",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "loups",
+   "examples": [
+    {
+     "fr": "Le loup a mangé trois moutons.",
+     "de": "Der Wolf hat drei Schafe gefressen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1343,
+   "lesson": "l-0177"
+  },
+  {
+   "id": "w-2113",
+   "fr": "pratique",
+   "de": "die Praxis, die Übung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "pratiques",
+   "examples": [
+    {
+     "fr": "C'est bien en théorie, mais en pratique ?",
+     "de": "In der Theorie ist das gut, aber in der Praxis?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1348,
+   "lesson": "l-0177"
+  },
+  {
+   "id": "w-2114",
+   "fr": "célibataire",
+   "de": "ledig, alleinstehend",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Mon frère est toujours célibataire.",
+     "de": "Mein Bruder ist immer noch ledig."
+    }
+   ],
+   "phrases": [],
+   "rank": 1350,
+   "lesson": "l-0178"
+  },
+  {
+   "id": "w-2115",
+   "fr": "attirer",
+   "de": "anziehen, anlocken",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "La lumière attire les insectes.",
+     "de": "Das Licht lockt die Insekten an."
+    }
+   ],
+   "phrases": [],
+   "rank": 1351,
+   "lesson": "l-0178"
+  },
+  {
+   "id": "w-2116",
+   "fr": "étonnant",
+   "de": "erstaunlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est étonnant qu'il ne soit pas là.",
+     "de": "Es ist erstaunlich, dass er nicht da ist."
+    }
+   ],
+   "phrases": [],
+   "rank": 1352,
+   "lesson": "l-0178"
+  },
+  {
+   "id": "w-2117",
+   "fr": "vengeance",
+   "de": "die Rache",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "vengeances",
+   "examples": [
+    {
+     "fr": "Il ne pense qu'à la vengeance.",
+     "de": "Er denkt nur an Rache."
+    }
+   ],
+   "phrases": [],
+   "rank": 1353,
+   "lesson": "l-0178"
+  },
+  {
+   "id": "w-2118",
+   "fr": "professionnel",
+   "de": "beruflich; professionell",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est un joueur professionnel.",
+     "de": "Er ist Profispieler."
+    }
+   ],
+   "phrases": [],
+   "rank": 1354,
+   "lesson": "l-0178"
+  },
+  {
+   "id": "w-2119",
+   "fr": "salaire",
+   "de": "das Gehalt, der Lohn",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "salaires",
+   "examples": [
+    {
+     "fr": "Son salaire est trop bas.",
+     "de": "Sein Gehalt ist zu niedrig."
+    }
+   ],
+   "phrases": [],
+   "rank": 1355,
+   "lesson": "l-0178"
+  },
+  {
+   "id": "w-2120",
+   "fr": "rythme",
+   "de": "der Rhythmus; das Tempo",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "rythmes",
+   "examples": [
+    {
+     "fr": "Chacun avance à son rythme.",
+     "de": "Jeder kommt in seinem Tempo voran."
+    }
+   ],
+   "phrases": [],
+   "rank": 1356,
+   "lesson": "l-0178"
+  },
+  {
+   "id": "w-2121",
+   "fr": "tempête",
+   "de": "der Sturm",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "tempêtes",
+   "examples": [
+    {
+     "fr": "La tempête a fait tomber des arbres.",
+     "de": "Der Sturm hat Bäume umgeworfen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1357,
+   "lesson": "l-0178"
+  },
+  {
+   "id": "w-2122",
+   "fr": "lutte",
+   "de": "der Kampf; das Ringen",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "luttes",
+   "examples": [
+    {
+     "fr": "La lutte contre le cancer continue.",
+     "de": "Der Kampf gegen den Krebs geht weiter."
+    }
+   ],
+   "phrases": [],
+   "rank": 1358,
+   "lesson": "l-0178"
+  },
+  {
+   "id": "w-2123",
+   "fr": "accompagner",
+   "de": "begleiten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je t'accompagne jusqu'à la gare.",
+     "de": "Ich begleite dich bis zum Bahnhof."
+    }
+   ],
+   "phrases": [],
+   "rank": 1359,
+   "lesson": "l-0178"
+  },
+  {
+   "id": "w-2124",
+   "fr": "ceinture",
+   "de": "der Gürtel; der Sicherheitsgurt",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "ceintures",
+   "examples": [
+    {
+     "fr": "Attachez votre ceinture.",
+     "de": "Schnallen Sie sich an."
+    }
+   ],
+   "phrases": [],
+   "rank": 1360,
+   "lesson": "l-0178"
+  },
+  {
+   "id": "w-2125",
+   "fr": "panique",
+   "de": "die Panik",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "paniques",
+   "examples": [
+    {
+     "fr": "Pas de panique !",
+     "de": "Keine Panik!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1361,
+   "lesson": "l-0178"
+  },
+  {
+   "id": "w-2126",
+   "fr": "opportunité",
+   "de": "die Gelegenheit, die Chance",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "opportunités",
+   "examples": [
+    {
+     "fr": "C'est une opportunité unique.",
+     "de": "Das ist eine einmalige Gelegenheit."
+    }
+   ],
+   "phrases": [],
+   "rank": 1362,
+   "lesson": "l-0179"
+  },
+  {
+   "id": "w-2127",
+   "fr": "personnage",
+   "de": "die Figur (Roman, Film)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "personnages",
+   "examples": [
+    {
+     "fr": "Le personnage principal est un enfant.",
+     "de": "Die Hauptfigur ist ein Kind."
+    }
+   ],
+   "phrases": [],
+   "rank": 1363,
+   "lesson": "l-0179"
+  },
+  {
+   "id": "w-2128",
+   "fr": "mars",
+   "de": "der März",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Mon anniversaire est en mars.",
+     "de": "Ich habe im März Geburtstag."
+    }
+   ],
+   "phrases": [],
+   "rank": 1364,
+   "lesson": "l-0179"
+  },
+  {
+   "id": "w-2129",
+   "fr": "collier",
+   "de": "die Halskette; das Halsband",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "colliers",
+   "examples": [
+    {
+     "fr": "Elle porte un collier de perles.",
+     "de": "Sie trägt eine Perlenkette."
+    }
+   ],
+   "phrases": [],
+   "rank": 1366,
+   "lesson": "l-0179"
+  },
+  {
+   "id": "w-2130",
+   "fr": "profond",
+   "de": "tief",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le lac est très profond.",
+     "de": "Der See ist sehr tief."
+    }
+   ],
+   "phrases": [],
+   "rank": 1367,
+   "lesson": "l-0179"
+  },
+  {
+   "id": "w-2131",
+   "fr": "canapé",
+   "de": "das Sofa",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "canapés",
+   "examples": [
+    {
+     "fr": "Il dort sur le canapé.",
+     "de": "Er schläft auf dem Sofa."
+    }
+   ],
+   "phrases": [],
+   "rank": 1368,
+   "lesson": "l-0179"
+  },
+  {
+   "id": "w-2132",
+   "fr": "nourrir",
+   "de": "ernähren, füttern",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Qui nourrit le chat pendant les vacances ?",
+     "de": "Wer füttert die Katze in den Ferien?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1369,
+   "lesson": "l-0179"
+  },
+  {
+   "id": "w-2133",
+   "fr": "singe",
+   "de": "der Affe",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "singes",
+   "examples": [
+    {
+     "fr": "Les singes mangent des bananes.",
+     "de": "Die Affen essen Bananen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1370,
+   "lesson": "l-0179"
+  },
+  {
+   "id": "w-2134",
+   "fr": "pêche",
+   "de": "das Angeln; der Pfirsich",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "pêches",
+   "examples": [
+    {
+     "fr": "Mon grand-père aime la pêche.",
+     "de": "Mein Großvater angelt gern."
+    }
+   ],
+   "phrases": [],
+   "rank": 1371,
+   "lesson": "l-0179"
+  },
+  {
+   "id": "w-2135",
+   "fr": "haine",
+   "de": "der Hass",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "haines",
+   "examples": [
+    {
+     "fr": "La haine ne résout rien.",
+     "de": "Hass löst nichts."
+    }
+   ],
+   "phrases": [],
+   "rank": 1372,
+   "lesson": "l-0179"
+  },
+  {
+   "id": "w-2136",
+   "fr": "écran",
+   "de": "der Bildschirm; die Leinwand",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "écrans",
+   "examples": [
+    {
+     "fr": "Il passe trop de temps devant l'écran.",
+     "de": "Er verbringt zu viel Zeit vor dem Bildschirm."
+    }
+   ],
+   "phrases": [],
+   "rank": 1375,
+   "lesson": "l-0179"
+  },
+  {
+   "id": "w-2137",
+   "fr": "assistant",
+   "de": "der Assistent",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "assistants",
+   "examples": [
+    {
+     "fr": "Mon assistant va vous appeler.",
+     "de": "Mein Assistent wird Sie anrufen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1377,
+   "lesson": "l-0179"
+  },
+  {
+   "id": "w-2138",
+   "fr": "arme",
+   "de": "die Waffe",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "armes",
+   "examples": [
+    {
+     "fr": "Il n'a pas d'arme.",
+     "de": "Er hat keine Waffe."
+    }
+   ],
+   "phrases": [],
+   "rank": 1379,
+   "lesson": "l-0180"
+  },
+  {
+   "id": "w-2139",
+   "fr": "cerveau",
+   "de": "das Gehirn",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "cerveaux",
+   "examples": [
+    {
+     "fr": "Le cerveau a besoin de sommeil.",
+     "de": "Das Gehirn braucht Schlaf."
+    }
+   ],
+   "phrases": [],
+   "rank": 1380,
+   "lesson": "l-0180"
+  },
+  {
+   "id": "w-2140",
+   "fr": "porc",
+   "de": "das Schwein; das Schweinefleisch",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "porcs",
+   "examples": [
+    {
+     "fr": "Il ne mange pas de porc.",
+     "de": "Er isst kein Schweinefleisch."
+    }
+   ],
+   "phrases": [],
+   "rank": 1381,
+   "lesson": "l-0180"
+  },
+  {
+   "id": "w-2141",
+   "fr": "limite",
+   "de": "die Grenze, das Limit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "limites",
+   "examples": [
+    {
+     "fr": "Ma patience a des limites.",
+     "de": "Meine Geduld hat Grenzen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1383,
+   "lesson": "l-0180"
+  },
+  {
+   "id": "w-2142",
+   "fr": "comité",
+   "de": "der Ausschuss, das Komitee",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "comités",
+   "examples": [
+    {
+     "fr": "Le comité se réunit lundi.",
+     "de": "Der Ausschuss tagt am Montag."
+    }
+   ],
+   "phrases": [],
+   "rank": 1386,
+   "lesson": "l-0180"
+  },
+  {
+   "id": "w-2143",
+   "fr": "palais",
+   "de": "der Palast; der Gaumen",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "palais",
+   "examples": [
+    {
+     "fr": "Le roi habite dans un palais.",
+     "de": "Der König wohnt in einem Palast."
+    }
+   ],
+   "phrases": [],
+   "rank": 1388,
+   "lesson": "l-0180"
+  },
+  {
+   "id": "w-2144",
+   "fr": "identifier",
+   "de": "identifizieren, erkennen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "La police a identifié le voleur.",
+     "de": "Die Polizei hat den Dieb identifiziert."
+    }
+   ],
+   "phrases": [],
+   "rank": 1389,
+   "lesson": "l-0180"
+  },
+  {
+   "id": "w-2145",
+   "fr": "gâcher",
+   "de": "verderben; verschwenden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "La pluie a gâché nos vacances.",
+     "de": "Der Regen hat uns den Urlaub verdorben."
+    }
+   ],
+   "phrases": [],
+   "rank": 1390,
+   "lesson": "l-0180"
+  },
+  {
+   "id": "w-2146",
+   "fr": "lent",
+   "de": "langsam",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Internet est très lent aujourd'hui.",
+     "de": "Das Internet ist heute sehr langsam."
+    }
+   ],
+   "phrases": [],
+   "rank": 1391,
+   "lesson": "l-0180"
+  },
+  {
+   "id": "w-2147",
+   "fr": "associé",
+   "de": "der Partner, der Teilhaber",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "associés",
+   "examples": [
+    {
+     "fr": "Mon associé gère le magasin.",
+     "de": "Mein Teilhaber führt den Laden."
+    }
+   ],
+   "phrases": [],
+   "rank": 1393,
+   "lesson": "l-0180"
+  },
+  {
+   "id": "w-2148",
+   "fr": "bloc",
+   "de": "der Block",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "blocs",
+   "examples": [
+    {
+     "fr": "Le bloc de glace fond au soleil.",
+     "de": "Der Eisblock schmilzt in der Sonne."
+    }
+   ],
+   "phrases": [],
+   "rank": 1394,
+   "lesson": "l-0180"
+  },
+  {
+   "id": "w-2149",
+   "fr": "élève",
+   "de": "der Schüler, die Schülerin",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "élèves",
+   "examples": [
+    {
+     "fr": "Les élèves écoutent le professeur.",
+     "de": "Die Schüler hören dem Lehrer zu."
+    }
+   ],
+   "phrases": [],
+   "rank": 1395,
+   "lesson": "l-0180"
+  },
+  {
+   "id": "w-2150",
+   "fr": "engager",
+   "de": "einstellen (Personal); verpflichten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "L'entreprise engage dix personnes.",
+     "de": "Die Firma stellt zehn Leute ein."
+    }
+   ],
+   "phrases": [],
+   "rank": 1396,
+   "lesson": "l-0181"
+  },
+  {
+   "id": "w-2151",
+   "fr": "masque",
+   "de": "die Maske",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "masques",
+   "examples": [
+    {
+     "fr": "Les enfants portent des masques.",
+     "de": "Die Kinder tragen Masken."
+    }
+   ],
+   "phrases": [],
+   "rank": 1397,
+   "lesson": "l-0181"
+  },
+  {
+   "id": "w-2152",
+   "fr": "incident",
+   "de": "der Vorfall",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "incidents",
+   "examples": [
+    {
+     "fr": "L'incident n'a pas fait de blessés.",
+     "de": "Bei dem Vorfall gab es keine Verletzten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1399,
+   "lesson": "l-0181"
+  },
+  {
+   "id": "w-2153",
+   "fr": "monnaie",
+   "de": "das Kleingeld, das Wechselgeld; die Währung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "monnaies",
+   "examples": [
+    {
+     "fr": "Vous avez de la monnaie ?",
+     "de": "Haben Sie Kleingeld?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1400,
+   "lesson": "l-0181"
+  },
+  {
+   "id": "w-2154",
+   "fr": "temple",
+   "de": "der Tempel",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "temples",
+   "examples": [
+    {
+     "fr": "Nous avons visité un temple grec.",
+     "de": "Wir haben einen griechischen Tempel besichtigt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1401,
+   "lesson": "l-0181"
+  },
+  {
+   "id": "w-2155",
+   "fr": "davantage",
+   "de": "mehr",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je voudrais en savoir davantage.",
+     "de": "Ich würde gern mehr darüber wissen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1402,
+   "lesson": "l-0181"
+  },
+  {
+   "id": "w-2156",
+   "fr": "final",
+   "de": "endgültig, End-",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est ma décision finale.",
+     "de": "Das ist meine endgültige Entscheidung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1403,
+   "lesson": "l-0181"
+  },
+  {
+   "id": "w-2157",
+   "fr": "alarme",
+   "de": "der Alarm",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "alarmes",
+   "examples": [
+    {
+     "fr": "L'alarme de la voiture sonne.",
+     "de": "Die Autoalarmanlage geht los."
+    }
+   ],
+   "phrases": [],
+   "rank": 1404,
+   "lesson": "l-0181"
+  },
+  {
+   "id": "w-2158",
+   "fr": "roman",
+   "de": "der Roman",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "romans",
+   "examples": [
+    {
+     "fr": "Elle lit un roman policier.",
+     "de": "Sie liest einen Kriminalroman."
+    }
+   ],
+   "phrases": [],
+   "rank": 1405,
+   "lesson": "l-0181"
+  },
+  {
+   "id": "w-2159",
+   "fr": "dispute",
+   "de": "der Streit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "disputes",
+   "examples": [
+    {
+     "fr": "Ils ont eu une dispute hier soir.",
+     "de": "Sie hatten gestern Abend einen Streit."
+    }
+   ],
+   "phrases": [],
+   "rank": 1406,
+   "lesson": "l-0181"
+  },
+  {
+   "id": "w-2160",
+   "fr": "classique",
+   "de": "klassisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "J'aime la musique classique.",
+     "de": "Ich mag klassische Musik."
+    }
+   ],
+   "phrases": [],
+   "rank": 1407,
+   "lesson": "l-0181"
+  },
+  {
+   "id": "w-2161",
+   "fr": "naturel",
+   "de": "natürlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est tout à fait naturel.",
+     "de": "Das ist ganz natürlich."
+    }
+   ],
+   "phrases": [],
+   "rank": 1409,
+   "lesson": "l-0181"
+  },
+  {
+   "id": "w-2162",
+   "fr": "piano",
+   "de": "das Klavier",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "pianos",
+   "examples": [
+    {
+     "fr": "Elle joue du piano depuis dix ans.",
+     "de": "Sie spielt seit zehn Jahren Klavier."
+    }
+   ],
+   "phrases": [],
+   "rank": 1410,
+   "lesson": "l-0182"
+  },
+  {
+   "id": "w-2163",
+   "fr": "passion",
+   "de": "die Leidenschaft",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "passions",
+   "examples": [
+    {
+     "fr": "La musique est sa passion.",
+     "de": "Musik ist seine Leidenschaft."
+    }
+   ],
+   "phrases": [],
+   "rank": 1411,
+   "lesson": "l-0182"
+  },
+  {
+   "id": "w-2164",
+   "fr": "pot",
+   "de": "der Topf; das Glas (Behälter); der Umtrunk (ugs.)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "pots",
+   "examples": [
+    {
+     "fr": "Un pot de confiture, s'il vous plaît.",
+     "de": "Ein Glas Marmelade, bitte."
+    }
+   ],
+   "phrases": [],
+   "rank": 1412,
+   "lesson": "l-0182"
+  },
+  {
+   "id": "w-2165",
+   "fr": "technique",
+   "de": "die Technik",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "techniques",
+   "examples": [
+    {
+     "fr": "Il a une bonne technique.",
+     "de": "Er hat eine gute Technik."
+    }
+   ],
+   "phrases": [],
+   "rank": 1413,
+   "lesson": "l-0182"
+  },
+  {
+   "id": "w-2166",
+   "fr": "concentrer",
+   "de": "konzentrieren (se concentrer = sich konzentrieren)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je n'arrive pas à me concentrer.",
+     "de": "Ich kann mich nicht konzentrieren."
+    }
+   ],
+   "phrases": [],
+   "rank": 1415,
+   "lesson": "l-0182"
+  },
+  {
+   "id": "w-2167",
+   "fr": "voisin",
+   "de": "der Nachbar",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "voisins",
+   "examples": [
+    {
+     "fr": "Notre voisin est très gentil.",
+     "de": "Unser Nachbar ist sehr nett."
+    }
+   ],
+   "phrases": [],
+   "rank": 1416,
+   "lesson": "l-0182"
+  },
+  {
+   "id": "w-2168",
+   "fr": "créature",
+   "de": "das Geschöpf, das Wesen",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "créatures",
+   "examples": [
+    {
+     "fr": "Quelle étrange créature !",
+     "de": "Was für ein seltsames Geschöpf!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1417,
+   "lesson": "l-0182"
+  },
+  {
+   "id": "w-2169",
+   "fr": "entièrement",
+   "de": "völlig, ganz",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "La maison est entièrement rénovée.",
+     "de": "Das Haus ist komplett renoviert."
+    }
+   ],
+   "phrases": [],
+   "rank": 1418,
+   "lesson": "l-0182"
+  },
+  {
+   "id": "w-2170",
+   "fr": "courrier",
+   "de": "die Post (Briefe)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "courriers",
+   "examples": [
+    {
+     "fr": "Il y a du courrier pour toi.",
+     "de": "Da ist Post für dich."
+    }
+   ],
+   "phrases": [],
+   "rank": 1419,
+   "lesson": "l-0182"
+  },
+  {
+   "id": "w-2171",
+   "fr": "central",
+   "de": "zentral, Zentral-",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "La gare centrale est tout près.",
+     "de": "Der Hauptbahnhof ist ganz in der Nähe."
+    }
+   ],
+   "phrases": [],
+   "rank": 1420,
+   "lesson": "l-0182"
+  },
+  {
+   "id": "w-2172",
+   "fr": "affronter",
+   "de": "sich stellen, entgegentreten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il faut affronter ses peurs.",
+     "de": "Man muss sich seinen Ängsten stellen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1421,
+   "lesson": "l-0182"
+  },
+  {
+   "id": "w-2173",
+   "fr": "bibliothèque",
+   "de": "die Bibliothek; das Bücherregal",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "bibliothèques",
+   "examples": [
+    {
+     "fr": "J'emprunte des livres à la bibliothèque.",
+     "de": "Ich leihe mir Bücher in der Bibliothek."
+    }
+   ],
+   "phrases": [],
+   "rank": 1425,
+   "lesson": "l-0182"
+  },
+  {
+   "id": "w-2174",
+   "fr": "personnellement",
+   "de": "persönlich",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Personnellement, je préfère la mer.",
+     "de": "Ich persönlich ziehe das Meer vor."
+    }
+   ],
+   "phrases": [],
+   "rank": 1427,
+   "lesson": "l-0183"
+  },
+  {
+   "id": "w-2175",
+   "fr": "clinique",
+   "de": "die Klinik",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "cliniques",
+   "examples": [
+    {
+     "fr": "Elle est soignée dans une clinique privée.",
+     "de": "Sie wird in einer Privatklinik behandelt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1429,
+   "lesson": "l-0183"
+  },
+  {
+   "id": "w-2176",
+   "fr": "étape",
+   "de": "die Etappe, die Stufe",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "étapes",
+   "examples": [
+    {
+     "fr": "La première étape est la plus difficile.",
+     "de": "Der erste Schritt ist der schwierigste."
+    }
+   ],
+   "phrases": [],
+   "rank": 1430,
+   "lesson": "l-0183"
+  },
+  {
+   "id": "w-2177",
+   "fr": "fumée",
+   "de": "der Rauch",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "fumées",
+   "examples": [
+    {
+     "fr": "Il y a de la fumée dans la cuisine.",
+     "de": "In der Küche ist Rauch."
+    }
+   ],
+   "phrases": [],
+   "rank": 1431,
+   "lesson": "l-0183"
+  },
+  {
+   "id": "w-2178",
+   "fr": "royaume",
+   "de": "das Königreich",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "royaumes",
+   "examples": [
+    {
+     "fr": "Le Royaume-Uni a quitté l'Union européenne.",
+     "de": "Das Vereinigte Königreich hat die EU verlassen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1432,
+   "lesson": "l-0183"
+  },
+  {
+   "id": "w-2179",
+   "fr": "qualité",
+   "de": "die Qualität; die gute Eigenschaft",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "qualités",
+   "examples": [
+    {
+     "fr": "La qualité du service est excellente.",
+     "de": "Die Qualität des Service ist ausgezeichnet."
+    }
+   ],
+   "phrases": [],
+   "rank": 1433,
+   "lesson": "l-0183"
+  },
+  {
+   "id": "w-2180",
+   "fr": "tension",
+   "de": "die Spannung; der Blutdruck",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "tensions",
+   "examples": [
+    {
+     "fr": "L'infirmière prend sa tension.",
+     "de": "Die Krankenschwester misst seinen Blutdruck."
+    }
+   ],
+   "phrases": [],
+   "rank": 1434,
+   "lesson": "l-0183"
+  },
+  {
+   "id": "w-2181",
+   "fr": "courageux",
+   "de": "mutig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le pompier a été très courageux.",
+     "de": "Der Feuerwehrmann war sehr mutig."
+    }
+   ],
+   "phrases": [],
+   "rank": 1435,
+   "lesson": "l-0183"
+  },
+  {
+   "id": "w-2182",
+   "fr": "port",
+   "de": "der Hafen; das Tragen",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "ports",
+   "examples": [
+    {
+     "fr": "Le bateau entre dans le port.",
+     "de": "Das Schiff läuft in den Hafen ein."
+    }
+   ],
+   "phrases": [],
+   "rank": 1436,
+   "lesson": "l-0183"
+  },
+  {
+   "id": "w-2183",
+   "fr": "alliance",
+   "de": "das Bündnis; der Ehering",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "alliances",
+   "examples": [
+    {
+     "fr": "Il porte son alliance à la main gauche.",
+     "de": "Er trägt seinen Ehering an der linken Hand."
+    }
+   ],
+   "phrases": [],
+   "rank": 1437,
+   "lesson": "l-0183"
+  },
+  {
+   "id": "w-2184",
+   "fr": "maîtresse",
+   "de": "die Lehrerin (Grundschule); die Geliebte; die Herrin",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "maîtresses",
+   "examples": [
+    {
+     "fr": "La maîtresse lit une histoire aux enfants.",
+     "de": "Die Lehrerin liest den Kindern eine Geschichte vor."
+    }
+   ],
+   "phrases": [],
+   "rank": 1439,
+   "lesson": "l-0183"
+  },
+  {
+   "id": "w-2185",
+   "fr": "bouffe",
+   "de": "das Essen, der Fraß (ugs.)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "bouffes",
+   "examples": [
+    {
+     "fr": "La bouffe était bonne à la cantine.",
+     "de": "Das Essen in der Kantine war gut."
+    }
+   ],
+   "phrases": [],
+   "rank": 1440,
+   "lesson": "l-0183"
+  },
+  {
+   "id": "w-2186",
+   "fr": "désir",
+   "de": "der Wunsch; das Verlangen",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "désirs",
+   "examples": [
+    {
+     "fr": "Tes désirs sont des ordres.",
+     "de": "Dein Wunsch ist mir Befehl."
+    }
+   ],
+   "phrases": [],
+   "rank": 1442,
+   "lesson": "l-0184"
+  },
+  {
+   "id": "w-2187",
+   "fr": "chanceux",
+   "de": "glücklich (vom Glück begünstigt)",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Tu es chanceux d'avoir trouvé une place.",
+     "de": "Du hast Glück, einen Platz gefunden zu haben."
+    }
+   ],
+   "phrases": [],
+   "rank": 1443,
+   "lesson": "l-0184"
+  },
+  {
+   "id": "w-2188",
+   "fr": "tasse",
+   "de": "die Tasse",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "tasses",
+   "examples": [
+    {
+     "fr": "Une tasse de thé ?",
+     "de": "Eine Tasse Tee?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1444,
+   "lesson": "l-0184"
+  },
+  {
+   "id": "w-2189",
+   "fr": "conduite",
+   "de": "das Fahren; das Verhalten; die Leitung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "conduites",
+   "examples": [
+    {
+     "fr": "Il prend des leçons de conduite.",
+     "de": "Er nimmt Fahrstunden."
+    }
+   ],
+   "phrases": [],
+   "rank": 1446,
+   "lesson": "l-0184"
+  },
+  {
+   "id": "w-2190",
+   "fr": "hall",
+   "de": "die Halle, die Eingangshalle",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "halls",
+   "examples": [
+    {
+     "fr": "Je t'attends dans le hall de l'hôtel.",
+     "de": "Ich warte in der Hotelhalle auf dich."
+    }
+   ],
+   "phrases": [],
+   "rank": 1447,
+   "lesson": "l-0184"
+  },
+  {
+   "id": "w-2191",
+   "fr": "contacter",
+   "de": "kontaktieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Contactez-nous par e-mail.",
+     "de": "Kontaktieren Sie uns per E-Mail."
+    }
+   ],
+   "phrases": [],
+   "rank": 1449,
+   "lesson": "l-0184"
+  },
+  {
+   "id": "w-2192",
+   "fr": "pile",
+   "de": "der Stapel; die Batterie",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "piles",
+   "examples": [
+    {
+     "fr": "La télécommande n'a plus de piles.",
+     "de": "In der Fernbedienung sind keine Batterien mehr."
+    }
+   ],
+   "phrases": [],
+   "rank": 1450,
+   "lesson": "l-0184"
+  },
+  {
+   "id": "w-2193",
+   "fr": "disque",
+   "de": "die Schallplatte; die Scheibe",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "disques",
+   "examples": [
+    {
+     "fr": "Il collectionne les vieux disques.",
+     "de": "Er sammelt alte Schallplatten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1452,
+   "lesson": "l-0184"
+  },
+  {
+   "id": "w-2194",
+   "fr": "jugement",
+   "de": "das Urteil",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "jugements",
+   "examples": [
+    {
+     "fr": "Le jugement sera rendu demain.",
+     "de": "Das Urteil wird morgen verkündet."
+    }
+   ],
+   "phrases": [],
+   "rank": 1453,
+   "lesson": "l-0184"
+  },
+  {
+   "id": "w-2195",
+   "fr": "analyse",
+   "de": "die Analyse; die Untersuchung (Labor)",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "analyses",
+   "examples": [
+    {
+     "fr": "Le médecin attend les analyses de sang.",
+     "de": "Der Arzt wartet auf die Blutwerte."
+    }
+   ],
+   "phrases": [],
+   "rank": 1454,
+   "lesson": "l-0184"
+  },
+  {
+   "id": "w-2196",
+   "fr": "aube",
+   "de": "die Morgendämmerung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "aubes",
+   "examples": [
+    {
+     "fr": "Ils sont partis à l'aube.",
+     "de": "Sie sind im Morgengrauen aufgebrochen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1455,
+   "lesson": "l-0184"
+  },
+  {
+   "id": "w-2197",
+   "fr": "section",
+   "de": "der Abschnitt, die Abteilung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "sections",
+   "examples": [
+    {
+     "fr": "Lisez la section trois.",
+     "de": "Lesen Sie Abschnitt drei."
+    }
+   ],
+   "phrases": [],
+   "rank": 1456,
+   "lesson": "l-0184"
+  },
+  {
+   "id": "w-2198",
+   "fr": "cage",
+   "de": "der Käfig",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "cages",
+   "examples": [
+    {
+     "fr": "L'oiseau est dans sa cage.",
+     "de": "Der Vogel ist in seinem Käfig."
+    }
+   ],
+   "phrases": [],
+   "rank": 1457,
+   "lesson": "l-0185"
+  },
+  {
+   "id": "w-2199",
+   "fr": "miroir",
+   "de": "der Spiegel",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "miroirs",
+   "examples": [
+    {
+     "fr": "Elle se regarde dans le miroir.",
+     "de": "Sie betrachtet sich im Spiegel."
+    }
+   ],
+   "phrases": [],
+   "rank": 1458,
+   "lesson": "l-0185"
+  },
+  {
+   "id": "w-2200",
+   "fr": "attaque",
+   "de": "der Angriff; der Anfall",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "attaques",
+   "examples": [
+    {
+     "fr": "Il a eu une attaque cardiaque.",
+     "de": "Er hatte einen Herzinfarkt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1459,
+   "lesson": "l-0185"
+  },
+  {
+   "id": "w-2201",
+   "fr": "couvrir",
+   "de": "bedecken, zudecken",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Couvre la casserole.",
+     "de": "Deck den Topf zu."
+    }
+   ],
+   "phrases": [],
+   "rank": 1460,
+   "lesson": "l-0185"
+  },
+  {
+   "id": "w-2202",
+   "fr": "épreuve",
+   "de": "die Prüfung, die Probe",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "épreuves",
+   "examples": [
+    {
+     "fr": "L'épreuve écrite dure trois heures.",
+     "de": "Die schriftliche Prüfung dauert drei Stunden."
+    }
+   ],
+   "phrases": [],
+   "rank": 1461,
+   "lesson": "l-0185"
+  },
+  {
+   "id": "w-2203",
+   "fr": "remplir",
+   "de": "füllen; ausfüllen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Remplissez ce formulaire, s'il vous plaît.",
+     "de": "Füllen Sie bitte dieses Formular aus."
+    }
+   ],
+   "phrases": [],
+   "rank": 1463,
+   "lesson": "l-0185"
+  },
+  {
+   "id": "w-2204",
+   "fr": "existence",
+   "de": "das Dasein, die Existenz",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "existences",
+   "examples": [
+    {
+     "fr": "Il mène une existence tranquille.",
+     "de": "Er führt ein ruhiges Leben."
+    }
+   ],
+   "phrases": [],
+   "rank": 1464,
+   "lesson": "l-0185"
+  },
+  {
+   "id": "w-2205",
+   "fr": "égal",
+   "de": "gleich; egal (ça m'est égal = das ist mir egal)",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ça m'est égal.",
+     "de": "Das ist mir egal."
+    }
+   ],
+   "phrases": [],
+   "rank": 1465,
+   "lesson": "l-0185"
+  },
+  {
+   "id": "w-2206",
+   "fr": "moto",
+   "de": "das Motorrad",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "motos",
+   "examples": [
+    {
+     "fr": "Il va au travail à moto.",
+     "de": "Er fährt mit dem Motorrad zur Arbeit."
+    }
+   ],
+   "phrases": [],
+   "rank": 1468,
+   "lesson": "l-0185"
+  },
+  {
+   "id": "w-2207",
+   "fr": "annuler",
+   "de": "absagen, stornieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le concert est annulé.",
+     "de": "Das Konzert ist abgesagt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1469,
+   "lesson": "l-0185"
+  },
+  {
+   "id": "w-2208",
+   "fr": "rayon",
+   "de": "der Strahl; das Regal; die Abteilung (Kaufhaus)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "rayons",
+   "examples": [
+    {
+     "fr": "Un rayon de soleil entre dans la chambre.",
+     "de": "Ein Sonnenstrahl fällt ins Zimmer."
+    }
+   ],
+   "phrases": [],
+   "rank": 1470,
+   "lesson": "l-0185"
+  },
+  {
+   "id": "w-2209",
+   "fr": "football",
+   "de": "der Fußball",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "footballs",
+   "examples": [
+    {
+     "fr": "Le football est son sport préféré.",
+     "de": "Fußball ist sein Lieblingssport."
+    }
+   ],
+   "phrases": [],
+   "rank": 1471,
+   "lesson": "l-0185"
+  },
+  {
+   "id": "w-2210",
+   "fr": "secteur",
+   "de": "der Bereich, der Sektor",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "secteurs",
+   "examples": [
+    {
+     "fr": "Il travaille dans le secteur public.",
+     "de": "Er arbeitet im öffentlichen Dienst."
+    }
+   ],
+   "phrases": [],
+   "rank": 1472,
+   "lesson": "l-0186"
+  },
+  {
+   "id": "w-2211",
+   "fr": "séance",
+   "de": "die Sitzung; die Vorstellung (Kino)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "séances",
+   "examples": [
+    {
+     "fr": "La prochaine séance est à vingt heures.",
+     "de": "Die nächste Vorstellung ist um zwanzig Uhr."
+    }
+   ],
+   "phrases": [],
+   "rank": 1473,
+   "lesson": "l-0186"
+  },
+  {
+   "id": "w-2212",
+   "fr": "profil",
+   "de": "das Profil",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "profils",
+   "examples": [
+    {
+     "fr": "Il a changé sa photo de profil.",
+     "de": "Er hat sein Profilbild geändert."
+    }
+   ],
+   "phrases": [],
+   "rank": 1474,
+   "lesson": "l-0186"
+  },
+  {
+   "id": "w-2213",
+   "fr": "valise",
+   "de": "der Koffer",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "valises",
+   "examples": [
+    {
+     "fr": "Ma valise est déjà prête.",
+     "de": "Mein Koffer ist schon gepackt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1475,
+   "lesson": "l-0186"
+  },
+  {
+   "id": "w-2214",
+   "fr": "avantage",
+   "de": "der Vorteil",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "avantages",
+   "examples": [
+    {
+     "fr": "Ce travail a beaucoup d'avantages.",
+     "de": "Diese Arbeit hat viele Vorteile."
+    }
+   ],
+   "phrases": [],
+   "rank": 1476,
+   "lesson": "l-0186"
+  },
+  {
+   "id": "w-2215",
+   "fr": "technologie",
+   "de": "die Technologie",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "technologies",
+   "examples": [
+    {
+     "fr": "La technologie change vite.",
+     "de": "Die Technik ändert sich schnell."
+    }
+   ],
+   "phrases": [],
+   "rank": 1477,
+   "lesson": "l-0186"
+  },
+  {
+   "id": "w-2216",
+   "fr": "procédure",
+   "de": "das Verfahren",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "procédures",
+   "examples": [
+    {
+     "fr": "Il faut suivre la procédure.",
+     "de": "Man muss das Verfahren einhalten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1479,
+   "lesson": "l-0186"
+  },
+  {
+   "id": "w-2217",
+   "fr": "sauce",
+   "de": "die Soße",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "sauces",
+   "examples": [
+    {
+     "fr": "Tu veux de la sauce avec tes frites ?",
+     "de": "Willst du Soße zu deinen Pommes?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1480,
+   "lesson": "l-0186"
+  },
+  {
+   "id": "w-2218",
+   "fr": "pointe",
+   "de": "die Spitze",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "pointes",
+   "examples": [
+    {
+     "fr": "Elle marche sur la pointe des pieds.",
+     "de": "Sie geht auf Zehenspitzen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1481,
+   "lesson": "l-0186"
+  },
+  {
+   "id": "w-2219",
+   "fr": "cochon",
+   "de": "das Schwein",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "cochons",
+   "examples": [
+    {
+     "fr": "Les cochons sont dans la boue.",
+     "de": "Die Schweine sind im Schlamm."
+    }
+   ],
+   "phrases": [],
+   "rank": 1482,
+   "lesson": "l-0186"
+  },
+  {
+   "id": "w-2220",
+   "fr": "figure",
+   "de": "das Gesicht; die Figur, die Form",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "figures",
+   "examples": [
+    {
+     "fr": "Il s'est lavé la figure.",
+     "de": "Er hat sich das Gesicht gewaschen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1483,
+   "lesson": "l-0186"
+  },
+  {
+   "id": "w-2221",
+   "fr": "maudit",
+   "de": "verflucht, verdammt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Cette maison est maudite.",
+     "de": "Dieses Haus ist verflucht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1484,
+   "lesson": "l-0186"
+  },
+  {
+   "id": "w-2222",
+   "fr": "poussière",
+   "de": "der Staub",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "poussières",
+   "examples": [
+    {
+     "fr": "Il y a de la poussière sur les meubles.",
+     "de": "Auf den Möbeln liegt Staub."
+    }
+   ],
+   "phrases": [],
+   "rank": 1486,
+   "lesson": "l-0187"
+  },
+  {
+   "id": "w-2223",
+   "fr": "printemps",
+   "de": "der Frühling",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "printemps",
+   "examples": [
+    {
+     "fr": "Au printemps, les arbres fleurissent.",
+     "de": "Im Frühling blühen die Bäume."
+    }
+   ],
+   "phrases": [],
+   "rank": 1487,
+   "lesson": "l-0187"
+  },
+  {
+   "id": "w-2224",
+   "fr": "poison",
+   "de": "das Gift",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "poisons",
+   "examples": [
+    {
+     "fr": "Ce champignon contient du poison.",
+     "de": "Dieser Pilz ist giftig."
+    }
+   ],
+   "phrases": [],
+   "rank": 1489,
+   "lesson": "l-0187"
+  },
+  {
+   "id": "w-2225",
+   "fr": "accusation",
+   "de": "die Anklage; der Vorwurf",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "accusations",
+   "examples": [
+    {
+     "fr": "Il rejette toutes les accusations.",
+     "de": "Er weist alle Vorwürfe zurück."
+    }
+   ],
+   "phrases": [],
+   "rank": 1490,
+   "lesson": "l-0187"
+  },
+  {
+   "id": "w-2226",
+   "fr": "idéal",
+   "de": "ideal",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est l'endroit idéal pour un pique-nique.",
+     "de": "Das ist der ideale Ort für ein Picknick."
+    }
+   ],
+   "phrases": [],
+   "rank": 1491,
+   "lesson": "l-0187"
+  },
+  {
+   "id": "w-2227",
+   "fr": "correct",
+   "de": "richtig, korrekt; anständig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "La réponse est correcte.",
+     "de": "Die Antwort ist richtig."
+    }
+   ],
+   "phrases": [],
+   "rank": 1492,
+   "lesson": "l-0187"
+  },
+  {
+   "id": "w-2228",
+   "fr": "briser",
+   "de": "zerbrechen, brechen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il a brisé le silence.",
+     "de": "Er hat das Schweigen gebrochen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1493,
+   "lesson": "l-0187"
+  },
+  {
+   "id": "w-2229",
+   "fr": "boule",
+   "de": "die Kugel (boules = Boulespiel)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "boules",
+   "examples": [
+    {
+     "fr": "Les hommes jouent aux boules sur la place.",
+     "de": "Die Männer spielen Boule auf dem Platz."
+    }
+   ],
+   "phrases": [],
+   "rank": 1494,
+   "lesson": "l-0187"
+  },
+  {
+   "id": "w-2230",
+   "fr": "partage",
+   "de": "das Teilen, die Aufteilung",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "partages",
+   "examples": [
+    {
+     "fr": "Le partage des tâches est équitable.",
+     "de": "Die Aufteilung der Aufgaben ist gerecht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1495,
+   "lesson": "l-0187"
+  },
+  {
+   "id": "w-2231",
+   "fr": "mobile",
+   "de": "beweglich, mobil",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il a un téléphone mobile.",
+     "de": "Er hat ein Mobiltelefon."
+    }
+   ],
+   "phrases": [],
+   "rank": 1496,
+   "lesson": "l-0187"
+  },
+  {
+   "id": "w-2232",
+   "fr": "objection",
+   "de": "der Einwand",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "objections",
+   "examples": [
+    {
+     "fr": "Pas d'objection ?",
+     "de": "Kein Einwand?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1498,
+   "lesson": "l-0187"
+  },
+  {
+   "id": "w-2233",
+   "fr": "urgent",
+   "de": "dringend",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est urgent, appelle-moi !",
+     "de": "Es ist dringend, ruf mich an!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1500,
+   "lesson": "l-0187"
+  },
+  {
+   "id": "w-2234",
+   "fr": "œuvre",
+   "de": "das Werk, das Kunstwerk",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "œuvres",
+   "examples": [
+    {
+     "fr": "C'est une œuvre de Monet.",
+     "de": "Das ist ein Werk von Monet."
+    }
+   ],
+   "phrases": [],
+   "rank": 1502,
+   "lesson": "l-0188"
+  },
+  {
+   "id": "w-2235",
+   "fr": "échec",
+   "de": "das Scheitern; der Misserfolg (les échecs = Schach)",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "échecs",
+   "examples": [
+    {
+     "fr": "L'échec fait partie de la vie.",
+     "de": "Scheitern gehört zum Leben."
+    }
+   ],
+   "phrases": [],
+   "rank": 1503,
+   "lesson": "l-0188"
+  },
+  {
+   "id": "w-2236",
+   "fr": "attitude",
+   "de": "die Haltung, die Einstellung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "attitudes",
+   "examples": [
+    {
+     "fr": "Change d'attitude, s'il te plaît.",
+     "de": "Ändere bitte deine Einstellung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1504,
+   "lesson": "l-0188"
+  },
+  {
+   "id": "w-2237",
+   "fr": "médical",
+   "de": "ärztlich, medizinisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il a besoin d'un certificat médical.",
+     "de": "Er braucht ein ärztliches Attest."
+    }
+   ],
+   "phrases": [],
+   "rank": 1505,
+   "lesson": "l-0188"
+  },
+  {
+   "id": "w-2238",
+   "fr": "suffisamment",
+   "de": "genug, ausreichend",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Tu as suffisamment dormi ?",
+     "de": "Hast du genug geschlafen?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1506,
+   "lesson": "l-0188"
+  },
+  {
+   "id": "w-2239",
+   "fr": "télévision",
+   "de": "das Fernsehen; der Fernseher",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "télévisions",
+   "examples": [
+    {
+     "fr": "Il regarde la télévision tous les soirs.",
+     "de": "Er sieht jeden Abend fern."
+    }
+   ],
+   "phrases": [],
+   "rank": 1508,
+   "lesson": "l-0188"
+  },
+  {
+   "id": "w-2240",
+   "fr": "magazine",
+   "de": "die Zeitschrift, das Magazin",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "magazines",
+   "examples": [
+    {
+     "fr": "Elle lit un magazine dans le train.",
+     "de": "Sie liest im Zug eine Zeitschrift."
+    }
+   ],
+   "phrases": [],
+   "rank": 1509,
+   "lesson": "l-0188"
+  },
+  {
+   "id": "w-2241",
+   "fr": "auparavant",
+   "de": "vorher, früher",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Auparavant, il habitait à Marseille.",
+     "de": "Früher wohnte er in Marseille."
+    }
+   ],
+   "phrases": [],
+   "rank": 1510,
+   "lesson": "l-0188"
+  },
+  {
+   "id": "w-2242",
+   "fr": "séparer",
+   "de": "trennen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il faut séparer le blanc et le jaune de l'œuf.",
+     "de": "Man muss Eiweiß und Eigelb trennen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1511,
+   "lesson": "l-0188"
+  },
+  {
+   "id": "w-2243",
+   "fr": "musée",
+   "de": "das Museum",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "musées",
+   "examples": [
+    {
+     "fr": "Le musée est gratuit le dimanche.",
+     "de": "Das Museum ist sonntags kostenlos."
+    }
+   ],
+   "phrases": [],
+   "rank": 1512,
+   "lesson": "l-0188"
+  },
+  {
+   "id": "w-2244",
+   "fr": "carrément",
+   "de": "geradezu, glatt; direkt (ugs.)",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il est carrément parti sans payer.",
+     "de": "Er ist glatt gegangen, ohne zu bezahlen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1514,
+   "lesson": "l-0188"
+  },
+  {
+   "id": "w-2245",
+   "fr": "plaque",
+   "de": "die Platte; das Schild (plaque d'immatriculation = Nummernschild)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "plaques",
+   "examples": [
+    {
+     "fr": "La plaque de la voiture est sale.",
+     "de": "Das Nummernschild des Autos ist schmutzig."
+    }
+   ],
+   "phrases": [],
+   "rank": 1516,
+   "lesson": "l-0188"
+  },
+  {
+   "id": "w-2246",
+   "fr": "organiser",
+   "de": "organisieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Nous organisons une fête pour son anniversaire.",
+     "de": "Wir organisieren eine Feier zu seinem Geburtstag."
+    }
+   ],
+   "phrases": [],
+   "rank": 1517,
+   "lesson": "l-0189"
+  },
+  {
+   "id": "w-2247",
+   "fr": "bagarre",
+   "de": "die Schlägerei, die Rauferei",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "bagarres",
+   "examples": [
+    {
+     "fr": "Il y a eu une bagarre dans le bar.",
+     "de": "In der Bar gab es eine Schlägerei."
+    }
+   ],
+   "phrases": [],
+   "rank": 1519,
+   "lesson": "l-0189"
+  },
+  {
+   "id": "w-2248",
+   "fr": "possibilité",
+   "de": "die Möglichkeit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "possibilités",
+   "examples": [
+    {
+     "fr": "Il y a deux possibilités.",
+     "de": "Es gibt zwei Möglichkeiten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1521,
+   "lesson": "l-0189"
+  },
+  {
+   "id": "w-2249",
+   "fr": "diriger",
+   "de": "leiten, führen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Elle dirige une entreprise de vingt personnes.",
+     "de": "Sie leitet eine Firma mit zwanzig Leuten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1522,
+   "lesson": "l-0189"
+  },
+  {
+   "id": "w-2250",
+   "fr": "éducation",
+   "de": "die Bildung, die Erziehung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "éducations",
+   "examples": [
+    {
+     "fr": "L'éducation des enfants est importante.",
+     "de": "Die Erziehung der Kinder ist wichtig."
+    }
+   ],
+   "phrases": [],
+   "rank": 1523,
+   "lesson": "l-0189"
+  },
+  {
+   "id": "w-2251",
+   "fr": "chirurgie",
+   "de": "die Chirurgie",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "chirurgies",
+   "examples": [
+    {
+     "fr": "Elle a besoin d'une opération de chirurgie.",
+     "de": "Sie muss operiert werden."
+    }
+   ],
+   "phrases": [],
+   "rank": 1524,
+   "lesson": "l-0189"
+  },
+  {
+   "id": "w-2252",
+   "fr": "maximum",
+   "de": "das Maximum, das Höchste",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "maximums",
+   "examples": [
+    {
+     "fr": "Je fais le maximum pour t'aider.",
+     "de": "Ich tue mein Möglichstes, um dir zu helfen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1526,
+   "lesson": "l-0189"
+  },
+  {
+   "id": "w-2253",
+   "fr": "collègue",
+   "de": "der Kollege, die Kollegin",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "collègues",
+   "examples": [
+    {
+     "fr": "Mon collègue est malade aujourd'hui.",
+     "de": "Mein Kollege ist heute krank."
+    }
+   ],
+   "phrases": [],
+   "rank": 1527,
+   "lesson": "l-0189"
+  },
+  {
+   "id": "w-2254",
+   "fr": "audience",
+   "de": "die Anhörung, die Verhandlung; das Publikum",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "audiences",
+   "examples": [
+    {
+     "fr": "L'audience est fixée au 3 mai.",
+     "de": "Die Verhandlung ist auf den 3. Mai angesetzt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1529,
+   "lesson": "l-0189"
+  },
+  {
+   "id": "w-2255",
+   "fr": "beurre",
+   "de": "die Butter",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "beurres",
+   "examples": [
+    {
+     "fr": "Une tartine avec du beurre, s'il te plaît.",
+     "de": "Ein Butterbrot, bitte."
+    }
+   ],
+   "phrases": [],
+   "rank": 1531,
+   "lesson": "l-0189"
+  },
+  {
+   "id": "w-2256",
+   "fr": "organisation",
+   "de": "die Organisation",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "organisations",
+   "examples": [
+    {
+     "fr": "C'est une organisation humanitaire.",
+     "de": "Das ist eine humanitäre Organisation."
+    }
+   ],
+   "phrases": [],
+   "rank": 1532,
+   "lesson": "l-0189"
+  },
+  {
+   "id": "w-2257",
+   "fr": "seigneur",
+   "de": "der Herr, der Lehnsherr",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "seigneurs",
+   "examples": [
+    {
+     "fr": "Le seigneur vivait dans le château.",
+     "de": "Der Herr lebte auf der Burg."
+    }
+   ],
+   "phrases": [],
+   "rank": 1533,
+   "lesson": "l-0189"
+  },
+  {
+   "id": "w-2258",
+   "fr": "exprès",
+   "de": "absichtlich",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je ne l'ai pas fait exprès !",
+     "de": "Ich habe das nicht absichtlich gemacht!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1534,
+   "lesson": "l-0190"
+  },
+  {
+   "id": "w-2259",
+   "fr": "domaine",
+   "de": "das Gebiet, der Bereich; das Gut (Weingut)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "domaines",
+   "examples": [
+    {
+     "fr": "Ce n'est pas mon domaine.",
+     "de": "Das ist nicht mein Fachgebiet."
+    }
+   ],
+   "phrases": [],
+   "rank": 1536,
+   "lesson": "l-0190"
+  },
+  {
+   "id": "w-2260",
+   "fr": "empereur",
+   "de": "der Kaiser",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "empereurs",
+   "examples": [
+    {
+     "fr": "Napoléon était empereur des Français.",
+     "de": "Napoleon war Kaiser der Franzosen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1537,
+   "lesson": "l-0190"
+  },
+  {
+   "id": "w-2261",
+   "fr": "profondément",
+   "de": "tief, zutiefst",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Elle dort profondément.",
+     "de": "Sie schläft tief."
+    }
+   ],
+   "phrases": [],
+   "rank": 1538,
+   "lesson": "l-0190"
+  },
+  {
+   "id": "w-2262",
+   "fr": "cirque",
+   "de": "der Zirkus",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "cirques",
+   "examples": [
+    {
+     "fr": "Les enfants veulent aller au cirque.",
+     "de": "Die Kinder wollen in den Zirkus."
+    }
+   ],
+   "phrases": [],
+   "rank": 1540,
+   "lesson": "l-0190"
+  },
+  {
+   "id": "w-2263",
+   "fr": "brave",
+   "de": "tapfer; brav, anständig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est un brave garçon.",
+     "de": "Das ist ein anständiger Junge."
+    }
+   ],
+   "phrases": [],
+   "rank": 1542,
+   "lesson": "l-0190"
+  },
+  {
+   "id": "w-2264",
+   "fr": "déposer",
+   "de": "abstellen, ablegen; absetzen (Person)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je te dépose à la gare.",
+     "de": "Ich setze dich am Bahnhof ab."
+    }
+   ],
+   "phrases": [],
+   "rank": 1543,
+   "lesson": "l-0190"
+  },
+  {
+   "id": "w-2265",
+   "fr": "balance",
+   "de": "die Waage; das Gleichgewicht",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "balances",
+   "examples": [
+    {
+     "fr": "Mets les pommes sur la balance.",
+     "de": "Leg die Äpfel auf die Waage."
+    }
+   ],
+   "phrases": [],
+   "rank": 1544,
+   "lesson": "l-0190"
+  },
+  {
+   "id": "w-2266",
+   "fr": "sensible",
+   "de": "empfindlich, sensibel",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Elle a la peau sensible.",
+     "de": "Sie hat empfindliche Haut."
+    }
+   ],
+   "phrases": [],
+   "rank": 1547,
+   "lesson": "l-0190"
+  },
+  {
+   "id": "w-2267",
+   "fr": "critique",
+   "de": "die Kritik",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "critiques",
+   "examples": [
+    {
+     "fr": "Le film a reçu de bonnes critiques.",
+     "de": "Der Film hat gute Kritiken bekommen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1550,
+   "lesson": "l-0190"
+  },
+  {
+   "id": "w-2268",
+   "fr": "étudiant",
+   "de": "der Student, die Studentin",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "étudiants",
+   "examples": [
+    {
+     "fr": "Les étudiants ont des examens en juin.",
+     "de": "Die Studenten haben im Juni Prüfungen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1553,
+   "lesson": "l-0190"
+  },
+  {
+   "id": "w-2269",
+   "fr": "orange",
+   "de": "die Orange, die Apfelsine",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "oranges",
+   "examples": [
+    {
+     "fr": "Je mange une orange.",
+     "de": "Ich esse eine Orange."
+    }
+   ],
+   "phrases": [],
+   "rank": 1554,
+   "lesson": "l-0190"
+  },
+  {
+   "id": "w-2270",
+   "fr": "cinglé",
+   "de": "verrückt, durchgeknallt (ugs.)",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il est complètement cinglé !",
+     "de": "Er ist völlig durchgeknallt!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1555,
+   "lesson": "l-0191"
+  },
+  {
+   "id": "w-2271",
+   "fr": "coïncidence",
+   "de": "der Zufall",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "coïncidences",
+   "examples": [
+    {
+     "fr": "Quelle coïncidence de te voir ici !",
+     "de": "Was für ein Zufall, dich hier zu sehen!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1556,
+   "lesson": "l-0191"
+  },
+  {
+   "id": "w-2272",
+   "fr": "fêter",
+   "de": "feiern",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "On fête son anniversaire samedi.",
+     "de": "Wir feiern am Samstag seinen Geburtstag."
+    }
+   ],
+   "phrases": [],
+   "rank": 1558,
+   "lesson": "l-0191"
+  },
+  {
+   "id": "w-2273",
+   "fr": "congé",
+   "de": "der Urlaub (Arbeit), freie Tage",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "congés",
+   "examples": [
+    {
+     "fr": "Je suis en congé la semaine prochaine.",
+     "de": "Ich habe nächste Woche Urlaub."
+    }
+   ],
+   "phrases": [],
+   "rank": 1559,
+   "lesson": "l-0191"
+  },
+  {
+   "id": "w-2274",
+   "fr": "thérapie",
+   "de": "die Therapie",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "thérapies",
+   "examples": [
+    {
+     "fr": "Il suit une thérapie depuis un an.",
+     "de": "Er macht seit einem Jahr eine Therapie."
+    }
+   ],
+   "phrases": [],
+   "rank": 1560,
+   "lesson": "l-0191"
+  },
+  {
+   "id": "w-2275",
+   "fr": "croix",
+   "de": "das Kreuz",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "croix",
+   "examples": [
+    {
+     "fr": "Fais une croix dans la bonne case.",
+     "de": "Mach ein Kreuz im richtigen Kästchen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1561,
+   "lesson": "l-0191"
+  },
+  {
+   "id": "w-2276",
+   "fr": "autorisation",
+   "de": "die Genehmigung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "autorisations",
+   "examples": [
+    {
+     "fr": "Il faut une autorisation pour filmer ici.",
+     "de": "Zum Filmen braucht man hier eine Genehmigung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1562,
+   "lesson": "l-0191"
+  },
+  {
+   "id": "w-2277",
+   "fr": "scénario",
+   "de": "das Drehbuch; das Szenario",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "scénarios",
+   "examples": [
+    {
+     "fr": "Il écrit le scénario d'un film.",
+     "de": "Er schreibt das Drehbuch zu einem Film."
+    }
+   ],
+   "phrases": [],
+   "rank": 1563,
+   "lesson": "l-0191"
+  },
+  {
+   "id": "w-2278",
+   "fr": "parfum",
+   "de": "das Parfüm; die Geschmacksrichtung",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "parfums",
+   "examples": [
+    {
+     "fr": "Quel parfum de glace veux-tu ?",
+     "de": "Welche Eissorte willst du?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1564,
+   "lesson": "l-0191"
+  },
+  {
+   "id": "w-2279",
+   "fr": "portefeuille",
+   "de": "die Brieftasche, das Portemonnaie",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "portefeuilles",
+   "examples": [
+    {
+     "fr": "J'ai oublié mon portefeuille.",
+     "de": "Ich habe meine Brieftasche vergessen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1566,
+   "lesson": "l-0191"
+  },
+  {
+   "id": "w-2280",
+   "fr": "huile",
+   "de": "das Öl",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "huiles",
+   "examples": [
+    {
+     "fr": "Ajoute un peu d'huile dans la poêle.",
+     "de": "Gib ein bisschen Öl in die Pfanne."
+    }
+   ],
+   "phrases": [],
+   "rank": 1567,
+   "lesson": "l-0191"
+  },
+  {
+   "id": "w-2281",
+   "fr": "examiner",
+   "de": "untersuchen, prüfen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le médecin examine le patient.",
+     "de": "Der Arzt untersucht den Patienten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1568,
+   "lesson": "l-0191"
+  },
+  {
+   "id": "w-2282",
+   "fr": "solide",
+   "de": "fest, stabil, solide",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Cette table est très solide.",
+     "de": "Dieser Tisch ist sehr stabil."
+    }
+   ],
+   "phrases": [],
+   "rank": 1569,
+   "lesson": "l-0192"
+  },
+  {
+   "id": "w-2283",
+   "fr": "guérir",
+   "de": "heilen; gesund werden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il est enfin guéri.",
+     "de": "Er ist endlich wieder gesund."
+    }
+   ],
+   "phrases": [],
+   "rank": 1571,
+   "lesson": "l-0192"
+  },
+  {
+   "id": "w-2284",
+   "fr": "géant",
+   "de": "der Riese",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "géants",
+   "examples": [
+    {
+     "fr": "Le géant habite dans les montagnes.",
+     "de": "Der Riese wohnt in den Bergen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1572,
+   "lesson": "l-0192"
+  },
+  {
+   "id": "w-2285",
+   "fr": "emprunter",
+   "de": "leihen (von jemandem); nehmen (Weg)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je peux emprunter ton stylo ?",
+     "de": "Kann ich mir deinen Stift leihen?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1573,
+   "lesson": "l-0192"
+  },
+  {
+   "id": "w-2286",
+   "fr": "poil",
+   "de": "das Haar (Körper, Fell)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "poils",
+   "examples": [
+    {
+     "fr": "Le chien perd ses poils.",
+     "de": "Der Hund haart."
+    }
+   ],
+   "phrases": [],
+   "rank": 1574,
+   "lesson": "l-0192"
+  },
+  {
+   "id": "w-2287",
+   "fr": "taper",
+   "de": "tippen; schlagen; klopfen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il tape un message sur son téléphone.",
+     "de": "Er tippt eine Nachricht in sein Handy."
+    }
+   ],
+   "phrases": [],
+   "rank": 1576,
+   "lesson": "l-0192"
+  },
+  {
+   "id": "w-2288",
+   "fr": "digne",
+   "de": "würdig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il n'est pas digne de confiance.",
+     "de": "Er ist nicht vertrauenswürdig."
+    }
+   ],
+   "phrases": [],
+   "rank": 1577,
+   "lesson": "l-0192"
+  },
+  {
+   "id": "w-2289",
+   "fr": "nager",
+   "de": "schwimmen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Les enfants apprennent à nager.",
+     "de": "Die Kinder lernen schwimmen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1578,
+   "lesson": "l-0192"
+  },
+  {
+   "id": "w-2290",
+   "fr": "stade",
+   "de": "das Stadion; das Stadium",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "stades",
+   "examples": [
+    {
+     "fr": "Le stade est plein.",
+     "de": "Das Stadion ist voll."
+    }
+   ],
+   "phrases": [],
+   "rank": 1579,
+   "lesson": "l-0192"
+  },
+  {
+   "id": "w-2291",
+   "fr": "renvoyer",
+   "de": "zurückschicken; entlassen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "L'entreprise a renvoyé dix employés.",
+     "de": "Die Firma hat zehn Angestellte entlassen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1580,
+   "lesson": "l-0192"
+  },
+  {
+   "id": "w-2292",
+   "fr": "taux",
+   "de": "die Rate, der Satz (Zins-, Quote)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "taux",
+   "examples": [
+    {
+     "fr": "Le taux de chômage baisse.",
+     "de": "Die Arbeitslosenquote sinkt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1582,
+   "lesson": "l-0192"
+  },
+  {
+   "id": "w-2293",
+   "fr": "loyer",
+   "de": "die Miete",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "loyers",
+   "examples": [
+    {
+     "fr": "Le loyer est trop cher.",
+     "de": "Die Miete ist zu teuer."
+    }
+   ],
+   "phrases": [],
+   "rank": 1583,
+   "lesson": "l-0192"
+  },
+  {
+   "id": "w-2294",
+   "fr": "jeunesse",
+   "de": "die Jugend",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "jeunesses",
+   "examples": [
+    {
+     "fr": "Il a passé sa jeunesse en Afrique.",
+     "de": "Er hat seine Jugend in Afrika verbracht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1584,
+   "lesson": "l-0193"
+  },
+  {
+   "id": "w-2295",
+   "fr": "adaptation",
+   "de": "die Bearbeitung, die Anpassung; die Verfilmung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "adaptations",
+   "examples": [
+    {
+     "fr": "C'est une adaptation d'un roman.",
+     "de": "Das ist eine Romanverfilmung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1585,
+   "lesson": "l-0193"
+  },
+  {
+   "id": "w-2296",
+   "fr": "éloigner",
+   "de": "entfernen (s'éloigner = sich entfernen)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ne t'éloigne pas trop !",
+     "de": "Geh nicht zu weit weg!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1587,
+   "lesson": "l-0193"
+  },
+  {
+   "id": "w-2297",
+   "fr": "pointer",
+   "de": "zeigen (auf); stempeln (Arbeitszeit)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il pointe le doigt vers la mer.",
+     "de": "Er zeigt mit dem Finger aufs Meer."
+    }
+   ],
+   "phrases": [],
+   "rank": 1588,
+   "lesson": "l-0193"
+  },
+  {
+   "id": "w-2298",
+   "fr": "livrer",
+   "de": "liefern; ausliefern",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "On livre les meubles demain.",
+     "de": "Die Möbel werden morgen geliefert."
+    }
+   ],
+   "phrases": [],
+   "rank": 1589,
+   "lesson": "l-0193"
+  },
+  {
+   "id": "w-2299",
+   "fr": "moral",
+   "de": "die Stimmung, die Moral",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "morals",
+   "examples": [
+    {
+     "fr": "Il n'a pas le moral.",
+     "de": "Er ist niedergeschlagen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1590,
+   "lesson": "l-0193"
+  },
+  {
+   "id": "w-2300",
+   "fr": "incapable",
+   "de": "unfähig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il est incapable de mentir.",
+     "de": "Er kann nicht lügen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1591,
+   "lesson": "l-0193"
+  },
+  {
+   "id": "w-2301",
+   "fr": "invitation",
+   "de": "die Einladung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "invitations",
+   "examples": [
+    {
+     "fr": "Merci pour l'invitation !",
+     "de": "Danke für die Einladung!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1592,
+   "lesson": "l-0193"
+  },
+  {
+   "id": "w-2302",
+   "fr": "péché",
+   "de": "die Sünde",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "péchés",
+   "examples": [
+    {
+     "fr": "La gourmandise est un péché.",
+     "de": "Naschen ist eine Sünde."
+    }
+   ],
+   "phrases": [],
+   "rank": 1593,
+   "lesson": "l-0193"
+  },
+  {
+   "id": "w-2303",
+   "fr": "cercle",
+   "de": "der Kreis",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "cercles",
+   "examples": [
+    {
+     "fr": "Les enfants forment un cercle.",
+     "de": "Die Kinder bilden einen Kreis."
+    }
+   ],
+   "phrases": [],
+   "rank": 1594,
+   "lesson": "l-0193"
+  },
+  {
+   "id": "w-2304",
+   "fr": "territoire",
+   "de": "das Gebiet, das Territorium",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "territoires",
+   "examples": [
+    {
+     "fr": "Ce territoire appartient à la France.",
+     "de": "Dieses Gebiet gehört zu Frankreich."
+    }
+   ],
+   "phrases": [],
+   "rank": 1595,
+   "lesson": "l-0193"
+  },
+  {
+   "id": "w-2305",
+   "fr": "plateau",
+   "de": "das Tablett; die Hochebene; das Set (Film)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "plateaux",
+   "examples": [
+    {
+     "fr": "Le serveur porte un plateau.",
+     "de": "Der Kellner trägt ein Tablett."
+    }
+   ],
+   "phrases": [],
+   "rank": 1596,
+   "lesson": "l-0193"
+  },
+  {
+   "id": "w-2306",
+   "fr": "éliminer",
+   "de": "beseitigen, ausscheiden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Notre équipe a été éliminée.",
+     "de": "Unsere Mannschaft ist ausgeschieden."
+    }
+   ],
+   "phrases": [],
+   "rank": 1597,
+   "lesson": "l-0194"
+  },
+  {
+   "id": "w-2307",
+   "fr": "supérieur",
+   "de": "höher, oberer; besser",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il habite à l'étage supérieur.",
+     "de": "Er wohnt im oberen Stockwerk."
+    }
+   ],
+   "phrases": [],
+   "rank": 1598,
+   "lesson": "l-0194"
+  },
+  {
+   "id": "w-2308",
+   "fr": "suffisant",
+   "de": "ausreichend",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Une heure sera suffisante.",
+     "de": "Eine Stunde wird reichen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1599,
+   "lesson": "l-0194"
+  },
+  {
+   "id": "w-2309",
+   "fr": "mai",
+   "de": "der Mai",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le premier mai, on ne travaille pas.",
+     "de": "Am ersten Mai wird nicht gearbeitet."
+    }
+   ],
+   "phrases": [],
+   "rank": 1600,
+   "lesson": "l-0194"
+  },
+  {
+   "id": "w-2310",
+   "fr": "ouverture",
+   "de": "die Öffnung; die Eröffnung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "ouvertures",
+   "examples": [
+    {
+     "fr": "Quelles sont les heures d'ouverture ?",
+     "de": "Wie sind die Öffnungszeiten?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1601,
+   "lesson": "l-0194"
+  },
+  {
+   "id": "w-2311",
+   "fr": "furieux",
+   "de": "wütend",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Mon père est furieux contre moi.",
+     "de": "Mein Vater ist wütend auf mich."
+    }
+   ],
+   "phrases": [],
+   "rank": 1602,
+   "lesson": "l-0194"
+  },
+  {
+   "id": "w-2312",
+   "fr": "expression",
+   "de": "der Ausdruck; die Redewendung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "expressions",
+   "examples": [
+    {
+     "fr": "C'est une expression typiquement française.",
+     "de": "Das ist eine typisch französische Redewendung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1605,
+   "lesson": "l-0194"
+  },
+  {
+   "id": "w-2313",
+   "fr": "original",
+   "de": "ursprünglich; originell",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ton idée est très originale.",
+     "de": "Deine Idee ist sehr originell."
+    }
+   ],
+   "phrases": [],
+   "rank": 1606,
+   "lesson": "l-0194"
+  },
+  {
+   "id": "w-2314",
+   "fr": "race",
+   "de": "die Rasse",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "races",
+   "examples": [
+    {
+     "fr": "De quelle race est ton chien ?",
+     "de": "Welche Rasse ist dein Hund?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1608,
+   "lesson": "l-0194"
+  },
+  {
+   "id": "w-2315",
+   "fr": "cap",
+   "de": "das Kap; der Kurs (Richtung)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "caps",
+   "examples": [
+    {
+     "fr": "Le bateau garde le cap.",
+     "de": "Das Schiff hält Kurs."
+    }
+   ],
+   "phrases": [],
+   "rank": 1610,
+   "lesson": "l-0194"
+  },
+  {
+   "id": "w-2316",
+   "fr": "populaire",
+   "de": "beliebt; volkstümlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Cette chanson est très populaire.",
+     "de": "Dieses Lied ist sehr beliebt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1611,
+   "lesson": "l-0194"
+  },
+  {
+   "id": "w-2317",
+   "fr": "signature",
+   "de": "die Unterschrift",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "signatures",
+   "examples": [
+    {
+     "fr": "Il manque ta signature.",
+     "de": "Deine Unterschrift fehlt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1612,
+   "lesson": "l-0194"
+  },
+  {
+   "id": "w-2318",
+   "fr": "moche",
+   "de": "hässlich (ugs.)",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ce bâtiment est vraiment moche.",
+     "de": "Dieses Gebäude ist wirklich hässlich."
+    }
+   ],
+   "phrases": [],
+   "rank": 1613,
+   "lesson": "l-0195"
+  },
+  {
+   "id": "w-2319",
+   "fr": "pouls",
+   "de": "der Puls",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "pouls",
+   "examples": [
+    {
+     "fr": "Le médecin prend son pouls.",
+     "de": "Der Arzt fühlt seinen Puls."
+    }
+   ],
+   "phrases": [],
+   "rank": 1614,
+   "lesson": "l-0195"
+  },
+  {
+   "id": "w-2320",
+   "fr": "humour",
+   "de": "der Humor",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "humours",
+   "examples": [
+    {
+     "fr": "Il a beaucoup d'humour.",
+     "de": "Er hat viel Humor."
+    }
+   ],
+   "phrases": [],
+   "rank": 1615,
+   "lesson": "l-0195"
+  },
+  {
+   "id": "w-2321",
+   "fr": "cave",
+   "de": "der Keller",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "caves",
+   "examples": [
+    {
+     "fr": "Le vin est à la cave.",
+     "de": "Der Wein ist im Keller."
+    }
+   ],
+   "phrases": [],
+   "rank": 1616,
+   "lesson": "l-0195"
+  },
+  {
+   "id": "w-2322",
+   "fr": "matière",
+   "de": "der Stoff, das Material; das Schulfach",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "matières",
+   "examples": [
+    {
+     "fr": "Quelle est ta matière préférée ?",
+     "de": "Was ist dein Lieblingsfach?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1618,
+   "lesson": "l-0195"
+  },
+  {
+   "id": "w-2323",
+   "fr": "dragon",
+   "de": "der Drache",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "dragons",
+   "examples": [
+    {
+     "fr": "Le chevalier combat le dragon.",
+     "de": "Der Ritter kämpft gegen den Drachen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1619,
+   "lesson": "l-0195"
+  },
+  {
+   "id": "w-2324",
+   "fr": "cassette",
+   "de": "die Kassette",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "cassettes",
+   "examples": [
+    {
+     "fr": "Mon père a encore de vieilles cassettes.",
+     "de": "Mein Vater hat noch alte Kassetten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1620,
+   "lesson": "l-0195"
+  },
+  {
+   "id": "w-2325",
+   "fr": "réception",
+   "de": "der Empfang; die Rezeption",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "réceptions",
+   "examples": [
+    {
+     "fr": "Demandez la clé à la réception.",
+     "de": "Fragen Sie an der Rezeption nach dem Schlüssel."
+    }
+   ],
+   "phrases": [],
+   "rank": 1622,
+   "lesson": "l-0195"
+  },
+  {
+   "id": "w-2326",
+   "fr": "excitant",
+   "de": "spannend, aufregend",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le match était très excitant.",
+     "de": "Das Spiel war sehr spannend."
+    }
+   ],
+   "phrases": [],
+   "rank": 1623,
+   "lesson": "l-0195"
+  },
+  {
+   "id": "w-2327",
+   "fr": "sommet",
+   "de": "der Gipfel",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "sommets",
+   "examples": [
+    {
+     "fr": "Nous sommes arrivés au sommet.",
+     "de": "Wir sind auf dem Gipfel angekommen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1624,
+   "lesson": "l-0195"
+  },
+  {
+   "id": "w-2328",
+   "fr": "employé",
+   "de": "der Angestellte",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "employés",
+   "examples": [
+    {
+     "fr": "Les employés de la banque sont en grève.",
+     "de": "Die Bankangestellten streiken."
+    }
+   ],
+   "phrases": [],
+   "rank": 1625,
+   "lesson": "l-0195"
+  },
+  {
+   "id": "w-2329",
+   "fr": "traître",
+   "de": "der Verräter",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "traîtres",
+   "examples": [
+    {
+     "fr": "Il a trahi ses amis, c'est un traître.",
+     "de": "Er hat seine Freunde verraten, er ist ein Verräter."
+    }
+   ],
+   "phrases": [],
+   "rank": 1626,
+   "lesson": "l-0195"
+  },
+  {
+   "id": "w-2330",
+   "fr": "mercredi",
+   "de": "der Mittwoch",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "mercredis",
+   "examples": [
+    {
+     "fr": "Le mercredi, les enfants n'ont pas école.",
+     "de": "Mittwochs haben die Kinder keine Schule."
+    }
+   ],
+   "phrases": [],
+   "rank": 1627,
+   "lesson": "l-0196"
+  },
+  {
+   "id": "w-2331",
+   "fr": "angle",
+   "de": "der Winkel; die Ecke",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "angles",
+   "examples": [
+    {
+     "fr": "Le café est à l'angle de la rue.",
+     "de": "Das Café ist an der Straßenecke."
+    }
+   ],
+   "phrases": [],
+   "rank": 1628,
+   "lesson": "l-0196"
+  },
+  {
+   "id": "w-2332",
+   "fr": "instinct",
+   "de": "der Instinkt",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "instincts",
+   "examples": [
+    {
+     "fr": "Suis ton instinct.",
+     "de": "Folge deinem Instinkt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1629,
+   "lesson": "l-0196"
+  },
+  {
+   "id": "w-2333",
+   "fr": "officiellement",
+   "de": "offiziell",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le magasin ouvre officiellement lundi.",
+     "de": "Der Laden eröffnet offiziell am Montag."
+    }
+   ],
+   "phrases": [],
+   "rank": 1630,
+   "lesson": "l-0196"
+  },
+  {
+   "id": "w-2334",
+   "fr": "neveu",
+   "de": "der Neffe",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "neveux",
+   "examples": [
+    {
+     "fr": "Mon neveu a cinq ans.",
+     "de": "Mein Neffe ist fünf Jahre alt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1631,
+   "lesson": "l-0196"
+  },
+  {
+   "id": "w-2335",
+   "fr": "compétition",
+   "de": "der Wettkampf",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "compétitions",
+   "examples": [
+    {
+     "fr": "Elle participe à une compétition de ski.",
+     "de": "Sie nimmt an einem Skiwettkampf teil."
+    }
+   ],
+   "phrases": [],
+   "rank": 1632,
+   "lesson": "l-0196"
+  },
+  {
+   "id": "w-2336",
+   "fr": "ivre",
+   "de": "betrunken",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il était ivre après la fête.",
+     "de": "Er war nach der Party betrunken."
+    }
+   ],
+   "phrases": [],
+   "rank": 1633,
+   "lesson": "l-0196"
+  },
+  {
+   "id": "w-2337",
+   "fr": "illégal",
+   "de": "illegal, ungesetzlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il est illégal de stationner ici.",
+     "de": "Hier zu parken ist verboten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1634,
+   "lesson": "l-0196"
+  },
+  {
+   "id": "w-2338",
+   "fr": "poubelle",
+   "de": "der Mülleimer",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "poubelles",
+   "examples": [
+    {
+     "fr": "Jette ça à la poubelle.",
+     "de": "Wirf das in den Müll."
+    }
+   ],
+   "phrases": [],
+   "rank": 1635,
+   "lesson": "l-0196"
+  },
+  {
+   "id": "w-2339",
+   "fr": "bible",
+   "de": "die Bibel",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "bibles",
+   "examples": [
+    {
+     "fr": "Elle lit la Bible tous les soirs.",
+     "de": "Sie liest jeden Abend in der Bibel."
+    }
+   ],
+   "phrases": [],
+   "rank": 1636,
+   "lesson": "l-0196"
+  },
+  {
+   "id": "w-2340",
+   "fr": "électrique",
+   "de": "elektrisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il a acheté une voiture électrique.",
+     "de": "Er hat ein Elektroauto gekauft."
+    }
+   ],
+   "phrases": [],
+   "rank": 1637,
+   "lesson": "l-0196"
+  },
+  {
+   "id": "w-2341",
+   "fr": "participer",
+   "de": "teilnehmen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Tu participes à la course ?",
+     "de": "Machst du beim Rennen mit?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1638,
+   "lesson": "l-0196"
+  },
+  {
+   "id": "w-2342",
+   "fr": "comédie",
+   "de": "die Komödie; das Theater (Getue)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "comédies",
+   "examples": [
+    {
+     "fr": "C'est une comédie très drôle.",
+     "de": "Das ist eine sehr lustige Komödie."
+    }
+   ],
+   "phrases": [],
+   "rank": 1639,
+   "lesson": "l-0197"
+  },
+  {
+   "id": "w-2343",
+   "fr": "nation",
+   "de": "die Nation",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "nations",
+   "examples": [
+    {
+     "fr": "Les Nations unies se réunissent à New York.",
+     "de": "Die Vereinten Nationen tagen in New York."
+    }
+   ],
+   "phrases": [],
+   "rank": 1640,
+   "lesson": "l-0197"
+  },
+  {
+   "id": "w-2344",
+   "fr": "commission",
+   "de": "die Kommission; die Provision; der Auftrag",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "commissions",
+   "examples": [
+    {
+     "fr": "Il touche une commission sur chaque vente.",
+     "de": "Er bekommt eine Provision für jeden Verkauf."
+    }
+   ],
+   "phrases": [],
+   "rank": 1641,
+   "lesson": "l-0197"
+  },
+  {
+   "id": "w-2345",
+   "fr": "rattraper",
+   "de": "einholen; nachholen; auffangen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je dois rattraper mon retard.",
+     "de": "Ich muss meinen Rückstand aufholen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1642,
+   "lesson": "l-0197"
+  },
+  {
+   "id": "w-2346",
+   "fr": "poudre",
+   "de": "das Pulver",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "poudres",
+   "examples": [
+    {
+     "fr": "Du lait en poudre pour le bébé.",
+     "de": "Milchpulver für das Baby."
+    }
+   ],
+   "phrases": [],
+   "rank": 1643,
+   "lesson": "l-0197"
+  },
+  {
+   "id": "w-2347",
+   "fr": "objectif",
+   "de": "das Ziel; das Objektiv",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "objectifs",
+   "examples": [
+    {
+     "fr": "Notre objectif est de gagner.",
+     "de": "Unser Ziel ist es zu gewinnen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1644,
+   "lesson": "l-0197"
+  },
+  {
+   "id": "w-2348",
+   "fr": "accueil",
+   "de": "der Empfang; die Aufnahme",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "accueils",
+   "examples": [
+    {
+     "fr": "Merci pour votre accueil chaleureux.",
+     "de": "Danke für Ihren herzlichen Empfang."
+    }
+   ],
+   "phrases": [],
+   "rank": 1645,
+   "lesson": "l-0197"
+  },
+  {
+   "id": "w-2349",
+   "fr": "éternité",
+   "de": "die Ewigkeit",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "éternités",
+   "examples": [
+    {
+     "fr": "J'ai attendu une éternité !",
+     "de": "Ich habe eine Ewigkeit gewartet!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1646,
+   "lesson": "l-0197"
+  },
+  {
+   "id": "w-2350",
+   "fr": "union",
+   "de": "die Union, die Vereinigung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "unions",
+   "examples": [
+    {
+     "fr": "L'Union européenne compte 27 pays.",
+     "de": "Die Europäische Union zählt 27 Länder."
+    }
+   ],
+   "phrases": [],
+   "rank": 1647,
+   "lesson": "l-0197"
+  },
+  {
+   "id": "w-2351",
+   "fr": "trafic",
+   "de": "der Verkehr; der illegale Handel",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "trafics",
+   "examples": [
+    {
+     "fr": "Il y a beaucoup de trafic sur l'autoroute.",
+     "de": "Auf der Autobahn ist viel Verkehr."
+    }
+   ],
+   "phrases": [],
+   "rank": 1649,
+   "lesson": "l-0197"
+  },
+  {
+   "id": "w-2352",
+   "fr": "agression",
+   "de": "der Überfall, der Angriff",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "agressions",
+   "examples": [
+    {
+     "fr": "Il a été victime d'une agression.",
+     "de": "Er wurde überfallen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1650,
+   "lesson": "l-0197"
+  },
+  {
+   "id": "w-2353",
+   "fr": "déplacer",
+   "de": "verschieben, verlegen (se déplacer = sich fortbewegen)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Aide-moi à déplacer la table.",
+     "de": "Hilf mir, den Tisch zu verschieben."
+    }
+   ],
+   "phrases": [],
+   "rank": 1651,
+   "lesson": "l-0197"
+  },
+  {
+   "id": "w-2354",
+   "fr": "division",
+   "de": "die Teilung; die Division; die Liga",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "divisions",
+   "examples": [
+    {
+     "fr": "L'équipe joue en première division.",
+     "de": "Die Mannschaft spielt in der ersten Liga."
+    }
+   ],
+   "phrases": [],
+   "rank": 1652,
+   "lesson": "l-0198"
+  },
+  {
+   "id": "w-2355",
+   "fr": "enregistrement",
+   "de": "die Aufnahme; die Anmeldung, der Check-in",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "enregistrements",
+   "examples": [
+    {
+     "fr": "L'enregistrement commence deux heures avant le vol.",
+     "de": "Der Check-in beginnt zwei Stunden vor dem Flug."
+    }
+   ],
+   "phrases": [],
+   "rank": 1654,
+   "lesson": "l-0198"
+  },
+  {
+   "id": "w-2356",
+   "fr": "coucou",
+   "de": "huhu, hallo (ugs.)",
+   "pos": "interj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Coucou, c'est moi !",
+     "de": "Huhu, ich bin's!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1657,
+   "lesson": "l-0198"
+  },
+  {
+   "id": "w-2357",
+   "fr": "négatif",
+   "de": "negativ",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le test est négatif.",
+     "de": "Der Test ist negativ."
+    }
+   ],
+   "phrases": [],
+   "rank": 1658,
+   "lesson": "l-0198"
+  },
+  {
+   "id": "w-2358",
+   "fr": "gagnant",
+   "de": "der Gewinner",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "gagnants",
+   "examples": [
+    {
+     "fr": "Le gagnant reçoit une coupe.",
+     "de": "Der Gewinner bekommt einen Pokal."
+    }
+   ],
+   "phrases": [],
+   "rank": 1659,
+   "lesson": "l-0198"
+  },
+  {
+   "id": "w-2359",
+   "fr": "noble",
+   "de": "adlig; edel",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il vient d'une famille noble.",
+     "de": "Er stammt aus einer Adelsfamilie."
+    }
+   ],
+   "phrases": [],
+   "rank": 1661,
+   "lesson": "l-0198"
+  },
+  {
+   "id": "w-2360",
+   "fr": "échelle",
+   "de": "die Leiter; der Maßstab",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "échelles",
+   "examples": [
+    {
+     "fr": "Il monte sur l'échelle.",
+     "de": "Er steigt auf die Leiter."
+    }
+   ],
+   "phrases": [],
+   "rank": 1662,
+   "lesson": "l-0198"
+  },
+  {
+   "id": "w-2361",
+   "fr": "chic",
+   "de": "schick",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Tu es très chic ce soir.",
+     "de": "Du bist heute Abend sehr schick."
+    }
+   ],
+   "phrases": [],
+   "rank": 1663,
+   "lesson": "l-0198"
+  },
+  {
+   "id": "w-2362",
+   "fr": "température",
+   "de": "die Temperatur",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "températures",
+   "examples": [
+    {
+     "fr": "La température baisse la nuit.",
+     "de": "Nachts sinkt die Temperatur."
+    }
+   ],
+   "phrases": [],
+   "rank": 1664,
+   "lesson": "l-0198"
+  },
+  {
+   "id": "w-2363",
+   "fr": "prier",
+   "de": "beten; bitten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je vous prie de m'excuser.",
+     "de": "Ich bitte Sie um Entschuldigung."
+    }
+   ],
+   "phrases": [],
+   "rank": 1665,
+   "lesson": "l-0198"
+  },
+  {
+   "id": "w-2364",
+   "fr": "tarte",
+   "de": "der Obstkuchen, die Tarte",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "tartes",
+   "examples": [
+    {
+     "fr": "Ma grand-mère fait une tarte aux pommes.",
+     "de": "Meine Großmutter backt einen Apfelkuchen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1666,
+   "lesson": "l-0198"
+  },
+  {
+   "id": "w-2365",
+   "fr": "indice",
+   "de": "der Hinweis, das Indiz; der Index",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "indices",
+   "examples": [
+    {
+     "fr": "La police cherche des indices.",
+     "de": "Die Polizei sucht nach Hinweisen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1667,
+   "lesson": "l-0198"
+  },
+  {
+   "id": "w-2366",
+   "fr": "matinée",
+   "de": "der Vormittag",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "matinées",
+   "examples": [
+    {
+     "fr": "Je travaille le matin, toute la matinée.",
+     "de": "Ich arbeite morgens, den ganzen Vormittag."
+    }
+   ],
+   "phrases": [],
+   "rank": 1668,
+   "lesson": "l-0199"
+  },
+  {
+   "id": "w-2367",
+   "fr": "influence",
+   "de": "der Einfluss",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "influences",
+   "examples": [
+    {
+     "fr": "Il a une mauvaise influence sur toi.",
+     "de": "Er hat einen schlechten Einfluss auf dich."
+    }
+   ],
+   "phrases": [],
+   "rank": 1670,
+   "lesson": "l-0199"
+  },
+  {
+   "id": "w-2368",
+   "fr": "production",
+   "de": "die Herstellung, die Produktion",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "productions",
+   "examples": [
+    {
+     "fr": "La production de vin a augmenté.",
+     "de": "Die Weinproduktion ist gestiegen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1672,
+   "lesson": "l-0199"
+  },
+  {
+   "id": "w-2369",
+   "fr": "conseil",
+   "de": "der Rat, der Ratschlag; der Rat (Gremium)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "conseils",
+   "examples": [
+    {
+     "fr": "Je peux te donner un conseil ?",
+     "de": "Darf ich dir einen Rat geben?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1673,
+   "lesson": "l-0199"
+  },
+  {
+   "id": "w-2370",
+   "fr": "tunnel",
+   "de": "der Tunnel",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "tunnels",
+   "examples": [
+    {
+     "fr": "Le train passe dans un tunnel.",
+     "de": "Der Zug fährt durch einen Tunnel."
+    }
+   ],
+   "phrases": [],
+   "rank": 1674,
+   "lesson": "l-0199"
+  },
+  {
+   "id": "w-2371",
+   "fr": "transformer",
+   "de": "umwandeln, verwandeln",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ils ont transformé la grange en maison.",
+     "de": "Sie haben die Scheune in ein Haus umgebaut."
+    }
+   ],
+   "phrases": [],
+   "rank": 1675,
+   "lesson": "l-0199"
+  },
+  {
+   "id": "w-2372",
+   "fr": "fauteuil",
+   "de": "der Sessel",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "fauteuils",
+   "examples": [
+    {
+     "fr": "Mon grand-père dort dans son fauteuil.",
+     "de": "Mein Großvater schläft in seinem Sessel."
+    }
+   ],
+   "phrases": [],
+   "rank": 1676,
+   "lesson": "l-0199"
+  },
+  {
+   "id": "w-2373",
+   "fr": "frigo",
+   "de": "der Kühlschrank (ugs.)",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "frigos",
+   "examples": [
+    {
+     "fr": "Il y a du lait dans le frigo.",
+     "de": "Im Kühlschrank ist Milch."
+    }
+   ],
+   "phrases": [],
+   "rank": 1677,
+   "lesson": "l-0199"
+  },
+  {
+   "id": "w-2374",
+   "fr": "foie",
+   "de": "die Leber",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "foies",
+   "examples": [
+    {
+     "fr": "Trop d'alcool est mauvais pour le foie.",
+     "de": "Zu viel Alkohol ist schlecht für die Leber."
+    }
+   ],
+   "phrases": [],
+   "rank": 1678,
+   "lesson": "l-0199"
+  },
+  {
+   "id": "w-2375",
+   "fr": "effrayant",
+   "de": "beängstigend, gruselig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ce film est vraiment effrayant.",
+     "de": "Dieser Film ist wirklich gruselig."
+    }
+   ],
+   "phrases": [],
+   "rank": 1679,
+   "lesson": "l-0199"
+  },
+  {
+   "id": "w-2376",
+   "fr": "violent",
+   "de": "gewalttätig; heftig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Il y a eu un orage violent.",
+     "de": "Es gab ein heftiges Gewitter."
+    }
+   ],
+   "phrases": [],
+   "rank": 1681,
+   "lesson": "l-0199"
+  },
+  {
+   "id": "w-2377",
+   "fr": "commander",
+   "de": "bestellen; befehligen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Nous avons commandé deux pizzas.",
+     "de": "Wir haben zwei Pizzas bestellt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1682,
+   "lesson": "l-0199"
+  },
+  {
+   "id": "w-2378",
+   "fr": "rage",
+   "de": "die Wut; die Tollwut",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "rages",
+   "examples": [
+    {
+     "fr": "Il tremble de rage.",
+     "de": "Er zittert vor Wut."
+    }
+   ],
+   "phrases": [],
+   "rank": 1684,
+   "lesson": "l-0200"
+  },
+  {
+   "id": "w-2379",
+   "fr": "hauteur",
+   "de": "die Höhe",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "hauteurs",
+   "examples": [
+    {
+     "fr": "Quelle est la hauteur de la tour ?",
+     "de": "Wie hoch ist der Turm?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1685,
+   "lesson": "l-0200"
+  },
+  {
+   "id": "w-2380",
+   "fr": "ministère",
+   "de": "das Ministerium",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "ministères",
+   "examples": [
+    {
+     "fr": "Il travaille au ministère de la Santé.",
+     "de": "Er arbeitet im Gesundheitsministerium."
+    }
+   ],
+   "phrases": [],
+   "rank": 1686,
+   "lesson": "l-0200"
+  },
+  {
+   "id": "w-2381",
+   "fr": "culture",
+   "de": "die Kultur; der Anbau",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "cultures",
+   "examples": [
+    {
+     "fr": "Elle s'intéresse à la culture japonaise.",
+     "de": "Sie interessiert sich für die japanische Kultur."
+    }
+   ],
+   "phrases": [],
+   "rank": 1687,
+   "lesson": "l-0200"
+  },
+  {
+   "id": "w-2382",
+   "fr": "salade",
+   "de": "der Salat",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "salades",
+   "examples": [
+    {
+     "fr": "Une salade verte, s'il vous plaît.",
+     "de": "Einen grünen Salat, bitte."
+    }
+   ],
+   "phrases": [],
+   "rank": 1688,
+   "lesson": "l-0200"
+  },
+  {
+   "id": "w-2383",
+   "fr": "stress",
+   "de": "der Stress",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "stress",
+   "examples": [
+    {
+     "fr": "Il est toujours en stress avant un examen.",
+     "de": "Vor einer Prüfung ist er immer gestresst."
+    }
+   ],
+   "phrases": [],
+   "rank": 1689,
+   "lesson": "l-0200"
+  },
+  {
+   "id": "w-2384",
+   "fr": "pari",
+   "de": "die Wette",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "paris",
+   "examples": [
+    {
+     "fr": "J'ai gagné le pari !",
+     "de": "Ich habe die Wette gewonnen!"
+    }
+   ],
+   "phrases": [],
+   "rank": 1690,
+   "lesson": "l-0200"
+  },
+  {
+   "id": "w-2385",
+   "fr": "interne",
+   "de": "intern, innere",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est une affaire interne.",
+     "de": "Das ist eine interne Angelegenheit."
+    }
+   ],
+   "phrases": [],
+   "rank": 1691,
+   "lesson": "l-0200"
+  },
+  {
+   "id": "w-2386",
+   "fr": "barbe",
+   "de": "der Bart",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "barbes",
+   "examples": [
+    {
+     "fr": "Mon père porte la barbe.",
+     "de": "Mein Vater trägt einen Bart."
+    }
+   ],
+   "phrases": [],
+   "rank": 1692,
+   "lesson": "l-0200"
+  },
+  {
+   "id": "w-2387",
+   "fr": "diplôme",
+   "de": "das Diplom, der Abschluss",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "diplômes",
+   "examples": [
+    {
+     "fr": "Elle a obtenu son diplôme d'infirmière.",
+     "de": "Sie hat ihren Abschluss als Krankenschwester gemacht."
+    }
+   ],
+   "phrases": [],
+   "rank": 1693,
+   "lesson": "l-0200"
+  },
+  {
+   "id": "w-2388",
+   "fr": "oxygène",
+   "de": "der Sauerstoff",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "oxygènes",
+   "examples": [
+    {
+     "fr": "Les plantes produisent de l'oxygène.",
+     "de": "Pflanzen erzeugen Sauerstoff."
+    }
+   ],
+   "phrases": [],
+   "rank": 1694,
+   "lesson": "l-0200"
+  },
+  {
+   "id": "w-2389",
+   "fr": "auteur",
+   "de": "der Autor, der Verfasser",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "auteurs",
+   "examples": [
+    {
+     "fr": "Qui est l'auteur de ce livre ?",
+     "de": "Wer ist der Autor dieses Buches?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1696,
+   "lesson": "l-0200"
+  },
+  {
+   "id": "w-2390",
+   "fr": "minable",
+   "de": "erbärmlich, armselig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "C'est un hôtel minable.",
+     "de": "Das ist ein schäbiges Hotel."
+    }
+   ],
+   "phrases": [],
+   "rank": 1697,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "w-2391",
+   "fr": "album",
+   "de": "das Album",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "albums",
+   "examples": [
+    {
+     "fr": "Le groupe sort un nouvel album.",
+     "de": "Die Band bringt ein neues Album heraus."
+    }
+   ],
+   "phrases": [],
+   "rank": 1698,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "w-2392",
+   "fr": "charme",
+   "de": "der Charme, der Reiz",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "charmes",
+   "examples": [
+    {
+     "fr": "Ce village a beaucoup de charme.",
+     "de": "Dieses Dorf hat viel Charme."
+    }
+   ],
+   "phrases": [],
+   "rank": 1699,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "w-2393",
+   "fr": "apprécier",
+   "de": "schätzen, mögen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "J'apprécie beaucoup ton aide.",
+     "de": "Ich schätze deine Hilfe sehr."
+    }
+   ],
+   "phrases": [],
+   "rank": 1700,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "w-2394",
+   "fr": "livraison",
+   "de": "die Lieferung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "livraisons",
+   "examples": [
+    {
+     "fr": "La livraison est gratuite.",
+     "de": "Die Lieferung ist kostenlos."
+    }
+   ],
+   "phrases": [],
+   "rank": 1701,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "w-2395",
+   "fr": "promotion",
+   "de": "die Beförderung; das Sonderangebot",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "promotions",
+   "examples": [
+    {
+     "fr": "Les chaussures sont en promotion.",
+     "de": "Die Schuhe sind im Angebot."
+    }
+   ],
+   "phrases": [],
+   "rank": 1703,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "w-2396",
+   "fr": "las",
+   "de": "müde, überdrüssig (gehoben)",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je suis las de ses mensonges.",
+     "de": "Ich habe seine Lügen satt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1705,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "w-2397",
+   "fr": "rompre",
+   "de": "brechen; abbrechen; sich trennen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Ils ont rompu après trois ans.",
+     "de": "Sie haben sich nach drei Jahren getrennt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1706,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "w-2398",
+   "fr": "plastique",
+   "de": "das Plastik, der Kunststoff",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "plastiques",
+   "examples": [
+    {
+     "fr": "Évitez les sacs en plastique.",
+     "de": "Vermeiden Sie Plastiktüten."
+    }
+   ],
+   "phrases": [],
+   "rank": 1708,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "w-2399",
+   "fr": "naturellement",
+   "de": "natürlich, selbstverständlich",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Naturellement, tu es invité.",
+     "de": "Natürlich bist du eingeladen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1709,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "w-2400",
+   "fr": "flotte",
+   "de": "die Flotte; das Wasser (ugs.)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "flottes",
+   "examples": [
+    {
+     "fr": "La flotte est rentrée au port.",
+     "de": "Die Flotte ist in den Hafen zurückgekehrt."
+    }
+   ],
+   "phrases": [],
+   "rank": 1711,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "w-2401",
+   "fr": "national",
+   "de": "national, National-",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Le 14 juillet est la fête nationale.",
+     "de": "Der 14. Juli ist der Nationalfeiertag."
+    }
+   ],
+   "phrases": [],
+   "rank": 1712,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "w-2402",
+   "fr": "caution",
+   "de": "die Kaution",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "cautions",
+   "examples": [
+    {
+     "fr": "Il faut payer une caution de deux mois.",
+     "de": "Man muss zwei Monatsmieten Kaution zahlen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1715,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "w-2403",
+   "fr": "robot",
+   "de": "der Roboter",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "robots",
+   "examples": [
+    {
+     "fr": "Le robot nettoie le sol.",
+     "de": "Der Roboter putzt den Boden."
+    }
+   ],
+   "phrases": [],
+   "rank": 1716,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "w-2404",
+   "fr": "total",
+   "de": "die Gesamtsumme",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "totaux",
+   "examples": [
+    {
+     "fr": "Le total fait cinquante euros.",
+     "de": "Insgesamt macht das fünfzig Euro."
+    }
+   ],
+   "phrases": [],
+   "rank": 1717,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "w-2405",
+   "fr": "commerce",
+   "de": "der Handel; das Geschäft",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "commerces",
+   "examples": [
+    {
+     "fr": "Il travaille dans le commerce.",
+     "de": "Er arbeitet im Handel."
+    }
+   ],
+   "phrases": [],
+   "rank": 1718,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "w-2406",
+   "fr": "gratuit",
+   "de": "kostenlos, gratis",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "L'entrée est gratuite pour les enfants.",
+     "de": "Der Eintritt ist für Kinder frei."
+    }
+   ],
+   "phrases": [],
+   "rank": 1720,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "w-2407",
+   "fr": "écart",
+   "de": "der Abstand, der Unterschied",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "écarts",
+   "examples": [
+    {
+     "fr": "L'écart entre les riches et les pauvres augmente.",
+     "de": "Die Kluft zwischen Arm und Reich wächst."
+    }
+   ],
+   "phrases": [],
+   "rank": 1721,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "w-2408",
+   "fr": "charger",
+   "de": "laden; beauftragen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Je dois charger mon téléphone.",
+     "de": "Ich muss mein Handy aufladen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1722,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "w-2409",
+   "fr": "cimetière",
+   "de": "der Friedhof",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "cimetières",
+   "examples": [
+    {
+     "fr": "Ses grands-parents sont enterrés au cimetière.",
+     "de": "Seine Großeltern sind auf dem Friedhof begraben."
+    }
+   ],
+   "phrases": [],
+   "rank": 1723,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "w-2410",
+   "fr": "septembre",
+   "de": "der September",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "fr": "L'école commence en septembre.",
+     "de": "Die Schule beginnt im September."
+    }
+   ],
+   "phrases": [],
+   "rank": 1724,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "w-2411",
+   "fr": "phase",
+   "de": "die Phase",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "phases",
+   "examples": [
+    {
+     "fr": "Le projet entre dans une nouvelle phase.",
+     "de": "Das Projekt tritt in eine neue Phase."
+    }
+   ],
+   "phrases": [],
+   "rank": 1725,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "w-2412",
+   "fr": "vague",
+   "de": "die Welle",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "vagues",
+   "examples": [
+    {
+     "fr": "Les enfants sautent dans les vagues.",
+     "de": "Die Kinder springen in die Wellen."
+    }
+   ],
+   "phrases": [],
+   "rank": 1727,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "w-2413",
+   "fr": "fâché",
+   "de": "verärgert, böse",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "fr": "Tu es fâché contre moi ?",
+     "de": "Bist du böse auf mich?"
+    }
+   ],
+   "phrases": [],
+   "rank": 1728,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "w-2414",
+   "fr": "dollar",
+   "de": "der Dollar",
+   "pos": "noun",
+   "article": "le",
+   "gender": "m",
+   "plural": "dollars",
+   "examples": [
+    {
+     "fr": "Ça coûte dix dollars.",
+     "de": "Das kostet zehn Dollar."
+    }
+   ],
+   "phrases": [],
+   "rank": 1729,
+   "lesson": "l-0203"
+  }
+ ]
+}
